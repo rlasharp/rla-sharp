@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 20:50Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 21:26Z
 #Atlanta Hawks
 Jock Landale|C|Out|hip inflammation|Nov 29
 Asa Newell|F|Out|toe|Mar 17
@@ -127,7 +127,7 @@ Mo Bamba|C|Day-To-Day|illness|Nov 29
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards
-Anthony Davis|F|Day-To-Day|illness|Nov 28
+Anthony Davis|F|Out|illness|Nov 30
 Tristan Vukcevic|F|Out|hip pinched nerve|Nov 30
 Reece Beekman|G|Out|shoulder|Dec 3
 Justin Champagnie|F|Out|foot not specified|Feb 25
