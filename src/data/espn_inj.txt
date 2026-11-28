@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-28 17:28Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-28 19:33Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zachary Carter|DT|IR|Knee|Dec 6
@@ -25,16 +25,11 @@ Mike Danna|DE|Out|Coach's Decision|Dec 6
 Greg Gaines|DT|Out|Coach's Decision|Dec 6
 Skyler Bell|WR|Out|Coach's Decision|Dec 6
 #CAR
-Feleipe Franks|TE|Questionable|Wrist|Nov 30
-Bobby Okereke|LB|Questionable|Foot|Nov 30
-Mitchell Evans|TE|Questionable|Achilles|Nov 30
-Tommy Tremble|TE|Questionable|Knee|Nov 30
 Jonathon Brooks|RB|IR|Groin|Nov 30
-Darren Waller|TE|Questionable|Knee|Nov 30
-Tetairoa McMillan|WR|Questionable|Foot|Nov 30
-Jaelan Phillips|LB|Questionable|Ankle|Nov 30
+Patrick Jones II|LB|Out|Ankle|Dec 6
+Feleipe Franks|TE|Questionable|Wrist|Nov 30
+Bobby Okereke|LB|Out|Foot|Dec 6
 Jackson Kuwatch|LB|Questionable|Illness|Nov 30
-Patrick Jones II|LB|Questionable|Ankle|Nov 30
 Thomas Incoom|LB|IR|Calf|Nov 30
 Brady Christensen|G|IR|Hamstring|Feb 15
 Jaycee Horn|CB|IR|Quadriceps|Dec 6
@@ -57,7 +52,6 @@ Oren Burks|LB|IR|Groin|Dec 20
 #CLE
 Austin Barber|OT|Questionable|Knee|Nov 29
 Derek Barnett|DE|Out|Hamstring|Dec 6
-Raheim Sanders|RB|IR|Hip|Nov 29
 Denzel Boston|WR|Questionable|Quadriceps|Nov 29
 #DAL
 Quinnen Williams|DT|Questionable|Back|Dec 7
@@ -167,6 +161,7 @@ JuJu Brents|CB|Out|Neck|Dec 6
 Ronnie Harrison Jr.|LB|IR|Hamstring|Nov 29
 Malik Willis|QB|IR|Abdomen|Dec 13
 #MIN
+Blake Cashman|LB|Questionable|Back|Nov 29
 Christian Darrisaw|OT|Out|Shoulder|Dec 6
 Harrison Smith|S|Questionable|Thigh|Nov 29
 Isaiah Rodgers|CB|Out|Thigh|Dec 6
@@ -186,12 +181,14 @@ Taliese Fuaga|OT|Questionable|Knee|Nov 29
 Noah Fant|TE|Questionable|Calf|Nov 29
 Juwan Johnson|TE|Out|Hamstring|Dec 6
 #NYG
+Elijah Campbell|S|Out|Hamstring|Dec 6
 Shelby Harris|DT|Out|Illness|Dec 6
+Dru Phillips|CB|Questionable|Neck|Nov 29
 Greg Newsome II|CB|IR|Ankle|Dec 28
 #NYJ
-David Onyemata|DT|IR|Abdomen|Nov 29
+David Onyemata|DT|IR|Abdomen|Dec 13
 Harrison Phillips|DT|Questionable|Ankle|Nov 29
-T'Vondre Sweat|DT|IR|Knee|Nov 29
+T'Vondre Sweat|DT|Questionable|Knee|Nov 29
 Omar Cooper Jr.|WR|Out|Ankle|Dec 13
 #PHI
 DeVonta Smith|WR|Questionable|Back|Dec 6
@@ -236,8 +233,8 @@ Abraham Lucas|OT|Out|Ankle|Dec 7
 George Holani|RB|IR|Knee - MCL|Dec 25
 #TB
 Jalen McMillan|WR|IR|Knee - PCL|Nov 30
-Benjamin Morrison|CB|Questionable|Hamstring|Dec 6
-Antoine Winfield Jr.|S|Questionable|Ankle|Dec 6
+Antoine Winfield Jr.|S|Out|Ankle|Dec 6
+Benjamin Morrison|CB|Out|Hamstring|Dec 6
 Tez Johnson|WR|Questionable|Illness|Nov 30
 SirVocea Dennis|LB|Questionable|Back|Nov 30
 Christian Rozeboom|LB|IR|Finger|Nov 30
