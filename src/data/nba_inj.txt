@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 19:33Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 19:56Z
 #Atlanta Hawks
 Jock Landale|C|Out|hip inflammation|Nov 29
 Asa Newell|F|Out|toe|Mar 17
@@ -62,7 +62,10 @@ Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Dec 1
 #Milwaukee Bucks
-Kasparas Jakucionis|G|Day-To-Day|ankle|Nov 28
+Tyler Herro|G|Out|foot soreness|Nov 30
+Kasparas Jakucionis|G|Out|ankle|Nov 30
+Kyle Kuzma|F|Out|foot soreness|Nov 30
+Jaime Jaquez Jr.|F|Out|ankle|Nov 30
 #Minnesota Timberwolves
 LaMelo Ball|G|Day-To-Day|ankle|Nov 29
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
