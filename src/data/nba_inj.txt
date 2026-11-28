@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 21:48Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 22:41Z
 #Atlanta Hawks
 Jock Landale|C|Out|hip inflammation|Nov 29
 Asa Newell|F|Out|toe|Mar 17
@@ -11,7 +11,6 @@ Mitchell Robinson|C|Out|illness|Nov 29
 Moritz Wagner|C|Out|knee soreness|Nov 30
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Grayson Allen|G|Out|concussion|Nov 28
 Michael Ajayi|F|Day-To-Day|lower leg|Nov 28
 Dennis Schroder|G|Out|hamstring strain|Dec 12
 Kon Knueppel|G|Out|hamstring strain|Dec 12
@@ -46,6 +45,7 @@ Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
 Steven Adams|C|Out|knee|Nov 30
 #Indiana Pacers
+Johnny Furphy|G|Out|knee surgery|Dec 13
 Quenton Jackson|G|Out|personal|Dec 1
 T.J. McConnell|G|Out|hamstring|Nov 28
 Tyrese Haliburton|G|Out|hamstring strain|Dec 13
@@ -81,9 +81,9 @@ OG Anunoby|F|Out|calf soreness|Nov 29
 Jordan Clarkson|G|Out|foot plantar fasciitis|Nov 29
 Andre Drummond|C|Out|concussion not specified|Nov 29
 #Oklahoma City Thunder
+Jaylin Williams|F|Out|back spasms|Nov 30
 Nikola Topic|G|Out|hip strain|Dec 13
 Aday Mara|C|Out|lower leg bruise|Nov 30
-Jaylin Williams|F|Out|back spasms|Nov 28
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
