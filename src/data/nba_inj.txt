@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 17:26Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-28 18:52Z
 #Atlanta Hawks
 Jock Landale|C|Out|hip inflammation|Nov 29
 Asa Newell|F|Out|toe|Mar 17
@@ -8,15 +8,15 @@ Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
 Mitchell Robinson|C|Out|illness|Nov 29
 #Brooklyn Nets
-Moritz Wagner|C|Day-To-Day|knee soreness|Nov 28
+Moritz Wagner|C|Out|knee soreness|Nov 30
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Michael Ajayi|F|Day-To-Day|lower leg|Nov 28
 Grayson Allen|G|Out|concussion|Nov 28
-Ryan Kalkbrenner|C|Day-To-Day|hip soreness|Nov 28
+Michael Ajayi|F|Day-To-Day|lower leg|Nov 28
 Dennis Schroder|G|Out|hamstring strain|Dec 12
 Kon Knueppel|G|Out|hamstring strain|Dec 12
 #Chicago Bulls
+Josh Giddey|G|Day-To-Day|ankle soreness|Nov 28
 Norman Powell|G|Out|hamstring strain|Dec 1
 Noa Essengue|F|Day-To-Day|thumb|Nov 28
 Jalen Smith|F|Day-To-Day|illness|Nov 28
@@ -44,7 +44,7 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 Moses Moody|G|Out|knee surgery|Dec 1
 Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
-Steven Adams|C|Day-To-Day|knee|Nov 28
+Steven Adams|C|Out|knee|Nov 30
 #Indiana Pacers
 Tyrese Haliburton|G|Out|hamstring strain|Dec 13
 T.J. McConnell|G|Out|hamstring|Nov 28
@@ -85,7 +85,6 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Colin Castleton|C|Out|undisclosed|
 Kevin Porter Jr.|G|Out|not injury related|Nov 29
 Anthony Black|G|Day-To-Day|back|Nov 28
 Jonathan Isaac|F|Out|knee not specified|Nov 29
@@ -93,8 +92,8 @@ Izaiyah Nelson|F|Out|ankle surgery|Nov 29
 Noah Penda|F|Out|hamstring strain|Nov 29
 Paolo Banchero|F|Out|ankle sprain|Nov 29
 #Philadelphia 76ers
-Dean Wade|F|Day-To-Day|hamstring|Nov 28
 Joel Embiid|C|Out|foot plantar fasciitis|Dec 1
+Dean Wade|F|Day-To-Day|hamstring|Nov 28
 LeBron James|F|Out|back|Dec 1
 Jaylen Brown|G|Out|hamstring|Dec 1
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
