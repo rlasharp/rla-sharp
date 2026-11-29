@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 21:29Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 21:51Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Joey Aguilar|QB|Out|Coach's Decision|Dec 6
@@ -54,6 +54,7 @@ Elijah Hicks|S|Out|Concussion|Dec 6
 Kyler Gordon|CB|Out|Shoulder|Dec 6
 Roschon Johnson|RB|Out|Ankle|Dec 6
 #CIN
+Joe Burrow|QB|Questionable|Ankle|Dec 6
 Brian Parker II|OT|Out|Coach's Decision|Dec 6
 Dalton Risner|G|Out|Knee|Dec 6
 Landon Robinson|DT|Out|Coach's Decision|Dec 6
@@ -155,6 +156,7 @@ Adam Butler|DT|Out|Concussion|Dec 13
 Tonka Hemingway|DT|Out|Upper Body|Dec 13
 JJ Pegues|DT|Questionable|Elbow|Nov 29
 #LAC
+Tony Jefferson|S|Questionable|Head|Nov 29
 Akheem Mesidor|LB|Out|Ankle|Dec 6
 Tarheeb Still|CB|Out|Ankle|Dec 6
 Brenen Thompson|WR|Out|Hamstring|Dec 6
@@ -173,9 +175,9 @@ Ty Simpson|QB|Out|Coach's Decision|Dec 3
 Darryl Peterson III|LB|Out|Coach's Decision|Dec 3
 Coleman Shelton|C|Out|Hamstring|Dec 13
 #MIA
-Malik Washington|WR|Questionable|Knee|Dec 6
 Willie Gay Jr.|LB|Questionable|Neck|Dec 6
 Ronnie Harrison Jr.|LB|Questionable|Wrist|Dec 6
+Malik Washington|WR|Questionable|Knee|Dec 6
 Austin Jackson|OT|Questionable|Knee|Nov 29
 Justin Joly|TE|Out|Coach's Decision|Dec 6
 Jaylin Simpson|S|Out|Coach's Decision|Dec 6
