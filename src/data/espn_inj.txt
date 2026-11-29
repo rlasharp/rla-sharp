@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-28 23:22Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 01:57Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zachary Carter|DT|IR|Knee|Dec 6
@@ -25,10 +25,10 @@ Mike Danna|DE|Out|Coach's Decision|Dec 6
 Greg Gaines|DT|Out|Coach's Decision|Dec 6
 Skyler Bell|WR|Out|Coach's Decision|Dec 6
 #CAR
-Jonathon Brooks|RB|IR|Groin|Nov 30
 Patrick Jones II|LB|Out|Ankle|Dec 6
 Feleipe Franks|TE|Questionable|Wrist|Nov 30
 Bobby Okereke|LB|Out|Foot|Dec 6
+Jonathon Brooks|RB|IR|Groin|Nov 30
 Jackson Kuwatch|LB|Questionable|Illness|Nov 30
 Thomas Incoom|LB|IR|Calf|Nov 30
 Brady Christensen|G|IR|Hamstring|Feb 15
@@ -144,16 +144,15 @@ Keaton Mitchell|RB|Out|Knee|Dec 6
 Deane Leonard|CB|IR|Groin|Dec 27
 Dalvin Tomlinson|DT|Questionable|Knee|Nov 29
 #LAR
+Bill Murray|G|IR|Achilles|Feb 15
+Steve Avila|G|Out|Hamstring|Dec 3
 Davis Allen|TE|IR|Ankle|Jan 3
 Tyler Higbee|TE|Questionable|Chest|Dec 3
 Davante Adams|WR|IR|Hamstring|Dec 13
-Bill Murray|G|IR|Achilles|Feb 15
 Ty Simpson|QB|Out|Coach's Decision|Dec 3
 Darryl Peterson III|LB|Out|Coach's Decision|Dec 3
 Coleman Shelton|C|Out|Hamstring|Dec 13
 Desjuan Johnson|DE|Out|Coach's Decision|Dec 3
-Larrell Murchison|DE|Out|Coach's Decision|Dec 3
-Steve Avila|G|Out|Hamstring|Dec 3
 #MIA
 Ronnie Harrison Jr.|LB|Questionable|Hamstring|Nov 29
 Bradley Pinion|P|Out|Groin|Dec 6
@@ -167,8 +166,8 @@ Harrison Smith|S|Questionable|Thigh|Nov 29
 Isaiah Rodgers|CB|Out|Thigh|Dec 6
 Jordan Addison|WR|Out|Thumb|Dec 6
 #NE
-A.J. Brown|WR|IR|Hamstring|Dec 27
 Alijah Vera-Tucker|G|Questionable|Hamstring|Nov 29
+A.J. Brown|WR|IR|Hamstring|Dec 27
 Walter Rouse|OL|Questionable|Concussion|Nov 29
 Christian Barmore|DT|Questionable|Knee|Nov 29
 Reggie Gilliam|FB|Questionable|Knee|Nov 29
@@ -182,8 +181,8 @@ Noah Fant|TE|Questionable|Calf|Nov 29
 Juwan Johnson|TE|Out|Hamstring|Dec 6
 #NYG
 Elijah Campbell|S|Out|Hamstring|Dec 6
-Shelby Harris|DT|Out|Illness|Dec 6
 Dru Phillips|CB|Questionable|Neck|Nov 29
+Shelby Harris|DT|Out|Illness|Dec 6
 Greg Newsome II|CB|IR|Ankle|Dec 28
 #NYJ
 David Onyemata|DT|IR|Abdomen|Dec 13
@@ -230,10 +229,11 @@ Quenton Nelson|G|Out|Knee|Dec 7
 Abraham Lucas|OT|Out|Ankle|Dec 7
 George Holani|RB|IR|Knee - MCL|Dec 25
 #TB
-Benjamin Morrison|CB|IR|Hamstring|Dec 27
-Jalen McMillan|WR|IR|Knee - PCL|Nov 30
-Antoine Winfield Jr.|S|Out|Ankle|Dec 6
+Josh Hayes|CB|IR|Knee|Dec 6
 Tez Johnson|WR|Questionable|Illness|Nov 30
+Benjamin Morrison|CB|IR|Hamstring|Dec 27
+Antoine Winfield Jr.|S|Out|Ankle|Dec 6
+Jalen McMillan|WR|IR|Knee - PCL|Nov 30
 SirVocea Dennis|LB|Questionable|Back|Nov 30
 Christian Rozeboom|LB|IR|Finger|Nov 30
 Elijah Simmons|DT|Questionable|Concussion|Nov 30
