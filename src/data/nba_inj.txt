@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 07:54Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 09:30Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
