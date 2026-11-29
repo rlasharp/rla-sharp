@@ -1,20 +1,20 @@
 {
  "auto": {
-  "at": "2026-11-29T22:47:00+00:00",
+  "at": "2026-11-29T23:30:57+00:00",
   "ok": false,
-  "summary": "NBA finals from ESPN: 64 games kept (0 new), 1369 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 80 confirmed / 20 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 286 games cached\nNBA refs: 9 crews posted today\nliveprops: 752 feed lines merged (0 skipped from other days), 1289 total, unmatched names: []\nFirst game of 2026-11-29 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 286 (through 2026-11-28), players 484, slate 10, lines 10, props 1289, inj teams 28, prev-season players 281, play log 47, adv 429, qtr games 286, h2h 4/3/2/3/11/9/2/4/5/4\nsocmgr: 5 new headlines, 16 clubs with manager news\nsoccer: 247 upcoming matches (16 with odds, 247 with estimates, 245 with weather, 15 with referee), 3591 player props, 5997 players\ntrack: no new snapshots \u00b7 graded: NHL plays 18-15, best props NBA 84-97 NFL 39-58 NHL 92-83\nSITE CHECK FAILED \u2014 live site left unchanged\n"
+  "summary": "al, unmatched names: []\nFirst game of 2026-11-29 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 289 (through 2026-11-29), players 484, slate 10, lines 10, props 1257, inj teams 28, prev-season players 281, play log 47, adv 430, qtr games 286, h2h 4/3/2/3/11/9/2/4/5/4\nnfl-update: 2 lines refreshed, 0 new finals (weeks [11, 12])\nnfl-lines-next: 14 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 12 \u00b7 6 indoors, 4 with a forecast\nnflrefs: 174 games (0 new), 21 referees, 3 of this week's crews posted\n270 players, 32 teams\nnfl-inj: 270 players\nnfl-qtr: 174 games with quarter scores\nnflbox: 0 new ESPN box scores, 10 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 708 players, 0 ESPN requests this run\nNHL data: 2 games today, 6 tomorrow, 32 teams, 709 skaters, 69 goalies, 400 props, 420 finals, 40 requests\nsocmgr: 5 new headlines, 16 clubs with manager news\nsoccer: 247 upcoming matches (16 with odds, 247 with estimates, 245 with weather, 15 with referee), 2814 player props, 5997 players\nUFC: 266 fighters, 2553 past fights, 220 requests\ncfb: 344 players with logs, 10 focus games, 531 requests\ncbb: 2251 players with logs, 83 focus games, 546 requests\nFutures: nba: 11 futures markets, 132 prices nhl: 1 futures markets, 85 prices nfl: 13 futures markets, 140 prices \ntrack: no new snapshots \u00b7 graded: NHL plays 18-15, best props NBA 85-100 NFL 39-58 NHL 92-83\nSITE CHECK FAILED \u2014 live site left unchanged\n"
  },
  "site": {
-  "at": "2026-11-29T21:32:40+00:00",
+  "at": "2026-11-29T23:30:57+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-11-29T22:47:00+00:00",
+  "at": "2026-11-29T23:30:57+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sun Nov 29 4:51 PM ET",
-  "odds_at": "2026-11-29T22:07:42+00:00",
+  "odds_at": "2026-11-29T23:06:12+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
@@ -6325,6 +6325,18 @@
   {
    "at": "2026-11-29T22:47:00+00:00",
    "what": "nba,soc",
+   "ok": false,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [
+    "SITE CHECK FAILED \u2014 live site left unchanged"
+   ],
+   "check_failed": true,
+   "published": false
+  },
+  {
+   "at": "2026-11-29T23:30:57+00:00",
+   "what": "all",
    "ok": false,
    "site_ok": true,
    "site_issue": "",
