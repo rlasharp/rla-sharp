@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 03:32Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 04:16Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -61,7 +61,7 @@ Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Dec 1
 #Milwaukee Bucks
-Myles Turner|C|Day-To-Day|leg|Nov 28
+Myles Turner|C|Day-To-Day|leg|Nov 30
 Kasparas Jakucionis|G|Out|ankle|Nov 30
 Jaime Jaquez Jr.|F|Out|ankle|Nov 30
 Tyler Herro|G|Out|foot soreness|Nov 30
