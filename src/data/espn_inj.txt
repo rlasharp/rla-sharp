@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 11:30Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 13:46Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zachary Carter|DT|IR|Knee|Dec 6
@@ -214,9 +214,9 @@ Gennings Dunker|G|IR|Knee|Dec 6
 Alex Highsmith|LB|Out|Ankle|Dec 6
 Ben Skowronek|WR|IR|Calf|Dec 27
 #SF
+Mike Evans|WR|Questionable|Achilles|Nov 29
 Dre Greenlaw|LB|Questionable|Neck|Nov 29
 Jordan Watkins|WR|Out|Groin|Dec 6
-Mike Evans|WR|Questionable|Achilles|Nov 29
 Brock Purdy|QB|Out|Ankle|Dec 6
 Colton McKivitz|OT|IR|Ankle|Feb 15
 Upton Stout|CB|Questionable|Shoulder|Nov 29
