@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-11-29T13:51:49+00:00",
+  "at": "2026-11-29T14:01:55+00:00",
   "ok": true,
-  "summary": " to lock (window 360 min).\nNBA data: teams 30, results 286 (through 2026-11-28), players 484, slate 10, lines 10, props 958, inj teams 28, prev-season players 281, play log 47, adv 429, qtr games 286, h2h 4/3/2/3/11/9/2/4/5/4\nnfl-update: 9 lines refreshed, 0 new finals (weeks [11, 12])\nnfl-lines-next: 11 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 12 \u00b7 6 indoors, 6 with a forecast\nnflrefs: 168 games (0 new), 21 referees, 0 of this week's crews posted\n212 players, 32 teams\nnfl-inj: 212 players\nnfl-qtr: 168 games with quarter scores\nnflbox: 0 new ESPN box scores, 4 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 708 players, 0 ESPN requests this run\nNHL data: 2 games today, 6 tomorrow, 32 teams, 712 skaters, 69 goalies, 202 props, 419 finals, 40 requests\nsocmgr: 5 new headlines, 16 clubs with manager news\nsoccer: 273 upcoming matches (30 with odds, 273 with estimates, 266 with weather, 38 with referee), 11734 player props, 5992 players\nUFC: 268 fighters, 2573 past fights, 218 requests\ncfb: 328 players with logs, 10 focus games, 532 requests\ncbb: 2234 players with logs, 130 focus games, 526 requests\nFutures: nba: 12 futures markets, 180 prices nhl: 9 futures markets, 203 prices nfl: 23 futures markets, 367 prices \ntrack: nba 2026-11-29: snapshot 10 props, 10 games; nhl 2026-11-29: locked 0 plays (none cleared the bar) \u00b7 graded: NHL plays 18-15, best props NBA 84-97 NFL 39-58 NHL 91-82\nSite check OK \u2014 published (2026-11-29T13:49:32Z)\n"
+  "summary": "socmgr: 5 new headlines, 16 clubs with manager news\nsoccer: 271 upcoming matches (30 with odds, 271 with estimates, 264 with weather, 36 with referee), 11734 player props, 5992 players\ntrack: nba 2026-11-29: snapshot 10 props, 10 games \u00b7 graded: NHL plays 18-15, best props NBA 84-97 NFL 39-58 NHL 91-82\nSite check OK \u2014 published (2026-11-29T14:01:20Z)\n"
  },
  "site": {
   "at": "2026-11-29T13:51:49+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-11-29T13:51:49+00:00",
+  "at": "2026-11-29T14:01:55+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sun Nov 29 8:48 AM ET",
@@ -6183,6 +6183,16 @@
   {
    "at": "2026-11-29T13:51:49+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-11-29T14:01:55+00:00",
+   "what": "soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
