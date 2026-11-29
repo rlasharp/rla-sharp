@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 20:53Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 21:29Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -48,7 +48,7 @@ Johnny Furphy|G|Out|knee surgery|Dec 13
 Tyrese Haliburton|G|Out|hamstring strain|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Yanic Konan Niederhauser|C|Day-To-Day|toe|Nov 29
+Yanic Konan Niederhauser|C|Out|toe soreness|Dec 1
 Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Memphis Grizzlies
@@ -58,8 +58,6 @@ Cameron Boozer|F|Out|ankle sprain|Dec 21
 Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Dec 1
-#Miami Heat
-Giannis Antetokounmpo|F|Day-To-Day|achilles|Nov 29
 #Milwaukee Bucks
 Kyle Kuzma|F|Day-To-Day|foot soreness|Nov 30
 Jaime Jaquez Jr.|F|Day-To-Day|ankle|Nov 30
@@ -74,15 +72,13 @@ LaMelo Ball|G|Out|ankle|Dec 1
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
+Zion Williamson|F|Day-To-Day|thigh|Nov 29
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Nov 30
 Julian Reese|F|Day-To-Day|knee|Dec 1
 Dejounte Murray|G|Out|ankle|Dec 7
 #New York Knicks
-Jordan Clarkson|G|Out|foot plantar fasciitis|Nov 29
-Miles McBride|G|Out|groin soreness|Nov 29
-OG Anunoby|F|Out|calf strain|Nov 29
+Josh Hart|G|Out|calf|Dec 1
 Andre Drummond|C|Out|concussion not specified|Dec 1
-Josh Hart|G|Day-To-Day|calf|Nov 29
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Nov 30
 Nikola Topic|G|Out|hip strain|Dec 13
@@ -109,7 +105,6 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Chris Youngblood|G|Out|heel bruise|Dec 5
-Ja Morant|G|Out|hamstring not specified|Nov 29
 Yang Hansen|C|Out|ankle sprain|Dec 1
 Damian Lillard|G|Out|calf soreness|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
@@ -122,13 +117,10 @@ Ben Simmons|G|Out|achilles surgery|Oct 1
 Tobias Harris|F|Out|calf strain|Dec 3
 Jayden Quaintance|F|Out|knee surgery|Dec 3
 #Toronto Raptors
-Immanuel Quickley|G|Day-To-Day|foot soreness|Nov 29
-Collin Murray-Boyles|F|Day-To-Day|knee bruise|Nov 29
-Ja'Kobe Walter|G|Day-To-Day|quadriceps bruise|Nov 29
 Kawhi Leonard|F|Out|knee inflammation|Dec 3
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
-Svi Mykhailiuk|G|Day-To-Day|calf strain|Nov 29
+Svi Mykhailiuk|G|Out|calf strain|Dec 1
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards

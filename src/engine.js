@@ -22,12 +22,12 @@ const SLATE = [
  {id:3,away:"PHI",home:"DAL",final:[39,38],when:"Thu Nov 26 · 4:30 PM",wp:null,tv:"TNF"},
  {id:4,away:"KC",home:"BUF",final:[10,13],when:"Thu Nov 26 · 8:20 PM",wp:null,tv:"TNF"},
  {id:5,away:"DEN",home:"PIT",final:[5,27],when:"Fri Nov 27 · 3:00 PM",wp:null},
- {id:6,away:"NO",home:"CIN",when:"Sun Nov 29 · 1:00 PM",wp:null},
- {id:7,away:"NYG",home:"IND",when:"Sun Nov 29 · 1:00 PM",wp:null},
- {id:8,away:"NYJ",home:"MIA",when:"Sun Nov 29 · 1:00 PM",wp:null},
- {id:9,away:"ATL",home:"MIN",when:"Sun Nov 29 · 1:00 PM",wp:null},
- {id:10,away:"TEN",home:"JAX",when:"Sun Nov 29 · 1:00 PM",wp:null},
- {id:11,away:"BAL",home:"HOU",when:"Sun Nov 29 · 1:00 PM",wp:null},
+ {id:6,away:"NO",home:"CIN",final:[9,19],when:"Sun Nov 29 · 1:00 PM",wp:null},
+ {id:7,away:"NYG",home:"IND",final:[34,30],when:"Sun Nov 29 · 1:00 PM",wp:null},
+ {id:8,away:"NYJ",home:"MIA",final:[23,12],when:"Sun Nov 29 · 1:00 PM",wp:null},
+ {id:9,away:"ATL",home:"MIN",final:[14,28],when:"Sun Nov 29 · 1:00 PM",wp:null},
+ {id:10,away:"TEN",home:"JAX",final:[20,37],when:"Sun Nov 29 · 1:00 PM",wp:null},
+ {id:11,away:"BAL",home:"HOU",final:[23,26],when:"Sun Nov 29 · 1:00 PM",wp:null},
  {id:12,away:"NE",home:"LAC",when:"Sun Nov 29 · 4:05 PM",wp:null},
  {id:13,away:"WAS",home:"ARI",when:"Sun Nov 29 · 4:25 PM",wp:null},
  {id:14,away:"SEA",home:"SF",when:"Sun Nov 29 · 4:25 PM",wp:null},
@@ -48,7 +48,7 @@ const LINES = {
  11:{sp:-6.5,ml:[244,-300],tot:47.5},
  12:{sp:3,ml:[-178,150],tot:36.5},
  14:{sp:1.5,ml:[-117,-101],tot:40.5},
- 15:{sp:-6,ml:[208,-252],tot:37.5},
+ 15:{sp:-6,ml:[207,-251],tot:37.5},
  16:{sp:-3,ml:[143,-170],tot:43.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
