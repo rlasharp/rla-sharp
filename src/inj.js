@@ -1,6 +1,6 @@
 /* ---------- Injuries: ESPN NFL injury report (espn.com/nfl/injuries + ESPN team injury pages) ----------
    Every player ESPN lists, incl. injured reserve / PUP / NFI. Regenerate with tools/injgen.py data/espn_inj.txt "<date>". */
-const INJ_ASOF="Sat Nov 28";
+const INJ_ASOF="Sun Nov 29";
 const INJ={
   ARI:[["Zachary Carter", "DT", "IR", "Knee", "Dec 6"], ["Jon Gaines II", "G", "Out", "Ankle", "Dec 6"], ["Hunter Long", "TE", "Questionable", "Ankle", "Nov 29"], ["Jeremiyah Love", "RB", "IR", "Ankle", "Dec 6"], ["Carson Beck", "QB", "Out", "Back", "Dec 6"], ["Karson Sharar", "LB", "Questionable", "Groin", "Nov 29"]],
   ATL:[["Matthew Bergeron", "G", "Out", "Back", "Dec 6"], ["DeMarcco Hellams", "S", "Out", "Foot", "Dec 6"], ["Billy Bowman Jr.", "CB", "Out", "Hamstring", "Dec 6"], ["Zachariah Branch", "WR", "Out", "Hamstring", "Dec 6"], ["Jahan Dotson", "WR", "Out", "Hamstring", "Dec 6"]],

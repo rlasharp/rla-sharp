@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 04:16Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 05:36Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -16,7 +16,7 @@ Michael Ajayi|F|Day-To-Day|lower leg|Nov 28
 Dennis Schroder|G|Out|hamstring strain|Dec 12
 Kon Knueppel|G|Out|hamstring strain|Dec 12
 #Chicago Bulls
-Josh Giddey|G|Out|ankle soreness|Dec 1
+Josh Giddey|G|Day-To-Day|ankle soreness|Dec 1
 Norman Powell|G|Out|hamstring strain|Dec 1
 Caleb Wilson|F|Out|hand|Dec 13
 #Cleveland Cavaliers
@@ -42,10 +42,10 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 Moses Moody|G|Out|knee surgery|Dec 1
 Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
-Steven Adams|C|Out|knee|Nov 30
+Steven Adams|C|Day-To-Day|knee|Nov 30
 #Indiana Pacers
+Quenton Jackson|G|Day-To-Day|personal|Dec 1
 Johnny Furphy|G|Out|knee surgery|Dec 13
-Quenton Jackson|G|Out|personal|Dec 1
 Tyrese Haliburton|G|Out|hamstring strain|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
@@ -61,11 +61,11 @@ Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Dec 1
 #Milwaukee Bucks
+Kyle Kuzma|F|Day-To-Day|foot soreness|Nov 30
+Jaime Jaquez Jr.|F|Day-To-Day|ankle|Nov 30
+Kasparas Jakucionis|G|Day-To-Day|ankle|Nov 30
+Tyler Herro|G|Day-To-Day|foot soreness|Nov 30
 Myles Turner|C|Day-To-Day|leg|Nov 30
-Kasparas Jakucionis|G|Out|ankle|Nov 30
-Jaime Jaquez Jr.|F|Out|ankle|Nov 30
-Tyler Herro|G|Out|foot soreness|Nov 30
-Kyle Kuzma|F|Out|foot soreness|Nov 30
 #Minnesota Timberwolves
 Rudy Gobert|C|Day-To-Day|foot soreness|Nov 29
 LaMelo Ball|G|Out|ankle|Dec 1
@@ -98,11 +98,11 @@ Izaiyah Nelson|F|Out|ankle surgery|Nov 29
 Noah Penda|F|Out|hamstring strain|Nov 29
 Paolo Banchero|F|Out|ankle sprain|Nov 29
 #Philadelphia 76ers
-Dean Wade|F|Out|hamstring|Dec 1
-Dominick Barlow|F|Out|back|Dec 1
-Joel Embiid|C|Out|foot plantar fasciitis|Dec 1
-LeBron James|F|Out|back|Dec 1
-Jaylen Brown|G|Out|hamstring|Dec 1
+Dean Wade|F|Day-To-Day|hamstring|Dec 1
+LeBron James|F|Day-To-Day|back|Dec 1
+Joel Embiid|C|Day-To-Day|foot plantar fasciitis|Dec 1
+Jaylen Brown|G|Day-To-Day|hamstring|Dec 1
+Dominick Barlow|F|Day-To-Day|back|Dec 1
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Mark Williams|C|Out|shoulder surgery|Feb 3
