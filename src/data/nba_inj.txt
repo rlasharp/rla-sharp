@@ -1,6 +1,6 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 01:55Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 02:15Z
 #Atlanta Hawks
-Jock Landale|C|Out|hip inflammation|Nov 29
+Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Dec 12
