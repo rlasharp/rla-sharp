@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 01:57Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 03:33Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zachary Carter|DT|IR|Knee|Dec 6
@@ -44,8 +44,8 @@ Elijah Hicks|S|Out|Concussion|Dec 6
 Kyler Gordon|CB|Out|Shoulder|Dec 6
 Roschon Johnson|RB|Out|Ankle|Dec 6
 #CIN
-Andrei Iosivas|WR|Questionable|Thumb|Nov 29
 Jalen Davis|CB|IR|Hamstring|Dec 6
+Andrei Iosivas|WR|Questionable|Thumb|Nov 29
 Dalton Risner|G|Out|Knee|Dec 6
 Tee Higgins|WR|Questionable|Hamstring|Nov 29
 Oren Burks|LB|IR|Groin|Dec 20
@@ -124,9 +124,9 @@ Jaylon Moore|OT|Out|Ankle|Dec 3
 Ben VanSumeren|FB|IR|Knee|Dec 27
 #LV
 Darrell Luter Jr.|CB|Out|Knee|Dec 13
-Patrick Johnson|DE|Questionable|Neck|Nov 29
-Tim Keenan III|DT|IR|Knee|Jan 3
 Jackson Powers-Johnson|G|IR|Achilles|Jan 3
+Tim Keenan III|DT|IR|Knee|Jan 3
+Patrick Johnson|DE|Questionable|Neck|Nov 29
 Adam Butler|DT|Out|Concussion|Dec 13
 Tonka Hemingway|DT|Out|Upper Body|Dec 13
 JJ Pegues|DT|Questionable|Elbow|Nov 29
@@ -238,6 +238,7 @@ SirVocea Dennis|LB|Questionable|Back|Nov 30
 Christian Rozeboom|LB|IR|Finger|Nov 30
 Elijah Simmons|DT|Questionable|Concussion|Nov 30
 #TEN
+Fernando Carmona|G|IR|Ankle|Dec 6
 Terrell Burgess|S|Out|Knee|Dec 6
 Cor'Dale Flott|CB|Out|Neck|Dec 6
 #WAS
