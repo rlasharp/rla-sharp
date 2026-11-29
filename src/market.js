@@ -19,7 +19,7 @@ const MOVE={
  11:{open:{sp:-8.5,tot:46.5},now:{sp:-6.5,tot:47.5,ml:[244,-300]}},
  12:{open:{sp:-13.5,tot:45.5},now:{sp:3,tot:36.5,ml:[-178,150]}},
  13:{open:{sp:-1.5,tot:46.5},now:{sp:6.5,tot:42.5,ml:[-313,254]}},
- 14:{open:{sp:-3.5,tot:48.5},now:{sp:1.5,tot:40.5,ml:[-120,102]}},
+ 14:{open:{sp:-3.5,tot:48.5},now:{sp:1.5,tot:40.5,ml:[-120,101]}},
  15:{open:{sp:3,tot:48.5},now:{sp:-6,tot:37.5,ml:[210,-255]}}};
 // [awayLine,price,book],[homeLine,price,book] · ml [price,book] x2 · tot [line,price,book] over/under
 const BEST={};

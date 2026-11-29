@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 19:35Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 19:57Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -6,7 +6,7 @@ CJ McCollum|G|Out|calf strain|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Dec 12
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Mitchell Robinson|C|Out|illness|Nov 29
+Mitchell Robinson|C|Out|illness|Nov 30
 #Brooklyn Nets
 Moritz Wagner|C|Day-To-Day|knee soreness|Nov 30
 Nolan Traore|G|Out|hamstring strain|Jan 27
@@ -49,7 +49,7 @@ Tyrese Haliburton|G|Out|hamstring strain|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
 Yanic Konan Niederhauser|C|Day-To-Day|toe|Nov 29
-Bradley Beal|G|Out|knee inflammation|Nov 29
+Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Memphis Grizzlies
 Zach Edey|C|Out|ankle soreness|Dec 1
@@ -114,7 +114,7 @@ Damian Lillard|G|Out|calf soreness|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Zach LaVine|G|Day-To-Day|knee soreness|Nov 29
+Zach LaVine|G|Day-To-Day|knee soreness|Nov 30
 Maxime Raynaud|C|Out|knee dislocated|Dec 2
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
