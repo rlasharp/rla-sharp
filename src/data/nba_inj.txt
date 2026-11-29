@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 19:57Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 20:53Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -53,12 +53,13 @@ Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Memphis Grizzlies
 Zach Edey|C|Out|ankle soreness|Dec 1
-Isaiah Stewart|C|Day-To-Day|hip soreness|Nov 29
 Scotty Pippen Jr.|G|Out|back soreness|Dec 12
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Dec 1
+#Miami Heat
+Giannis Antetokounmpo|F|Day-To-Day|achilles|Nov 29
 #Milwaukee Bucks
 Kyle Kuzma|F|Day-To-Day|foot soreness|Nov 30
 Jaime Jaquez Jr.|F|Day-To-Day|ankle|Nov 30
@@ -114,12 +115,11 @@ Damian Lillard|G|Out|calf soreness|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Zach LaVine|G|Day-To-Day|knee soreness|Nov 30
+Zach LaVine|G|Out|knee soreness|Nov 30
 Maxime Raynaud|C|Out|knee dislocated|Dec 2
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Tobias Harris|F|Out|calf strain|Dec 3
-Keldon Johnson|F|Day-To-Day|knee soreness|Nov 29
 Jayden Quaintance|F|Out|knee surgery|Dec 3
 #Toronto Raptors
 Immanuel Quickley|G|Day-To-Day|foot soreness|Nov 29
@@ -128,7 +128,6 @@ Ja'Kobe Walter|G|Day-To-Day|quadriceps bruise|Nov 29
 Kawhi Leonard|F|Out|knee inflammation|Dec 3
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
-Mo Bamba|C|Day-To-Day|illness|Nov 29
 Svi Mykhailiuk|G|Day-To-Day|calf strain|Nov 29
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
