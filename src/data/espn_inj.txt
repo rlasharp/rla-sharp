@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 13:46Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 15:22Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zachary Carter|DT|IR|Knee|Dec 6
@@ -50,9 +50,9 @@ Dalton Risner|G|Out|Knee|Dec 6
 Tee Higgins|WR|Questionable|Hamstring|Nov 29
 Oren Burks|LB|IR|Groin|Dec 20
 #CLE
+Denzel Boston|WR|Questionable|Quadriceps|Nov 29
 Austin Barber|OT|Questionable|Knee|Nov 29
 Derek Barnett|DE|Out|Hamstring|Dec 6
-Denzel Boston|WR|Questionable|Quadriceps|Nov 29
 #DAL
 Quinnen Williams|DT|Questionable|Back|Dec 7
 Jake Ferguson|TE|Out|Knee|Dec 7
