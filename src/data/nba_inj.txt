@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 16:50Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-29 17:27Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -74,7 +74,7 @@ Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Jaylen Clark|G|Out|hamstring not specified|Nov 29
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
-Bennedict Mathurin|G|Out|foot plantar fasciitis|Nov 29
+Bennedict Mathurin|G|Out|foot plantar fasciitis|Nov 30
 Julian Reese|F|Day-To-Day|knee|Dec 1
 Dejounte Murray|G|Out|ankle|Dec 7
 #New York Knicks
