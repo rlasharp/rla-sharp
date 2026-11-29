@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 17:48Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-11-29 19:35Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zachary Carter|DT|IR|Knee|Dec 6
@@ -8,6 +8,8 @@ Jeremiyah Love|RB|IR|Ankle|Dec 6
 Carson Beck|QB|Out|Back|Dec 6
 Karson Sharar|LB|Questionable|Groin|Nov 29
 #ATL
+Delarrin Turner-Yell|S|Questionable|Wrist|Dec 6
+Mike Ford Jr.|CB|Questionable|Ribs|Nov 29
 Jack Strand|QB|Out|Coach's Decision|Dec 6
 Cameron Williams|OL|Out|Coach's Decision|Dec 6
 Jahan Dotson|WR|Out|Hamstring|Dec 6
@@ -70,7 +72,6 @@ Devin Moore|CB|IR|Hip|Dec 7
 Jaishawn Barham|LB|Out|Coach's Decision|Dec 7
 P.J. Locke|S|Out|Concussion|Dec 7
 Jonathan Mingo|WR|Out|Ankle|Dec 7
-DaRon Bland|CB|IR|Ankle|Dec 27
 #DEN
 Sam Ehlinger|QB|Out|Coach's Decision|Dec 6
 Taylor Rapp|S|Out|Quadriceps|Dec 6
@@ -98,6 +99,9 @@ Jager Burton|C|Out|Coach's Decision|Dec 6
 Mekhi Becton|G|Out|Coach's Decision|Dec 6
 Luke Musgrave|TE|Out|Neck|Feb 15
 #HOU
+Jake Hansen|LB|Questionable|Back|Nov 29
+Will Anderson Jr.|DE|Questionable|Eye|Nov 29
+Wade Woodaz|LB|Questionable|Ankle|Nov 29
 Keylan Rutledge|G|Out|Neck|Dec 6
 Nate Thomas|OT|Out|Coach's Decision|Dec 6
 Brevin Jordan|TE|Out|Finger|Dec 6
@@ -114,6 +118,7 @@ Seth McGowan|RB|Out|Hamstring|Dec 13
 Caden Curry|LB|IR|Wrist|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 10
 #JAX
+Kaevon Merriweather|S|Questionable|Foot|Nov 29
 Danny Striggow|DE|Out|Coach's Decision|Dec 6
 Bhayshul Tuten|RB|Out|Ankle|Dec 6
 Parker Washington|WR|Out|Shoulder|Dec 6
@@ -123,8 +128,8 @@ Jalen Huskey|S|Out|Coach's Decision|Dec 6
 Patrick Mekari|G|IR|Back|Dec 6
 B.J. Green II|DE|IR|Forearm|Dec 6
 #KC
-Trey Smith|G|Questionable|Ankle|Dec 3
 Jalen Royals|WR|Questionable|Ankle|Dec 3
+Trey Smith|G|Questionable|Ankle|Dec 3
 Garrett Nussmeier|QB|Out|Coach's Decision|Dec 3
 Diego Pounds|OT|Out|Coach's Decision|Dec 3
 Melvin Smith Jr.|CB|Out|Coach's Decision|Dec 3
@@ -143,6 +148,7 @@ Adam Butler|DT|Out|Concussion|Dec 13
 Tonka Hemingway|DT|Out|Upper Body|Dec 13
 JJ Pegues|DT|Questionable|Elbow|Nov 29
 #LAC
+Isas Waxter|CB|Out|Personal|Dec 6
 Kendall Williamson|S|Questionable|Calf|Nov 29
 Tuli Tuipulotu|LB|Questionable|Ankle|Nov 29
 Brenen Thompson|WR|Doubtful|Hamstring|Nov 29
@@ -163,8 +169,8 @@ Davante Adams|WR|IR|Hamstring|Dec 13
 Ty Simpson|QB|Out|Coach's Decision|Dec 3
 Darryl Peterson III|LB|Out|Coach's Decision|Dec 3
 Coleman Shelton|C|Out|Hamstring|Dec 13
-Desjuan Johnson|DE|Out|Coach's Decision|Dec 3
 #MIA
+Malik Washington|WR|Questionable|Knee|Nov 29
 Justin Joly|TE|Out|Coach's Decision|Dec 6
 Jaylin Simpson|S|Out|Coach's Decision|Dec 6
 Caedan Wallace|OT|Out|Coach's Decision|Dec 6
@@ -191,6 +197,7 @@ Carlton Davis III|CB|Out|Knee|Dec 6
 Romeo Doubs|WR|IR|Shoulder|Nov 29
 Drake Maye|QB|Out|Lower Leg|Dec 27
 #NO
+Quincy Riley|CB|Questionable|Back|Nov 29
 Asim Richards|OT|Out|Knee|Dec 6
 Taliese Fuaga|OT|Out|Knee|Dec 6
 CJ Donaldson|RB|Out|Coach's Decision|Dec 6
@@ -236,8 +243,6 @@ Gabriel Rubio|DE|Out|Coach's Decision|Dec 6
 Sean Murphy-Bunting|CB|Out|Coach's Decision|Dec 6
 Eli Heidenreich|RB|Out|Coach's Decision|Dec 6
 Gennings Dunker|G|IR|Knee|Dec 6
-Alex Highsmith|LB|Out|Ankle|Dec 6
-Ben Skowronek|WR|IR|Calf|Dec 27
 #SF
 Brock Purdy|QB|Out|Ankle|Dec 6
 Mike Evans|WR|Questionable|Achilles|Nov 29
