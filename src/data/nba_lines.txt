@@ -1,9 +1,9 @@
 # AWAY@HOME|open home spread|open total|home spread|spread price|total|over price|under price|away ML|home ML   (ESPN odds feed, DraftKings) — auto
-# asof: Mon Nov 30, 8:53 AM ET
+# asof: Mon Nov 30, 9:01 AM ET
 WSH@CHA|-2.5|214.5|-3.5|-112|213.5|-107|-113|136|-161
 DEN@DET|-1.5|216.5|-2.5|-106|218.5|-110|-110|109|-129
 OKC@BKN|7.5|226.5|8.5|-104|225.5|-108|-112|-336|270
 LAL@HOU|-7.5|223.5|-7.5|-105|221.5|-112|-108|201|-244
-BOS@DAL|4.5|212.5|2.5|-103|217.5|-113|-107|-142|120
+BOS@DAL|4.5|212.5|2.5|-107|217.5|-113|-107|-142|120
 SA@MIL|14.5|225.5|13.5|-112|224.5|-113|-107|-700|505
 NO@SAC|1.5|226.5|2.5|-106|227.5|-114|-106|-142|120
