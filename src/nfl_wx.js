@@ -1,2 +1,2 @@
-/* NFL kickoff weather — ESPN venues + Open-Meteo forecasts (tools/nflwx.py), Week 12, 2026-11-30T19:45Z */
-var NFL_WX={"wk":12,"at":"2026-11-30T19:45Z","g":{"16":{"stad":"Raymond James Stadium","city":"Tampa, FL","t":69,"wc":3,"pp":17,"sn":0,"ws":4,"wg":11},"2":{"dome":"Ford Field"},"3":{"dome":"AT&T Stadium"},"7":{"dome":"Lucas Oil Stadium"},"9":{"dome":"U.S. Bank Stadium"},"11":{"dome":"Reliant Stadium"},"13":{"dome":"State Farm Stadium"}}};
+/* NFL kickoff weather — ESPN venues + Open-Meteo forecasts (tools/nflwx.py), Week 12, 2026-11-30T21:32Z */
+var NFL_WX={"wk":12,"at":"2026-11-30T21:32Z","g":{"16":{"stad":"Raymond James Stadium","city":"Tampa, FL","t":71,"wc":3,"pp":13,"sn":0,"ws":7,"wg":12},"2":{"dome":"Ford Field"},"3":{"dome":"AT&T Stadium"},"7":{"dome":"Lucas Oil Stadium"},"9":{"dome":"U.S. Bank Stadium"},"11":{"dome":"Reliant Stadium"},"13":{"dome":"State Farm Stadium"}}};
