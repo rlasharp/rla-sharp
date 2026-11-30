@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-30 12:28Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-30 13:53Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 1
 Asa Newell|F|Out|toe|Mar 17
@@ -38,7 +38,7 @@ Taurean Prince|F|Out|knee surgery|Dec 26
 #Golden State Warriors
 Stephen Curry|G|Out|abdomen|Dec 7
 Kristaps Porzingis|C|Out|illness|Jan 2
-Moses Moody|G|Out|knee surgery|Dec 1
+Moses Moody|G|Out|knee surgery|Dec 14
 Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
 Steven Adams|C|Out|knee|Dec 1
@@ -48,32 +48,32 @@ Johnny Furphy|G|Out|knee surgery|Dec 13
 Tyrese Haliburton|G|Out|hamstring strain|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Yanic Konan Niederhauser|C|Out|toe soreness|Dec 1
+Yanic Konan Niederhauser|C|Day-To-Day|toe soreness|Dec 1
 Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Memphis Grizzlies
-Zach Edey|C|Out|ankle soreness|Dec 1
+Zach Edey|C|Day-To-Day|ankle soreness|Dec 1
 Scotty Pippen Jr.|G|Out|back soreness|Dec 12
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
-Richie Saunders|G|Out|knee surgery|Dec 1
+Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
 Myles Turner|C|Out|knee sprain|Dec 2
 #Minnesota Timberwolves
+LaMelo Ball|G|Day-To-Day|ankle|Dec 1
 Jaylen Clark|G|Out|hamstring strain|Dec 10
 Rocco Zikarsky|C|Day-To-Day|ankle sprain|Dec 4
-LaMelo Ball|G|Out|ankle|Dec 1
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
-Zion Williamson|F|Out|thigh|Nov 30
+Zion Williamson|F|Day-To-Day|thigh|Nov 30
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Nov 30
 Julian Reese|F|Day-To-Day|knee|Dec 1
 Dejounte Murray|G|Out|ankle|Dec 7
 #New York Knicks
-Josh Hart|G|Out|calf|Dec 1
-Andre Drummond|C|Out|concussion not specified|Dec 1
+Josh Hart|G|Day-To-Day|calf|Dec 1
+Andre Drummond|C|Day-To-Day|concussion not specified|Dec 1
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 2
 Aday Mara|C|Out|lower leg bruise|Dec 2
@@ -83,11 +83,11 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
+Kevin Porter Jr.|G|Day-To-Day|not injury related|Dec 2
 Paolo Banchero|F|Out|ankle sprain|Dec 6
 Izaiyah Nelson|F|Out|ankle surgery|Dec 6
 Jonathan Isaac|F|Out|knee not specified|Dec 6
 Noah Penda|F|Out|hamstring strain|Dec 6
-Kevin Porter Jr.|G|Out|not injury related|Dec 2
 #Philadelphia 76ers
 Dean Wade|F|Day-To-Day|hamstring|Dec 1
 LeBron James|F|Day-To-Day|back|Dec 1
@@ -98,29 +98,29 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Robert Williams III|C|Day-To-Day|illness|Dec 1
+Damian Lillard|G|Day-To-Day|calf soreness|Dec 1
+Yang Hansen|C|Day-To-Day|ankle sprain|Dec 1
 Deni Avdija|F|Day-To-Day|leg|Dec 1
-Robert Williams III|C|Out|illness|Dec 1
 Chris Youngblood|G|Out|heel bruise|Dec 5
-Yang Hansen|C|Out|ankle sprain|Dec 1
-Damian Lillard|G|Out|calf soreness|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Zach LaVine|G|Out|knee soreness|Nov 30
+Zach LaVine|G|Day-To-Day|knee soreness|Nov 30
 Maxime Raynaud|C|Out|knee dislocated|Dec 2
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Tobias Harris|F|Out|calf strain|Dec 3
-Jayden Quaintance|F|Out|knee surgery|Dec 3
+Tobias Harris|F|Out|calf strain|Dec 4
+Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
-Kawhi Leonard|F|Out|knee inflammation|Dec 3
+Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
-Svi Mykhailiuk|G|Out|calf strain|Dec 1
+Svi Mykhailiuk|G|Day-To-Day|calf strain|Dec 1
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards
-Tristan Vukcevic|F|Out|hip pinched nerve|Nov 30
+Tristan Vukcevic|F|Out|hip pinched nerve|Dec 3
 Reece Beekman|G|Out|shoulder|Dec 3
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2

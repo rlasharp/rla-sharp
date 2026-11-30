@@ -28,10 +28,10 @@ const SLATE = [
  {id:9,away:"ATL",home:"MIN",final:[14,28],when:"Sun Nov 29 · 1:00 PM",wp:null},
  {id:10,away:"TEN",home:"JAX",final:[20,37],when:"Sun Nov 29 · 1:00 PM",wp:null},
  {id:11,away:"BAL",home:"HOU",final:[23,26],when:"Sun Nov 29 · 1:00 PM",wp:null},
- {id:12,away:"NE",home:"LAC",when:"Sun Nov 29 · 4:05 PM",wp:null},
- {id:13,away:"WAS",home:"ARI",when:"Sun Nov 29 · 4:25 PM",wp:null},
- {id:14,away:"SEA",home:"SF",when:"Sun Nov 29 · 4:25 PM",wp:null},
- {id:15,away:"LV",home:"CLE",when:"Sun Nov 29 · 8:20 PM",wp:null,tv:"SNF"},
+ {id:12,away:"NE",home:"LAC",final:[35,10],when:"Sun Nov 29 · 4:05 PM",wp:null},
+ {id:13,away:"WAS",home:"ARI",final:[27,17],when:"Sun Nov 29 · 4:25 PM",wp:null},
+ {id:14,away:"SEA",home:"SF",final:[17,20],when:"Sun Nov 29 · 4:25 PM",wp:null},
+ {id:15,away:"LV",home:"CLE",final:[16,13],when:"Sun Nov 29 · 8:20 PM",wp:null,tv:"SNF"},
  {id:16,away:"CAR",home:"TB",when:"Mon Nov 30 · 8:15 PM",wp:null,tv:"MNF"}
 ];
 // REAL lines: DraftKings via ESPN, Mon Nov 23 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]
@@ -49,7 +49,7 @@ const LINES = {
  12:{sp:3,ml:[-178,150],tot:36.5},
  14:{sp:1.5,ml:[-117,-101],tot:40.5},
  15:{sp:-5.5,ml:[207,-250],tot:38.5},
- 16:{sp:-3,ml:[143,-170],tot:43.5}
+ 16:{sp:-3.5,ml:[159,-190],tot:43.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};
