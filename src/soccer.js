@@ -64,7 +64,7 @@ function socMatchVal(r,k){const h=r[7]||[],a=r[8]||[];if(k==="goals")return r[5]
   if(k==="fouls")return h[3]==null||a[3]==null?null:h[3]+a[3];return null}
 function socHit(tid,k,line,n){const R=socTeamRes(tid).slice(-(n||10)).map(r=>socMatchVal(r,k)).filter(v=>v!=null);return [R.filter(v=>v>line).length,R.length,R]}
 function socEdgeCls(e){return e==null?"":e>=.05?"up":e<=-.05?"dn":""}
-function socRefRow(c,name){if(!name)return null;const L=(SOC_REF||{})[c]||[];return L.find(x=>x[0]&&x[0].toLowerCase()===name.toLowerCase())||null}
+function socRefRow(c,name){if(!name)return null;const L=(SOC_REF||{})[c]||[];return L.find(x=>x[0]&&x[0].toLowerCase()===name.toLowerCase()&&x[1]&&x[4]!=null)||null}
 function socRefAvg(c){const L=((SOC_REF||{})[c]||[]).filter(x=>x[1]&&x[4]!=null);const m=L.reduce((a,x)=>a+x[1],0);return m?L.reduce((a,x)=>a+x[1]*x[4],0)/m:null}
 const SOC_WX={0:"☀️ Clear",1:"🌤️ Mostly clear",2:"⛅ Partly cloudy",3:"☁️ Cloudy",45:"🌫️ Fog",48:"🌫️ Fog",51:"🌦️ Light drizzle",53:"🌦️ Drizzle",55:"🌧️ Heavy drizzle",56:"🌧️ Freezing drizzle",57:"🌧️ Freezing drizzle",
   61:"🌧️ Light rain",63:"🌧️ Rain",65:"🌧️ Heavy rain",66:"🌧️ Freezing rain",67:"🌧️ Freezing rain",71:"🌨️ Light snow",73:"🌨️ Snow",75:"❄️ Heavy snow",77:"🌨️ Snow grains",80:"🌦️ Showers",81:"🌧️ Showers",82:"⛈️ Heavy showers",85:"🌨️ Snow showers",86:"❄️ Snow showers",95:"⛈️ Thunderstorm",96:"⛈️ Thunderstorm, hail",99:"⛈️ Thunderstorm, hail"};
