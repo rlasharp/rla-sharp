@@ -50,11 +50,11 @@ function nhPropRows(){return (NHL_PROPS||[]).filter(r=>NH_MK[r[1]]&&nhWho(r[0]))
 function nhOutNow(nm){const r=typeof nhInjOf!=="undefined"&&nhInjOf(nm);return !!(r&&/out|reserve|ir\b|suspen/i.test(r[2]))}
 /* Nov 12 2026 review: anytime-goal props went 2-14 and plus-money long shots 5-19 in our tracking — not ranked any more */
 function nhQualOk(k,odds){return k!=="hanyG"&&k!=="hgoals"&&odds<=150}
-function nhBest(){const out=[];for(const r of nhPropRows()){const [nm,k,line,o,u]=r,w=nhWho(nm),g=w&&nhGameOf(w.tm);if(!g||nhStarted(g)||!NH_MK[k][3]||nhOutNow(nm))continue;
+function nhBest(all){const out=[];for(const r of nhPropRows()){const [nm,k,line,o,u]=r,w=nhWho(nm),g=w&&nhGameOf(w.tm);if(!g||nhStarted(g)||!NH_MK[k][3]||nhOutNow(nm))continue;
   for(const [side,odds] of [["o",o],["u",u]]){if(odds==null||!nhQualOk(k,odds))continue;const s=nhScore(nm,k,line,side);if(!s||s.ns<5)continue;const imp=nhImp(odds);
     /* calibrated chance (same method as NBA): fair price from both sides (vig removed), moved toward his hit rates only partway */
     const fair=o!=null&&u!=null?(side==="o"?nhImp(o)/(nhImp(o)+nhImp(u)):nhImp(u)/(nhImp(o)+nhImp(u))):imp/1.045,nEff=Math.min(25,s.n10+.5*s.ns),w=.4*nEff/(nEff+10),p0=Math.max(.03,Math.min(.9,fair+w*(s.p-fair))),cm=typeof xCalM!=="undefined"?xCalM("nhl",side,k):1;
-    const sc=Object.assign({},s,{raw:s.p,fair,p0,cm,p:Math.max(.03,Math.min(.9,fair+cm*(p0-fair)))});if(sc.p-imp>0&&(typeof xCutOk==="undefined"||xCutOk("nhl",{odds,k,side})))out.push({nm,k,line,side,odds,s:sc,edge:sc.p-imp,g})}}
+    const sc=Object.assign({},s,{raw:s.p,fair,p0,cm,p:Math.max(.03,Math.min(.9,fair+cm*(p0-fair)))});if((all||sc.p-imp>0)&&(typeof xCutOk==="undefined"||xCutOk("nhl",{odds,k,side})))out.push({nm,k,line,side,odds,s:sc,edge:sc.p-imp,g})}}
   return out.sort((a,b)=>b.edge-a.edge)}
 /* matchup for an NHL prop: skaters — how many goals / shots the opponent allows (rank 23-32 of 32 = gives up a lot → helps the over);
    goalie saves — how many shots the opponent takes (top 10 → helps the over). 1 helps this side, -1 tough, 0 neutral */
@@ -218,6 +218,10 @@ function nhGoalieCard(g){
   const side=t=>{const L=nhGoalies(t),p=nhProbable(t);return `<div><h3 style="margin:0 0 6px">${nhBadge(t)} ${nhE(nhTm(t))}</h3>${p?`<div class="small" style="margin-bottom:4px">🥅 <b>Starting: ${nhE(p.nm)}</b> ${nhGoalieTag(t,p)} <span class="small">${nhE(p.why)}</span></div>`:""}
     ${L.map(x=>`<div class="nhgl">${nhGoalieLine(x)}</div>`).join("")||`<div class="small">No goalie data.</div>`}</div>`};
   return `<div class="card" style="margin-top:12px"><h2>Goalies</h2><div class="grid g2">${side(g.a)}${side(g.h)}</div><div class="small" style="margin-top:6px">Starters are confirmed by teams shortly before the game — check before betting saves or totals.</div></div>`}
+/* 🔥 top 5 props for one game (Overview tab: with a link to the Props tab) */
+function nhGameBestCard(g,ov){if(nhStarted(g)||typeof gpBestCard==="undefined")return "";
+  const mine=L=>L.filter(b=>b.g&&String(b.g.id)===String(g.id)),best=mine(nhBest()).slice(0,5),near=best.length?[]:mine(nhBest(true)).slice(0,5);
+  return gpBestCard((best.length?best:near).map((b,i)=>nhBestRow(b,i)),ov?"#":"",ov?nhPropRows().filter(r=>[g.a,g.h].includes(nhWho(r[0]).tm)).length:0,'data-nhtab="props"',!best.length)}
 function nhGameProps(g){
   if(nhStarted(g))return `<div class="info"><span>🔒 This game has started — pregame props are closed.</span></div>`;
   const tms=[g.a,g.h],all=nhPropRows().filter(r=>tms.includes(nhWho(r[0]).tm));
@@ -226,7 +230,7 @@ function nhGameProps(g){
   const by={};all.filter(r=>(tf==="all"||nhWho(r[0]).tm===tf)&&(mf==="all"||r[1]===mf)).forEach(r=>(by[r[0]]=by[r[0]]||[]).push(r));
   const order=Object.keys(by).sort((x,y)=>{const X=nhWho(x),Y=nhWho(y);return (X.tm===g.a?0:1)-(Y.tm===g.a?0:1)||((Y.s&&Y.s[3])||0)-((X.s&&X.s[3])||0)});
   const chip=(a,v,l,on)=>`<button class="btn${on?" on":""}" data-${a}="${v}">${l}</button>`;
-  return `${typeof xParlayCard!=="undefined"?xParlayCard(nhlParlayLegs(g)):""}${typeof prlGameHtml!=="undefined"?prlGameHtml("nhl",g.id):""}<div class="gpf"><div class="seg">${chip("nhgp","all","Both teams",tf==="all")}${tms.map(t=>chip("nhgp",t,`${nhBadge(t)} ${nhE(t)}`,tf===t)).join("")}</div>
+  return `${typeof xParlayCard!=="undefined"?xParlayCard(nhlParlayLegs(g)):""}${typeof prlGameHtml!=="undefined"?prlGameHtml("nhl",g.id):""}${nhGameBestCard(g)}<div class="gpf"><div class="seg">${chip("nhgp","all","Both teams",tf==="all")}${tms.map(t=>chip("nhgp",t,`${nhBadge(t)} ${nhE(t)}`,tf===t)).join("")}</div>
    <div class="seg">${chip("nhgm","all","All",mf==="all")}${mks.map(m=>chip("nhgm",m,NH_MK[m][0],mf===m)).join("")}</div></div>
    ${order.map(nm=>nhPlayerLines(nm,by[nm],true)).join("")}`}
 /* one card per player with every prop line */
@@ -500,7 +504,7 @@ function nhlGame(el,id){
       pick=`<b>${nhE(nhTm(w))} ${ws}–${ls}</b> <span class="small">${Math.round((hw?pr.hwin:1-pr.hwin)*100)}% to win · projected goals ${nhXg(pr,hw)}</span>${e?`<div class="small">Best edge vs the books: <b>${e.mk==="Moneyline"?"":nhE(e.mk.replace(/ total$/,""))+" "}${nhE(e.pick)}</b> ${nhOdds(e.odds)} · our ${Math.round(e.me*100)}% vs ${Math.round(e.bk*100)}%</div>`:""}`}
     return gpSummary({sp:"nhl",teams:[g.a,g.h],pick,props:bp.map(b=>gpPropLine(b.nm,b.k==="hanyG"?(b.side==="o"?"to score":"no goal"):(b.side==="o"?"Over":"Under"),b.k==="hanyG"?"":b.line,b.k==="hanyG"?"":NH_MK[b.k][1],b.odds,b.s.p,"#nhl-player-"+encodeURIComponent(b.nm)+"~"+b.k))})};
   const body={
-    overview:()=>summary()+nhHero(g,"lines")+(typeof xaGoalieNote!=="undefined"?xaGoalieNote(g)+xaPmLine("nhl",g.a,g.h):"")
+    overview:()=>summary()+nhGameBestCard(g,true)+nhHero(g,"lines")+(typeof xaGoalieNote!=="undefined"?xaGoalieNote(g)+xaPmLine("nhl",g.a,g.h):"")
       +gpMerge("What matters","gpwm",[nhQuick(g),(typeof xfNhl!=="undefined"?xfNhl(g):""),(typeof fxNhl!=="undefined"?fxCard(fxNhl(g),"Meetings last season and this season, and this season's results."):"")])
       +gpMerge("Injuries","gpinj",[nhInjCard(g),(typeof xaKeyOutCard!=="undefined"?xaKeyOutCard("nhl",g.a,g.h):""),(typeof woCard!=="undefined"?woCard("nhl",g.a,g.h,nhTm):"")])
       +gpMerge("Latest news","gpone",[typeof newsCard!=="undefined"?newsCard("nhl",{teams:[g.a,g.h]},"Latest news: "+nhTm(g.a)+" & "+nhTm(g.h)):""]),

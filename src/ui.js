@@ -155,6 +155,7 @@ function viewGame(id){
     if(T==="ov"){const pj=typeof projScore!=="undefined"?projScore(g):null,bp=(typeof nflBest!=="undefined"?nflBest():[]).filter(b=>b.g&&b.g.id===g.id&&b.sc>=.45).slice(0,2);
       return gpSummary({sp:"nfl",teams:[g.away,g.home],pick:pj?`<b>${esc(short(pj.win))} ${Math.max(pj.a,pj.h)}–${Math.min(pj.a,pj.h)}</b> <span class="small">our projected score</span>`:"",
         props:bp.map(b=>gpPropLine(b.name,b.side==="o"?"Over":"Under",b.line,(MARKETS[b.k]||{n:b.k}).n,b.odds,b.sc,"#props/"+encodeURIComponent(b.name)+"/"+b.k))})
+      +nflGameBestCard(g,true)
       +`   <div class="section"><h2>The lines</h2><div class="grid g3">${lineCard("Moneyline","ml",g)}${lineCard("Spread","sp",g)}${lineCard("Total","tot",g)}</div>
     <p class="note" style="margin-top:8px">${PROJ_NOTE} ${splitsSrc(g)}</p>${typeof xaPmLine!=="undefined"?xaPmLine("nfl",g.away,g.home):""}</div>
 ${nflEdgesCard(g)}`
@@ -182,7 +183,7 @@ ${nflEdgesCard(g)}`
     <p class="note" style="margin-top:8px">Defense coverage rates: <a href="${COV_SRC}" target="_blank" rel="noopener">Sharp Football Analysis</a>, updated Oct 27, 2026.</p></div>
 `})()}
    <a class="btn" href="#game-${g.id}-props" style="display:block;text-align:center;margin-top:14px">🎯 See every player prop in this game →</a>`}`;
-  if(tabP)nflWireGameProps(g);else nflGsWire(g);
+  if(tabP)nflWireGameProps(g);else{nflGsWire(g);document.querySelectorAll("#v-game .gpbest [data-nflp]").forEach(el=>el.onclick=()=>{S.prop={player:el.dataset.nflp.replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"'),market:el.dataset.k,open:true};location.hash="props"})}
   document.querySelectorAll("#v-game [data-nfgt]").forEach(a=>a.onclick=e=>{e.preventDefault();S.gtab=a.dataset.nfgt;if(tabP){location.hash="game-"+id;return}const y=scrollY;viewGame(id);scrollTo(0,y)});
   window.scrollTo(0,0);
 }
@@ -195,6 +196,11 @@ function nflGamePropCount(g){if(g.final||g.next||nflStarted(g))return 0;return n
 function nflGameTabs(g,tabP){if(g.final)return "";const n=nflGamePropCount(g),T=tabP?"props":({inj:"ov"}[S.gtab]||S.gtab||"ov"),h=`#game-${g.id}`;
   return gpTabs(T,[["ov","Overview",h,'data-nfgt="ov"'],["mu","Matchup",h,'data-nfgt="mu"'],["tr","Trends",h,'data-nfgt="tr"'],["h2h","H2H",h,'data-nfgt="h2h"'],...(g.next?[]:[["props",`Props${n?` <small>${n}</small>`:""}`,h+"-props"]])])}
 let NFL_GPT="all",NFL_GPP="all",NFL_GPM="all";   /* game props filters: team, position, prop */
+/* 🔥 top 5 props for one game (Overview tab: with a link to the Props tab) */
+function nflGameBestCard(g,ov){if(g.final||g.next||(typeof nflStarted!=="undefined"&&nflStarted(g))||typeof nflBest==="undefined"||typeof gpBestCard==="undefined")return "";
+  const tms=[g.away,g.home],best=nflBest().filter(b=>tms.includes(b.pl.team)).slice(0,5);let near=[];
+  if(!best.length&&typeof nflEval!=="undefined"){for(const key of Object.keys(REAL_PROPS)){const [name,k]=key.split("|"),pl=PINFO[name];if(!pl||!tms.includes(pl.team))continue;for(const side of ["o","u"]){const e=nflEval(name,k,side);if(e)near.push(e)}}near=near.sort((a,b)=>b.edge-a.edge).slice(0,5)}
+  return gpBestCard((best.length?best:near).map(nflBestRow),ov?`#game-${g.id}-props`:"",ov?nflGamePropCount(g):0,"",!best.length)}
 function nflGameProps(g){
   if(nflStarted(g))return `<div class="info"><span>🔒 This game has kicked off — pregame player props are closed.</span></div>`;
   const tms=[g.away,g.home],P=nflGamePlayers(g);
@@ -205,7 +211,7 @@ function nflGameProps(g){
   const P2=P1.filter(p=>NFL_GPP==="all"||p.pos===NFL_GPP),mkL=Object.keys(MARKETS).filter(m=>P2.some(p=>marketsFor(p.pos).includes(m)&&realProp(p.name,m)));if(!mkL.includes(NFL_GPM))NFL_GPM="all";
   const list=P2.filter(p=>NFL_GPM==="all"||(marketsFor(p.pos).includes(NFL_GPM)&&realProp(p.name,NFL_GPM)));
   const nMk=m=>P2.filter(p=>marketsFor(p.pos).includes(m)&&realProp(p.name,m)).length;
-  return `${typeof xParlayCard!=="undefined"?xParlayCard(nflParlayLegs(g),"",1):""}${typeof prlGameHtml!=="undefined"?prlGameHtml("nfl",g.id):""}${best.length?`<div class="card"><h2 style="margin-bottom:2px">🔥 Best props in this game</h2><div class="small" style="margin-bottom:8px">Ranked by how far our chance of winning beats the chance the odds imply.</div><div class="bpc">${best.map(nflBestRow).join("")}</div></div>`:""}
+  return `${typeof xParlayCard!=="undefined"?xParlayCard(nflParlayLegs(g),"",1):""}${typeof prlGameHtml!=="undefined"?prlGameHtml("nfl",g.id):""}${nflGameBestCard(g)}
   <div class="info" style="margin-top:10px"><span>🔗 <b>Building a same-game parlay?</b> Tap a price → <b>Add to parlay</b>. Your parlay slip checks past games to show which legs tend to hit together and which work against each other.</span></div>
   <div class="gpf"><div class="seg"><button class="btn${tf==="all"?" on":""}" data-ngpt="all">Both teams</button>${tms.map(t=>`<button class="btn${tf===t?" on":""}" data-ngpt="${t}">${badge(t)} ${esc(short(t))}</button>`).join("")}</div></div>
   <div class="gpf gpmk"><div class="seg"><button class="btn${NFL_GPP==="all"?" on":""}" data-ngpp="all">All positions</button>${posL.map(x=>`<button class="btn${NFL_GPP===x?" on":""}" data-ngpp="${x}">${x}</button>`).join("")}</div></div>
