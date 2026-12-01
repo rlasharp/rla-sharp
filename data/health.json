@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-01T22:39:16+00:00",
+  "at": "2026-12-01T22:40:56+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 68 games kept (0 new), 1452 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 8 games, 0 confirmed / 80 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 0 summaries checked, 303 games cached\nNBA refs: 7 crews posted today\nliveprops: 1066 feed lines merged (0 skipped from other days), 1022 total, unmatched names: []\nNo plays qualify yet for 2026-12-01 \u2014 not locking.\nNBA data: teams 30, results 303 (through 2026-11-30), players 484, slate 8, lines 8, props 1022, inj teams 29, prev-season players 222, play log 47, adv 436, qtr games 303, h2h 4/2/4/4/2/4/4/4\ntrack: nba 2026-12-01: snapshot 10 props, 8 games \u00b7 graded: NHL plays 19-15, best props NBA 94-104 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-01T22:38:42Z)\n"
+  "summary": "NBA finals from ESPN: 68 games kept (0 new), 1452 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 8 games, 0 confirmed / 80 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 0 summaries checked, 303 games cached\nNBA refs: 7 crews posted today\nliveprops: 1066 feed lines merged (0 skipped from other days), 1022 total, unmatched names: []\nNo plays qualify yet for 2026-12-01 \u2014 not locking.\nNBA data: teams 30, results 303 (through 2026-11-30), players 484, slate 8, lines 8, props 1022, inj teams 29, prev-season players 222, play log 47, adv 436, qtr games 303, h2h 4/2/4/4/2/4/4/4\ntrack: nba 2026-12-01: snapshot 10 props, 8 games \u00b7 graded: NHL plays 19-15, best props NBA 94-104 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-01T22:40:21Z)\n"
  },
  "site": {
   "at": "2026-12-01T22:24:53+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-01T22:39:16+00:00",
+  "at": "2026-12-01T22:40:56+00:00",
   "ok": true,
   "issue": "",
   "gen": "Tue Dec 1 5:21 PM ET",
@@ -6571,7 +6571,7 @@
    "published": true
   },
   {
-   "at": "2026-12-01T22:39:16+00:00",
+   "at": "2026-12-01T22:40:56+00:00",
    "what": "nba",
    "ok": true,
    "site_ok": true,
