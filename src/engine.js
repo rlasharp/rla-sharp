@@ -34,20 +34,20 @@ const SLATE = [
 ];
 // REAL lines: DraftKings via ESPN, Tue Dec 1 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]
 const LINES = {
- 1:{sp:2.5,ml:[-130,110],tot:43.5},
- 2:{sp:5.5,ml:[-253,208],tot:52.5},
- 3:{sp:-3.5,ml:[160,-191],tot:47.5},
- 4:{sp:7,ml:[-355,285],tot:43.5},
- 5:{sp:5.5,ml:[-265,218],tot:47.5},
- 6:{sp:7,ml:[-329,265],tot:44.5},
- 7:{sp:6.5,ml:[-292,239],tot:46.5},
- 8:{sp:-7,ml:[293,-367],tot:40.5},
- 9:{sp:-14.5,ml:[770,-1260],tot:35.5},
- 10:{sp:4.5,ml:[-220,183],tot:38.5},
- 11:{sp:-6.5,ml:[241,-296],tot:43.5},
- 12:{sp:9.5,ml:[-507,388],tot:42.5},
- 13:{sp:2.5,ml:[-148,126],tot:40.5},
- 14:{sp:-6.5,ml:[248,-306],tot:51.5}
+ 1:{sp:2.5,ml:[-128,109],tot:43.5},
+ 2:{sp:5.5,ml:[-264,216],tot:54.5},
+ 3:{sp:-3.5,ml:[161,-192],tot:46.5},
+ 4:{sp:6.5,ml:[-306,249],tot:43.5},
+ 5:{sp:5.5,ml:[-264,218],tot:45.5},
+ 6:{sp:7,ml:[-335,270],tot:43.5},
+ 7:{sp:6.5,ml:[-288,236],tot:46.5},
+ 8:{sp:-7,ml:[302,-379],tot:40.5},
+ 9:{sp:-16.5,ml:[900,-1580],tot:36.5},
+ 10:{sp:4.5,ml:[-216,180],tot:38.5},
+ 11:{sp:-6.5,ml:[240,-294],tot:43.5},
+ 12:{sp:9.5,ml:[-506,387],tot:42.5},
+ 13:{sp:2.5,ml:[-138,118],tot:39.5},
+ 14:{sp:-6.5,ml:[244,-299],tot:51.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};
