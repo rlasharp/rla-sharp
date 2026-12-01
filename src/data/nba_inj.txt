@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-11-30 23:37Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-01 01:36Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 4
 Asa Newell|F|Out|toe|Mar 17
@@ -6,7 +6,6 @@ CJ McCollum|G|Out|calf strain|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Dec 12
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Mitchell Robinson|C|Out|illness|Nov 30
 Paul George|F|Out|rest|Dec 2
 #Brooklyn Nets
 Moritz Wagner|C|Out|knee soreness|Dec 7
@@ -32,12 +31,11 @@ Tarik Biberovic|F|Out|heel inflammation|Dec 4
 DeMar DeRozan|G|Out|back spasms|Dec 2
 Aaron Gordon|F|Out|rest|Dec 2
 Christian Braun|G|Out|illness|Dec 2
-Jamal Murray|G|Out|rest|Dec 2
+Jamal Murray|G|Out|knee|Dec 2
 Spencer Jones|F|Out|thumb sprain|Dec 2
 #Detroit Pistons
-Paul Reed|F|Day-To-Day|wrist sprain|Nov 30
-Kevin Huerter|G|Day-To-Day|calf bruise|Nov 30
-Duncan Robinson|F|Out|quadriceps strain|Nov 30
+Paul Reed|F|Out|wrist sprain|Dec 2
+Kevin Huerter|G|Out|calf bruise|Dec 2
 Jalen Duren|C|Out|hamstring strain|Dec 2
 Cade Cunningham|G|Out|knee|Dec 2
 Ebuka Okorie|G|Out|oblique strain|Dec 13
@@ -73,8 +71,8 @@ Richie Saunders|G|Out|knee surgery|Jan 18
 Pelle Larsson|G|Day-To-Day|hip inflammation|Dec 1
 Giannis Antetokounmpo|F|Day-To-Day|lower leg not specified|Dec 1
 #Milwaukee Bucks
+Jaime Jaquez Jr.|F|Out|ankle|Dec 2
 Kasparas Jakucionis|G|Out|ankle|Dec 2
-Jaime Jaquez Jr.|F|Day-To-Day|ankle|Nov 30
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 LaMelo Ball|G|Out|ankle|Dec 2
@@ -113,11 +111,11 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Chris Youngblood|G|Out|heel bruise|Dec 1
 Robert Williams III|C|Day-To-Day|illness|Dec 1
-Damian Lillard|G|Day-To-Day|calf soreness|Dec 1
-Yang Hansen|C|Day-To-Day|ankle sprain|Dec 1
-Deni Avdija|F|Day-To-Day|leg|Dec 1
-Chris Youngblood|G|Out|heel bruise|Dec 5
+Yang Hansen|C|Out|ankle sprain|Dec 3
+Damian Lillard|G|Out|calf soreness|Dec 3
+Deni Avdija|F|Day-To-Day|quadriceps bruise|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
@@ -125,7 +123,6 @@ Maxime Raynaud|C|Out|knee dislocated|Dec 2
 Zach LaVine|G|Out|knee soreness|Dec 2
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Keldon Johnson|F|Day-To-Day|knee soreness|Nov 30
 Dylan Harper|G|Out|hip|Dec 2
 Victor Wembanyama|F|Out|back|Dec 2
 Tobias Harris|F|Out|calf strain|Dec 4
@@ -135,7 +132,7 @@ Allen Graves|F|Day-To-Day|hip|Dec 1
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
-Svi Mykhailiuk|G|Day-To-Day|calf strain|Dec 1
+Svi Mykhailiuk|G|Out|calf strain|Dec 3
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards
