@@ -1,2 +1,2 @@
 /* NBA lines for upcoming games — ESPN odds feed (tools/auto_espn.py lines-next) */
-var NBA_LINES_NEXT={"2026-12-04|PHI@ATL":{"open":{"sp":3.5,"tot":227.5},"sp":1.5,"spx":-106.0,"tot":229.5,"ox":-107.0,"ux":-113.0,"mla":-123.0,"mlh":104.0,"at":"2026-12-01T07:22Z"},"2026-12-04|SA@DAL":{"open":{"sp":9.5,"tot":221.5},"sp":8.5,"spx":-110.0,"tot":223.5,"ox":-105.0,"ux":-115.0,"mla":-310.0,"mlh":251.0,"at":"2026-12-01T07:22Z"}};
+var NBA_LINES_NEXT={"2026-12-04|PHI@ATL":{"open":{"sp":3.5,"tot":227.5},"sp":1.5,"spx":-106.0,"tot":229.5,"ox":-108.0,"ux":-112.0,"mla":-124.0,"mlh":105.0,"at":"2026-12-01T13:41Z"},"2026-12-04|SA@DAL":{"open":{"sp":9.5,"tot":221.5},"sp":8.5,"spx":-115.0,"tot":222.5,"ox":-115.0,"ux":-105.0,"mla":-310.0,"mlh":251.0,"at":"2026-12-01T13:41Z"}};
