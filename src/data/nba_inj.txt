@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-01 22:38Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-01 22:40Z
 #Atlanta Hawks
 Nickeil Alexander-Walker|G|Day-To-Day|illness|Dec 1
 Jock Landale|C|Out|toe sprain|Dec 4
@@ -31,10 +31,10 @@ Tarik Biberovic|F|Out|heel inflammation|Dec 4
 Christian Braun|G|Day-To-Day|illness|Dec 2
 Spencer Jones|F|Out|thumb sprain|Dec 6
 #Detroit Pistons
+Cade Cunningham|G|Out|knee|Dec 2
 Paul Reed|F|Day-To-Day|wrist sprain|Dec 2
 Kevin Huerter|G|Day-To-Day|calf bruise|Dec 2
 Jalen Duren|C|Out|hamstring strain|Dec 5
-Cade Cunningham|G|Out|knee|Dec 2
 Ebuka Okorie|G|Out|oblique strain|Dec 13
 Taurean Prince|F|Out|knee surgery|Dec 26
 #Golden State Warriors
