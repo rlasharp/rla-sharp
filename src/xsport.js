@@ -164,10 +164,10 @@ function xParlayCard(legs,title,sameTeam){const P=xParlays(legs,3,sameTeam);
    ${P.map(p=>`<div class="sgr t"><b>🤝 ${p.A.label} + ${p.B.label}</b><span class="small">Both hit in <b>${p.both} of ${p.n}</b> shared games (${Math.round(p.joint*100)}%) · priced as two separate bets ≈ ${am(p.price)}, which needs ${Math.round(p.need*100)}%.</span>
      <div class="obrow" style="margin-top:4px">${typeof actBtn!=="undefined"?actBtn(p.A.spec,`＋ ${p.A.label}`,"ov")+actBtn(p.B.spec,`＋ ${p.B.label}`,"ov"):""}</div></div>`).join("")}
    <div class="small" style="margin-top:6px">Books price same-game parlays lower because they know legs are linked — check the real parlay price; small samples, bet small.</div></div>`}
-function nhlParlayLegs(g){if(typeof nhBest==="undefined"||typeof nhlSpec==="undefined")return [];const L=nhBest().filter(b=>b.g.id===g.id&&b.s.p>=.6&&b.k!=="hanyG").slice(0,12),out=[];
+function nhlParlayLegs(g){if(typeof nhBest==="undefined"||typeof nhlSpec==="undefined")return [];const F=A=>A.filter(b=>b.g&&b.g.id===g.id&&b.s.p>=.6&&b.k!=="hanyG"),L=(F(nhBest()).length?F(nhBest()):F(nhBest(true))).slice(0,12),out=[];
   for(const b of L){const s=nhlSpec(b.nm,b.k,b.side==="o"?"over":"under");if(s)out.push({spec:s,label:`${b.nm.split(" ").slice(-1)[0]} ${b.side==="o"?"o":"u"}${b.line} ${NH_MK[b.k][0]}`})}return out}
 function nflParlayLegs(g){if(typeof nflBest==="undefined"||typeof specProp==="undefined")return [];const tms=[g.away,g.home];
-  const L=nflBest().filter(b=>tms.includes(b.pl.team)&&b.sc>=.55&&b.odds!=null).slice(0,14),out=[];
+  const F=A=>A.filter(b=>tms.includes(b.pl.team)&&b.sc>=.55&&b.odds!=null),L0=F(nflBest()),L=(L0.length>=2||typeof nflGameEvals==="undefined"?L0:F(nflGameEvals(g))).slice(0,14),out=[];
   for(const b of L){const s=specProp(b.name,b.k,b.side==="o"?"over":"under");if(!s||s.odds==null)continue;s.line=b.line;
     out.push({spec:s,label:`${b.name.split(" ").filter(w=>!/^(Jr\.?|Sr\.?|II|III|IV)$/.test(w)).slice(-1)[0]} ${b.k==="anyTD"?"TD":`${b.side==="o"?"o":"u"}${b.line} ${MARKETS[b.k].n.toLowerCase()}`}`})}return out}
 function nbaParlayLegs(g){if(typeof nbaBest==="undefined"||typeof nbaSpec==="undefined")return [];const L=nbaBest().filter(b=>b.g&&b.g.id===g.id&&b.sc>=.6).slice(0,12),out=[];

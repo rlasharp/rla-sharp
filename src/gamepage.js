@@ -21,6 +21,9 @@ function gpSummary(o){const R=[];
 /* 🔥 Best props in this game (NFL / NHL game pages): the game's top-ranked props, open (never folded), with a link to every prop */
 function gpBestCard(rows,allHref,n,attrs,near){if(!rows||!rows.length)return "";
   return `<div class="card gpbest"><h2 style="margin-bottom:2px">🔥 Best props in this game</h2><div class="small" style="margin-bottom:8px">${near?"No prop in this game beats its price right now. These are the closest — our chance is still a bit below what the odds need, so treat them as leans, not edges.":"Ranked by how far our chance of winning beats the chance the odds imply."}</div><div class="bpc">${rows.join("")}</div>${allHref?`<a class="small" href="${allHref}" ${attrs||""} style="display:block;margin-top:6px">See all ${n||""} props in this game →</a>`:""}</div>`}
+/* 🎟 parlays on a game's Overview tab: the 3-leg parlay (if one beats its price) + smart same-game pairs; a short note when there are none */
+function gpParlays(cards,propsHref,attrs){const h=cards.filter(x=>x&&String(x).trim()).join("");
+  return h?`<div class="gpprl">${h}</div>`:`<div class="card gpprl"><h2 style="margin-bottom:2px">🎟 Parlays</h2><div class="small">No parlay from this game beats its price right now. Build your own: tap a price on any prop → <b>Add to parlay</b>.${propsHref?` <a href="${propsHref}" ${attrs||""}>Open props →</a>`:""}</div></div>`}
 function gpPropLine(nm,side,line,mk,odds,ch,href){return `<a href="${href||"#"}"><b>${gpE(nm)}</b> ${side} ${line} ${gpE(mk)}</a> <span class="small">${typeof oddsFmt!=="undefined"?oddsFmt(odds):odds}${ch!=null?` · our chance ${Math.round(ch*100)}%`:""}</span>`}
 /* merged cards (the parts keep their own content; their own card frame is flattened by CSS) */
 function gpMerge(title,cls,parts,sub){parts=parts.filter(x=>x&&String(x).trim());if(!parts.length)return "";

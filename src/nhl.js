@@ -504,7 +504,7 @@ function nhlGame(el,id){
       pick=`<b>${nhE(nhTm(w))} ${ws}–${ls}</b> <span class="small">${Math.round((hw?pr.hwin:1-pr.hwin)*100)}% to win · projected goals ${nhXg(pr,hw)}</span>${e?`<div class="small">Best edge vs the books: <b>${e.mk==="Moneyline"?"":nhE(e.mk.replace(/ total$/,""))+" "}${nhE(e.pick)}</b> ${nhOdds(e.odds)} · our ${Math.round(e.me*100)}% vs ${Math.round(e.bk*100)}%</div>`:""}`}
     return gpSummary({sp:"nhl",teams:[g.a,g.h],pick,props:bp.map(b=>gpPropLine(b.nm,b.k==="hanyG"?(b.side==="o"?"to score":"no goal"):(b.side==="o"?"Over":"Under"),b.k==="hanyG"?"":b.line,b.k==="hanyG"?"":NH_MK[b.k][1],b.odds,b.s.p,"#nhl-player-"+encodeURIComponent(b.nm)+"~"+b.k))})};
   const body={
-    overview:()=>summary()+nhGameBestCard(g,true)+nhHero(g,"lines")+(typeof xaGoalieNote!=="undefined"?xaGoalieNote(g)+xaPmLine("nhl",g.a,g.h):"")
+    overview:()=>summary()+nhGameBestCard(g,true)+(nhStarted(g)||typeof gpParlays==="undefined"?"":gpParlays([typeof prlGameHtml!=="undefined"?prlGameHtml("nhl",g.id):"",typeof xParlayCard!=="undefined"?xParlayCard(nhlParlayLegs(g)):""],"#",'data-nhtab="props"'))+nhHero(g,"lines")+(typeof xaGoalieNote!=="undefined"?xaGoalieNote(g)+xaPmLine("nhl",g.a,g.h):"")
       +gpMerge("What matters","gpwm",[nhQuick(g),(typeof xfNhl!=="undefined"?xfNhl(g):""),(typeof fxNhl!=="undefined"?fxCard(fxNhl(g),"Meetings last season and this season, and this season's results."):"")])
       +gpMerge("Injuries","gpinj",[nhInjCard(g),(typeof xaKeyOutCard!=="undefined"?xaKeyOutCard("nhl",g.a,g.h):""),(typeof woCard!=="undefined"?woCard("nhl",g.a,g.h,nhTm):"")])
       +gpMerge("Latest news","gpone",[typeof newsCard!=="undefined"?newsCard("nhl",{teams:[g.a,g.h]},"Latest news: "+nhTm(g.a)+" & "+nhTm(g.h)):""]),
