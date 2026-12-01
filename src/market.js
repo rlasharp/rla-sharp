@@ -4,21 +4,21 @@
          (WIN DAILY odds comparison — Week 9 page not posted yet on Nov 2; added when available). US books — availability varies; in Quebec the
          only provincially regulated sportsbook is Loto-Québec's Mise-o-jeu.
    PROP_MOVE: player-prop line moves where both the opening and current number were published. */
-const MARKET_ASOF="Tue Dec 1, 8 AM ET";
+const MARKET_ASOF="Tue Dec 1, 11 AM ET";
 const MOVE={
  1:{open:{sp:-4.5,tot:49.5},now:{sp:2.5,tot:43.5,ml:[-130,110]}},
  2:{open:{sp:4.5,tot:48.5},now:{sp:5.5,tot:52.5,ml:[-253,208]}},
- 3:{open:{sp:-3.5,tot:41.5},now:{sp:-3.5,tot:47.5,ml:[161,-192]}},
- 4:{open:{sp:1.5,tot:52.5},now:{sp:7,tot:43.5,ml:[-360,288]}},
- 5:{open:{sp:3,tot:42.5},now:{sp:5.5,tot:48.5,ml:[-270,222]}},
+ 3:{open:{sp:-3.5,tot:41.5},now:{sp:-3.5,tot:47.5,ml:[160,-191]}},
+ 4:{open:{sp:1.5,tot:52.5},now:{sp:7,tot:43.5,ml:[-355,285]}},
+ 5:{open:{sp:3,tot:42.5},now:{sp:5.5,tot:47.5,ml:[-265,218]}},
  6:{open:{sp:6.5,tot:47.5},now:{sp:7,tot:44.5,ml:[-329,265]}},
- 7:{open:{sp:4.5,tot:50.5},now:{sp:6,tot:45.5,ml:[-270,222]}},
- 8:{open:{sp:-5.5,tot:44.5},now:{sp:-7,tot:40.5,ml:[292,-366]}},
+ 7:{open:{sp:4.5,tot:50.5},now:{sp:6.5,tot:46.5,ml:[-292,239]}},
+ 8:{open:{sp:-5.5,tot:44.5},now:{sp:-7,tot:40.5,ml:[293,-367]}},
  9:{open:{sp:-9.5,tot:41.5},now:{sp:-14.5,tot:35.5,ml:[770,-1260]}},
- 10:{open:{sp:-1.5,tot:43.5},now:{sp:4.5,tot:37.5,ml:[-224,187]}},
- 11:{open:{sp:-8.5,tot:46.5},now:{sp:-6.5,tot:43.5,ml:[248,-305]}},
+ 10:{open:{sp:-1.5,tot:43.5},now:{sp:4.5,tot:38.5,ml:[-220,183]}},
+ 11:{open:{sp:-8.5,tot:46.5},now:{sp:-6.5,tot:43.5,ml:[241,-296]}},
  12:{open:{sp:-13.5,tot:45.5},now:{sp:9.5,tot:42.5,ml:[-507,388]}},
- 13:{open:{sp:-1.5,tot:46.5},now:{sp:2.5,tot:40.5,ml:[-149,126]}},
+ 13:{open:{sp:-1.5,tot:46.5},now:{sp:2.5,tot:40.5,ml:[-148,126]}},
  14:{open:{sp:-3.5,tot:48.5},now:{sp:-6.5,tot:51.5,ml:[248,-306]}},
  15:{open:{sp:3,tot:48.5},now:{sp:-5.5,tot:38.5,ml:[207,-250]}}};
 // [awayLine,price,book],[homeLine,price,book] · ml [price,book] x2 · tot [line,price,book] over/under

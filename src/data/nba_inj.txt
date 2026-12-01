@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-01 13:41Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-01 16:37Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 4
 Asa Newell|F|Out|toe|Mar 17
@@ -28,11 +28,11 @@ Dereck Lively II|C|Out|foot surgery|Dec 2
 Sergio de Larrea|F|Out|knee strain|Dec 14
 Tarik Biberovic|F|Out|heel inflammation|Dec 4
 #Denver Nuggets
+Spencer Jones|F|Day-To-Day|thumb sprain|Dec 2
 Jamal Murray|G|Day-To-Day|knee|Dec 2
 Aaron Gordon|F|Day-To-Day|rest|Dec 2
 DeMar DeRozan|G|Day-To-Day|back spasms|Dec 2
 Christian Braun|G|Day-To-Day|illness|Dec 2
-Spencer Jones|F|Out|thumb sprain|Dec 2
 #Detroit Pistons
 Paul Reed|F|Day-To-Day|wrist sprain|Dec 2
 Kevin Huerter|G|Day-To-Day|calf bruise|Dec 2
@@ -49,6 +49,7 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 Moses Moody|G|Out|knee surgery|Dec 7
 Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
+Fred VanVleet|G|Day-To-Day|rest|Dec 1
 Isaiah Crawford|F|Day-To-Day|knee not specified|Dec 1
 #Indiana Pacers
 T.J. McConnell|G|Day-To-Day|hamstring|Dec 1

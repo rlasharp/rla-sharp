@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-01 13:44Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-01 16:38Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Questionable|Ankle|Dec 6
@@ -190,6 +190,7 @@ Marcus Epps|S|Questionable|Foot|Dec 6
 Saquon Barkley|RB|Questionable|Neck|Dec 6
 Cooper DeJean|CB|Questionable|Concussion|Dec 6
 #PIT
+Derrick Harmon|DT|Out|Foot|Jan 3
 Alex Highsmith|LB|Questionable|Ankle|Dec 6
 Cole Holcomb|LB|Questionable|Heel|Dec 6
 Brandin Echols|CB|Questionable|Quadriceps|Dec 6
@@ -208,10 +209,10 @@ Quenton Nelson|G|Questionable|Knee|Dec 7
 Chris Stoll|LS|Questionable|Neck|Dec 7
 George Holani|RB|IR|Knee - MCL|Dec 25
 #TB
+Jalen McMillan|WR|IR|Knee - PCL|Dec 6
 Antoine Winfield Jr.|S|Questionable|Ankle|Dec 6
 Kenny Gainwell|RB|Questionable|Shoulder|Dec 6
 SirVocea Dennis|LB|Questionable|Back|Dec 6
-Jalen McMillan|WR|IR|Knee - PCL|Dec 6
 Josh Hayes|CB|IR|Knee|Dec 6
 Benjamin Morrison|CB|IR|Hamstring|Dec 27
 #TEN
@@ -221,6 +222,7 @@ Chandler Zavala|G|Questionable|Hamstring|Dec 6
 Alontae Taylor|CB|Questionable|Neck|Dec 6
 Fernando Carmona|G|IR|Ankle|Dec 6
 #WAS
+Treylon Burks|WR|Questionable|Hip|Dec 6
 Amik Robertson|CB|Questionable|Ankle|Dec 6
 Dyami Brown|WR|IR|Calf|Dec 13
 Luke McCaffrey|WR|Questionable|Neck|Dec 6
