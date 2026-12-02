@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-02T05:14:50+00:00",
+  "at": "2026-12-02T06:28:31+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 18 clubs with manager news\nsoccer: 260 upcoming matches (14 with odds, 260 with estimates, 240 with weather, 16 with referee), 4721 player props, 5997 players\ntrack: no new snapshots \u00b7 graded: NHL plays 20-15, best props NBA 96-110 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-02T05:14:15Z)\n"
+  "summary": "t old\nnhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: 0/32 teams\nNHL PP time: 714 players, 10 ESPN requests this run\nNHL data: 3 games today, 12 tomorrow, 32 teams, 715 skaters, 69 goalies, 0 props, 436 finals, 50 requests\nsocmgr: 5 new headlines, 18 clubs with manager news\nsoccer: 260 upcoming matches (14 with odds, 260 with estimates, 63 with weather, 16 with referee), 4721 player props, 5997 players\nUFC: 272 fighters, 2611 past fights, 226 requests\ncfb: 344 players with logs, 10 focus games, 531 requests\ncbb: 2166 players with logs, 121 focus games, 582 requests\nFutures: nba: 13 futures markets, 245 prices nhl: 1 futures markets, 78 prices nfl: 22 futures markets, 328 prices \ntrack: nba 2026-12-02: snapshot 0 props, 11 games \u00b7 graded: NHL plays 20-15, best props NBA 96-112 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-02T06:26:20Z)\n"
  },
  "site": {
-  "at": "2026-12-01T22:24:53+00:00",
+  "at": "2026-12-02T06:28:31+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-02T05:14:50+00:00",
+  "at": "2026-12-02T06:28:31+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Tue Dec 1 11:15 PM ET",
+  "gen": "Wed Dec 2 1:17 AM ET",
   "odds_at": "2026-12-01T18:08:38+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-10T05:23:00+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": false,
-   "site_issue": "live page fails the site check: CHECK FAILED: hard-to-read text (light) #today: 1.6:1 \"NYR\" \u00b7 1.0:1 \"VAN\" \u00b7 2.1:1 \"NYI\" \u00b7 2.6:1 \"SJS\" ",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-10T05:32:07+00:00",
    "what": "all",
@@ -6565,6 +6555,28 @@
    "site_ok": true,
    "site_issue": "",
    "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-02T06:28:31+00:00",
+   "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [
+    "nhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old",
+    "nhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old"
+   ],
    "check_failed": false,
    "published": true
   }
