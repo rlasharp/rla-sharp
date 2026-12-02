@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-02 07:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-02 14:08Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Questionable|Ankle|Dec 6
@@ -166,6 +166,7 @@ Juwan Johnson|TE|Questionable|Hamstring|Dec 6
 Taliese Fuaga|OT|Questionable|Knee|Dec 6
 Quincy Riley|CB|Questionable|Back|Dec 6
 #NYG
+Jameis Winston|QB|Questionable|Hamstring|Dec 6
 Dru Phillips|CB|Questionable|Neck|Dec 6
 Elijah Campbell|S|Questionable|Hamstring|Dec 6
 Shelby Harris|DT|Questionable|Illness|Dec 6
