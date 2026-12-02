@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 03:14Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 4
 Asa Newell|F|Out|toe|Mar 17
@@ -99,11 +99,10 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Chris Youngblood|G|Out|heel bruise|Dec 3
 Robert Williams III|C|Out|illness|Dec 3
-Chris Youngblood|G|Out|heel bruise|Dec 1
 Yang Hansen|C|Out|ankle sprain|Dec 3
 Damian Lillard|G|Out|calf soreness|Dec 3
-Deni Avdija|F|Day-To-Day|quadriceps bruise|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
