@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 22:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 23:14Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 2
 Asa Newell|F|Out|toe|Mar 17
@@ -29,7 +29,7 @@ Dereck Lively II|C|Out|foot surgery|Dec 14
 Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
 Christian Braun|G|Day-To-Day|illness|Dec 2
-Spencer Jones|F|Out|thumb sprain|Dec 6
+Spencer Jones|F|Out|thumb sprain|Dec 17
 #Detroit Pistons
 Jalen Duren|C|Out|ankle sprain|Dec 13
 Cade Cunningham|G|Out|knee|Dec 5
@@ -82,9 +82,9 @@ Trey Murphy III|F|Day-To-Day|knee|Dec 2
 Julian Reese|F|Day-To-Day|knee|Dec 2
 Dejounte Murray|G|Out|ankle|Dec 7
 #New York Knicks
+Josh Hart|G|Day-To-Day|calf|Dec 2
 Jordan Clarkson|G|Out|foot|Dec 6
 Andre Drummond|C|Out|concussion not specified|Dec 6
-Josh Hart|G|Day-To-Day|calf|Dec 2
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 9
 Jalen Williams|G|Out|leg fracture|Mar 2
@@ -97,11 +97,11 @@ Izaiyah Nelson|F|Out|ankle surgery|Dec 6
 Jonathan Isaac|F|Out|knee not specified|Dec 6
 Noah Penda|F|Out|hamstring strain|Dec 6
 #Philadelphia 76ers
+LeBron James|F|Out|back|Dec 4
 Dominick Barlow|F|Out|back|Dec 4
 Dean Wade|F|Out|hamstring|Dec 4
 Jaylen Brown|G|Out|hamstring|Dec 4
 Joel Embiid|C|Out|foot|Dec 4
-LeBron James|F|Day-To-Day|back|Dec 2
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Jalen Green|G|Day-To-Day|illness|Dec 2
@@ -114,7 +114,7 @@ Damian Lillard|G|Out|calf soreness|Dec 3
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Zach LaVine|G|Out|knee soreness|Dec 6
+Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Stephon Castle|G|Out|hip|Dec 4
