@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-02T04:51:15+00:00",
+  "at": "2026-12-02T05:14:50+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 74 games kept (1 new), 1571 player lines\nnbaespn: 6 game(s) filled from ESPN box scores (hoopR doesn't have them yet): LAC@PHX, TOR@HOU, NY@CHI, ATL@MIA, IND@CLE, MEM@PHI\nNBA injuries refreshed\nnbalineups: 8 games, 80 confirmed / 0 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 10 upcoming games with lines\nNBA refs: 2 summaries checked, 308 games cached\nNBA refs: 7 crews posted today\nliveprops: 1066 feed lines merged (0 skipped from other days), 1022 total, unmatched names: []\nFirst game of 2026-12-01 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 309 (through 2026-12-01), players 484, slate 8, lines 8, props 1022, inj teams 29, prev-season players 222, play log 47, adv 436, qtr games 303, h2h 4/2/4/4/2/4/4/4\ntrack: no new snapshots \u00b7 graded: NHL plays 20-15, best props NBA 96-110 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-02T04:50:42Z)\n"
+  "summary": "socmgr: 5 new headlines, 18 clubs with manager news\nsoccer: 260 upcoming matches (14 with odds, 260 with estimates, 240 with weather, 16 with referee), 4721 player props, 5997 players\ntrack: no new snapshots \u00b7 graded: NHL plays 20-15, best props NBA 96-110 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-02T05:14:15Z)\n"
  },
  "site": {
   "at": "2026-12-01T22:24:53+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-02T04:51:15+00:00",
+  "at": "2026-12-02T05:14:50+00:00",
   "ok": true,
   "issue": "",
   "gen": "Tue Dec 1 11:15 PM ET",
@@ -18,18 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-10T04:20:46+00:00",
-   "what": "nba,nhl",
-   "ok": false,
-   "site_ok": false,
-   "site_issue": "live page fails the site check: CHECK FAILED: hard-to-read text (light) #today: 1.6:1 \"NYR\" \u00b7 1.0:1 \"VAN\" \u00b7 2.1:1 \"NYI\" \u00b7 2.6:1 \"SJS\" ",
-   "fails": [
-    "SITE CHECK FAILED \u2014 live site left unchanged"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-10T05:23:00+00:00",
    "what": "all",
@@ -6563,6 +6551,16 @@
   {
    "at": "2026-12-02T04:51:15+00:00",
    "what": "nba",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-02T05:14:50+00:00",
+   "what": "soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
