@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 03:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 04:13Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 4
 Asa Newell|F|Out|toe|Mar 17
@@ -46,6 +46,7 @@ Jimmy Butler III|F|Out|knee surgery|Jan 2
 Isaiah Crawford|F|Out|knee not specified|Dec 6
 Fred VanVleet|G|Out|rest|Dec 6
 #Indiana Pacers
+Tyrese Haliburton|G|Out|rest|Dec 2
 Johnny Furphy|G|Out|knee surgery|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
@@ -114,9 +115,11 @@ Julian Champagnie|F|Day-To-Day|hamstring|Dec 2
 Tobias Harris|F|Out|calf strain|Dec 4
 Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
+Scottie Barnes|F|Day-To-Day|knee|Dec 1
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
+Josh Green|G|Out|ankle sprain|Dec 3
 Svi Mykhailiuk|G|Out|calf strain|Dec 3
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
