@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 00:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 01:14Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 4
 Asa Newell|F|Out|toe|Mar 17
@@ -110,8 +110,7 @@ Deni Avdija|F|Day-To-Day|quadriceps bruise|Dec 1
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Maxime Raynaud|C|Out|knee dislocated|Dec 2
-Zach LaVine|G|Out|knee soreness|Dec 2
+Zach LaVine|G|Out|knee soreness|Dec 6
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Stephon Castle|G|Out|hip|Dec 4
@@ -119,7 +118,6 @@ Julian Champagnie|F|Day-To-Day|hamstring|Dec 2
 Tobias Harris|F|Out|calf strain|Dec 4
 Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
-Allen Graves|F|Day-To-Day|hip|Dec 1
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
