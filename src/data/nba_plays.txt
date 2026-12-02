@@ -47,3 +47,4 @@
 2026-11-22|Aday Mara|pts|u|12.5|-130|Fanatics|OKC|MIA
 2026-11-27|Isaiah Joe|ra|u|5.5|-130|Unibet|DET|MIL
 2026-11-27|Ayo Dosunmu|ast|u|5.5|-140|DraftKings|MIN|MEM
+2026-12-02|Adem Bona|reb|u|6.5|-130|FanDuel|PHI|DEN
