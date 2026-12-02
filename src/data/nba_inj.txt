@@ -1,6 +1,6 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 17:21Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 18:18Z
 #Atlanta Hawks
-Jock Landale|C|Out|toe sprain|Dec 4
+Jock Landale|C|Out|toe sprain|Dec 2
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Dec 12
@@ -31,8 +31,8 @@ Sergio de Larrea|F|Out|knee strain|Dec 14
 Christian Braun|G|Day-To-Day|illness|Dec 2
 Spencer Jones|F|Out|thumb sprain|Dec 6
 #Detroit Pistons
+Cade Cunningham|G|Out|knee|Dec 5
 Jalen Duren|C|Out|hamstring strain|Dec 13
-Cade Cunningham|G|Out|knee|Dec 2
 Paul Reed|F|Day-To-Day|wrist sprain|Dec 2
 Kevin Huerter|G|Day-To-Day|calf bruise|Dec 2
 Ebuka Okorie|G|Out|oblique strain|Dec 13
@@ -95,8 +95,10 @@ Izaiyah Nelson|F|Out|ankle surgery|Dec 6
 Jonathan Isaac|F|Out|knee not specified|Dec 6
 Noah Penda|F|Out|hamstring strain|Dec 6
 #Philadelphia 76ers
+Joel Embiid|C|Out|foot|Dec 4
+LeBron James|F|Day-To-Day|back|Dec 2
 Dean Wade|F|Out|hamstring|Dec 2
-Jaylen Brown|G|Out|hamstring|Dec 2
+Jaylen Brown|G|Out|hamstring|Dec 4
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Mark Williams|C|Out|shoulder surgery|Feb 3
@@ -116,6 +118,7 @@ Julian Champagnie|F|Day-To-Day|hamstring|Dec 2
 Tobias Harris|F|Out|calf strain|Dec 4
 Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
+Scottie Barnes|F|Day-To-Day|knee soreness|Dec 2
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
