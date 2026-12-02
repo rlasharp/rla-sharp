@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-01 22:20Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-02 06:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Questionable|Ankle|Dec 6
@@ -8,7 +8,6 @@ Harrison Wallace III|WR|Questionable|Quadriceps|Dec 6
 Bam Knight|RB|Doubtful|Back|Dec 6
 Jeremiyah Love|RB|IR|Ankle|Dec 6
 Carson Beck|QB|Questionable|Back|Dec 6
-Zachary Carter|DT|IR|Knee|Dec 6
 #ATL
 Jahan Dotson|WR|Questionable|Hamstring|Dec 6
 DeMarcco Hellams|S|Questionable|Foot|Dec 6
@@ -30,7 +29,6 @@ Jaycee Horn|CB|IR|Quadriceps|Dec 6
 Jonathon Brooks|RB|IR|Groin|Dec 6
 Bobby Okereke|LB|Questionable|Foot|Dec 6
 Patrick Jones II|LB|Questionable|Ankle|Dec 6
-Brady Christensen|G|IR|Hamstring|Feb 15
 #CHI
 Hayden Large|TE|IR|Abdomen|Dec 6
 Coby Bryant|S|IR|Knee|Dec 19
@@ -102,7 +100,6 @@ Brenton Strange|TE|Questionable|Concussion|Dec 6
 Wyatt Milum|G|Questionable|Concussion|Dec 6
 Kaevon Merriweather|S|Questionable|Foot|Dec 6
 Patrick Mekari|G|IR|Back|Dec 6
-B.J. Green II|DE|IR|Forearm|Dec 6
 #KC
 Peter Woods|DT|Questionable|Ankle|Dec 3
 Jalen Royals|WR|Questionable|Ankle|Dec 3
@@ -126,7 +123,7 @@ Brenen Thompson|WR|Questionable|Hamstring|Dec 6
 Akheem Mesidor|LB|Questionable|Ankle|Dec 6
 Keaton Mitchell|RB|Questionable|Knee|Dec 6
 Daiyan Henley|LB|Questionable|Knee|Dec 6
-Rashawn Slater|OT|IR|Ankle|Dec 6
+Rashawn Slater|OT|IR|Ankle|Dec 13
 Derwin James Jr.|S|IR|Hamstring|Dec 13
 Justin Herbert|QB|Questionable|Concussion|Dec 6
 Kimani Vidal|RB|Doubtful|Knee|Dec 6
@@ -207,7 +204,6 @@ Jarran Reed|DT|Questionable|Toe|Dec 7
 Abraham Lucas|OT|Questionable|Ankle|Dec 7
 Quenton Nelson|G|Questionable|Knee|Dec 7
 Chris Stoll|LS|Questionable|Neck|Dec 7
-George Holani|RB|IR|Knee - MCL|Dec 25
 #TB
 Antoine Winfield Jr.|S|Questionable|Ankle|Dec 6
 Kenny Gainwell|RB|Questionable|Shoulder|Dec 6

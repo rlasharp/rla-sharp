@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 04:50Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 06:16Z
 #Atlanta Hawks
 Jock Landale|C|Out|toe sprain|Dec 4
 Asa Newell|F|Out|toe|Mar 17
@@ -76,7 +76,7 @@ Yves Missi|C|Day-To-Day|knee soreness|Dec 2
 Bennedict Mathurin|G|Day-To-Day|foot|Dec 2
 Trey Murphy III|F|Day-To-Day|knee|Dec 2
 Herbert Jones|F|Day-To-Day|knee tendinitis|Dec 2
-Julian Reese|F|Day-To-Day|knee|Dec 1
+Julian Reese|F|Day-To-Day|knee|Dec 2
 Dejounte Murray|G|Out|ankle|Dec 7
 #New York Knicks
 Josh Hart|G|Out|calf|Dec 2
@@ -115,7 +115,6 @@ Julian Champagnie|F|Day-To-Day|hamstring|Dec 2
 Tobias Harris|F|Out|calf strain|Dec 4
 Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
-Scottie Barnes|F|Day-To-Day|knee|Dec 1
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
