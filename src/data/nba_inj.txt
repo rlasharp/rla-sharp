@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 13:12Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 16:52Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -42,15 +42,15 @@ Jimmy Butler III|F|Out|knee surgery|Jan 2
 Fred VanVleet|G|Day-To-Day|rest|Dec 6
 Isaiah Crawford|F|Day-To-Day|knee not specified|Dec 6
 #Indiana Pacers
+Quenton Jackson|G|Day-To-Day|foot soreness|Dec 7
 T.J. McConnell|G|Day-To-Day|hamstring|Dec 7
-Quenton Jackson|G|Day-To-Day|foot soreness|Dec 2
 Tyrese Haliburton|G|Out|hamstring|Dec 7
 Johnny Furphy|G|Out|knee surgery|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
+Darius Garland|G|Day-To-Day|groin soreness|Dec 6
 Brandon Ingram|F|Day-To-Day|achilles|Dec 6
 Rui Hachimura|F|Day-To-Day|hamstring|Dec 6
-Darius Garland|G|Day-To-Day|groin soreness|Dec 2
 Yanic Konan Niederhauser|C|Out|toe soreness|Dec 6
 Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
@@ -64,7 +64,7 @@ GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
 Kasparas Jakucionis|G|Out|coach's decision|Dec 6
-Cormac Ryan|G|Day-To-Day|ankle soreness|Dec 2
+Cormac Ryan|G|Day-To-Day|ankle soreness|Dec 5
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Rudy Gobert|C|Day-To-Day|foot|Dec 6
@@ -84,7 +84,7 @@ Jordan Clarkson|G|Day-To-Day|foot|Dec 6
 Andre Drummond|C|Out|concussion not specified|Dec 6
 #Oklahoma City Thunder
 Ajay Mitchell|G|Day-To-Day|undisclosed|Dec 6
-Jaylin Williams|F|Out|back spasms|Dec 9
+Jaylin Williams|F|Out|back spasms|Dec 10
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
