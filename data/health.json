@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-03T09:15:12+00:00",
+  "at": "2026-12-03T13:13:30+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 74 games kept (0 new), 1565 player lines\nnbaespn: 11 game(s) filled from ESPN box scores (hoopR doesn't have them yet): MIN@LAC, SAC@PHX, ORL@DAL, NY@MIL, LAL@NO, BKN@OKC, IND@ATL, TOR@SA, CHA@BOS, MEM@DET, DEN@PHI\nNBA injuries refreshed\nnbalineups: NBA.com hasn't posted 2026-12-03's lineups yet\nNBA lines checked\nnba-lines-next: 4 upcoming games with lines\nNBA refs: 1 summaries checked, 322 games cached\nNBA refs: 0 crews posted today\nliveprops: 0 feed lines merged (0 skipped from other days), 0 total, unmatched names: []\nFirst tip is 916 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 322 (through 2026-12-02), players 488, slate 3, lines 3, props 0, inj teams 29, prev-season players 85, play log 48, adv 437, qtr games 311, h2h 4/4/4\ntrack: nba 2026-12-03: snapshot 0 props, 3 games \u00b7 graded: NHL plays 20-15, best props NBA 101-117 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-03T09:14:38Z)\n"
+  "summary": "NBA finals from ESPN: 74 games kept (0 new), 1565 player lines\nnbaespn: 11 game(s) filled from ESPN box scores (hoopR doesn't have them yet): MIN@LAC, SAC@PHX, ORL@DAL, NY@MIL, LAL@NO, BKN@OKC, IND@ATL, TOR@SA, CHA@BOS, MEM@DET, DEN@PHI\nNBA injuries refreshed\nnbalineups: 3 games, 0 confirmed / 30 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 4 upcoming games with lines\nNBA refs: 0 summaries checked, 322 games cached\nNBA refs: 0 crews posted today\nliveprops: 0 feed lines merged (0 skipped from other days), 0 total, unmatched names: []\nFirst tip is 678 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 322 (through 2026-12-02), players 488, slate 3, lines 3, props 0, inj teams 29, prev-season players 85, play log 48, adv 437, qtr games 311, h2h 4/4/4\ntrack: nba 2026-12-03: snapshot 0 props, 3 games \u00b7 graded: NHL plays 20-15, best props NBA 101-117 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-03T13:12:53Z)\n"
  },
  "site": {
   "at": "2026-12-03T06:20:54+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-03T09:15:12+00:00",
+  "at": "2026-12-03T13:13:30+00:00",
   "ok": true,
   "issue": "",
   "gen": "Thu Dec 3 1:17 AM ET",
@@ -18,16 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-11T03:18:52+00:00",
-   "what": "nba,nhl",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-11T03:30:31+00:00",
    "what": "all",
@@ -6554,6 +6544,16 @@
   },
   {
    "at": "2026-12-03T09:15:12+00:00",
+   "what": "nba",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-03T13:13:30+00:00",
    "what": "nba",
    "ok": true,
    "site_ok": true,
