@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 16:52Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 17:14Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -76,7 +76,6 @@ Anthony Edwards|G|Out|knee surgery|Dec 21
 Herbert Jones|F|Day-To-Day|knee tendinitis|Dec 7
 Bennedict Mathurin|G|Day-To-Day|foot|Dec 7
 Jalen Green|G|Day-To-Day|illness|Dec 7
-Malik Dia|F|Day-To-Day|hip|Dec 2
 Julian Reese|F|Day-To-Day|knee|Dec 4
 #New York Knicks
 Karl-Anthony Towns|C|Day-To-Day|achilles soreness|Dec 6
