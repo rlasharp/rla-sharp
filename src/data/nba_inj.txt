@@ -1,6 +1,5 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-02 23:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 00:14Z
 #Atlanta Hawks
-Jock Landale|C|Out|toe sprain|Dec 2
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Dec 12
@@ -21,20 +20,17 @@ Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 Evan Mobley|C|Out|toe sprain|Dec 10
 #Dallas Mavericks
+Caleb Martin|F|Out|ankle sprain|Dec 4
 Tobi Lawal|F|Out|groin strain|Dec 14
 Marcus Sasser|G|Out|leg|Dec 4
 Tarik Biberovic|F|Out|heel inflammation|Dec 19
-Caleb Martin|F|Day-To-Day|ankle sprain|Dec 2
 Dereck Lively II|C|Out|foot surgery|Dec 14
 Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
-Christian Braun|G|Day-To-Day|illness|Dec 2
 Spencer Jones|F|Out|thumb sprain|Dec 17
 #Detroit Pistons
 Jalen Duren|C|Out|ankle sprain|Dec 13
 Cade Cunningham|G|Out|knee|Dec 5
-Paul Reed|F|Day-To-Day|wrist sprain|Dec 2
-Kevin Huerter|G|Day-To-Day|calf bruise|Dec 2
 Ebuka Okorie|G|Out|oblique strain|Dec 13
 Taurean Prince|F|Out|knee surgery|Dec 26
 #Golden State Warriors
@@ -82,7 +78,7 @@ Trey Murphy III|F|Day-To-Day|knee|Dec 2
 Julian Reese|F|Day-To-Day|knee|Dec 2
 Dejounte Murray|G|Out|ankle|Dec 7
 #New York Knicks
-Josh Hart|G|Day-To-Day|calf|Dec 2
+Karl-Anthony Towns|C|Out|achilles soreness|Dec 6
 Jordan Clarkson|G|Out|foot|Dec 6
 Andre Drummond|C|Out|concussion not specified|Dec 6
 #Oklahoma City Thunder
@@ -124,7 +120,7 @@ Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
 Collin Murray-Boyles|F|Out|lower leg|Dec 7
 Immanuel Quickley|G|Out|foot|Dec 7
-Scottie Barnes|F|Day-To-Day|knee soreness|Dec 2
+Scottie Barnes|F|Day-To-Day|knee soreness|Dec 7
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
