@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 03:13Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -52,6 +52,8 @@ Yanic Konan Niederhauser|C|Out|toe soreness|Dec 6
 Brandon Ingram|F|Out|achilles|Dec 6
 Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
+#Los Angeles Lakers
+Matisse Thybulle|G|Out|ribs|Dec 6
 #Memphis Grizzlies
 Scotty Pippen Jr.|G|Out|back soreness|Dec 12
 Cameron Boozer|F|Out|ankle sprain|Dec 21
@@ -63,7 +65,7 @@ Kasparas Jakucionis|G|Out|coach's decision|Dec 6
 Cormac Ryan|G|Day-To-Day|ankle soreness|Dec 2
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Rudy Gobert|C|Day-To-Day|foot|Dec 6
+Rudy Gobert|C|Out|foot|Dec 6
 LaMelo Ball|G|Out|ankle sprain|Dec 6
 Jaylen Clark|G|Out|hamstring strain|Dec 10
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
