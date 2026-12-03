@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 02:14Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -47,8 +47,8 @@ T.J. McConnell|G|Out|hamstring|Dec 7
 Johnny Furphy|G|Out|knee surgery|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
+Rui Hachimura|F|Out|hamstring|Dec 6
 Yanic Konan Niederhauser|C|Out|toe soreness|Dec 6
-Rui Hachimura|F|Day-To-Day|hamstring|Dec 2
 Brandon Ingram|F|Out|achilles|Dec 6
 Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
@@ -63,7 +63,7 @@ Kasparas Jakucionis|G|Out|coach's decision|Dec 6
 Cormac Ryan|G|Day-To-Day|ankle soreness|Dec 2
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Rudy Gobert|C|Day-To-Day|foot|Dec 2
+Rudy Gobert|C|Day-To-Day|foot|Dec 6
 LaMelo Ball|G|Out|ankle sprain|Dec 6
 Jaylen Clark|G|Out|hamstring strain|Dec 10
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
@@ -100,9 +100,9 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 Jalen Green|G|Out|illness|Dec 6
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Robert Williams III|C|Day-To-Day|illness|Dec 3
-Yang Hansen|C|Day-To-Day|ankle sprain|Dec 3
 Chris Youngblood|G|Out|heel bruise|Dec 3
+Robert Williams III|C|Day-To-Day|illness|Dec 3
+Yang Hansen|C|Out|ankle sprain|Dec 5
 Damian Lillard|G|Out|calf soreness|Dec 5
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
@@ -114,14 +114,15 @@ Stephon Castle|G|Out|hip|Dec 4
 Tobias Harris|F|Out|calf strain|Dec 4
 Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
+Trayce Jackson-Davis|F|Out|ankle sprain|Dec 7
 Scottie Barnes|F|Out|knee soreness|Dec 7
 Collin Murray-Boyles|F|Out|lower leg|Dec 7
 Immanuel Quickley|G|Out|foot|Dec 7
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
+Josh Green|G|Out|ankle sprain|Dec 6
 Svi Mykhailiuk|G|Out|calf strain|Dec 6
-Josh Green|G|Day-To-Day|ankle sprain|Dec 6
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards
