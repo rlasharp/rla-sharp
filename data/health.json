@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-03T19:15:40+00:00",
+  "at": "2026-12-03T22:16:37+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 19 clubs with manager news\nsoccer: 279 upcoming matches (65 with odds, 279 with estimates, 245 with weather, 12 with referee), 20895 player props, 5999 players\ntrack: nba 2026-12-03: snapshot 1 props, 3 games; nhl 2026-12-03: locked 1 plays \u00b7 graded: NHL plays 20-15, best props NBA 101-117 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-03T19:15:03Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 715 players, 0 ESPN requests this run\nNHL data: 12 games today, 4 tomorrow, 32 teams, 714 skaters, 68 goalies, 1326 props, 439 finals, 50 requests\nsocmgr: 5 new headlines, 19 clubs with manager news\nsoccer: 282 upcoming matches (64 with odds, 282 with estimates, 247 with weather, 11 with referee), 20096 player props, 5999 players\ntrack: nba 2026-12-03: snapshot 1 props, 3 games \u00b7 graded: NHL plays 20-15, best props NBA 101-117 NFL 42-64 NHL 92-86\nSite check OK \u2014 published (2026-12-03T22:16:02Z)\n"
  },
  "site": {
   "at": "2026-12-03T16:58:15+00:00",
@@ -10,28 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-03T19:15:40+00:00",
+  "at": "2026-12-03T22:16:37+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Thu Dec 3 11:54 AM ET",
+  "gen": "Thu Dec 3 5:15 PM ET",
   "odds_at": "2026-12-03T18:00:44+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-11T05:35:09+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "nbalineups: HTTP Error 404: Not Found \u2014 keeping the old file",
-    "NBA starting lineups: kept old",
-    "liveprops: 733 feed lines merged (0 skipped from other days), 710 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-11T05:43:30+00:00",
    "what": "nba",
@@ -6553,6 +6539,16 @@
   {
    "at": "2026-12-03T19:15:40+00:00",
    "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-03T22:16:37+00:00",
+   "what": "nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
