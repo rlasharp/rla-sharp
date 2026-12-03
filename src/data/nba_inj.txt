@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 04:51Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 06:16Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -20,9 +20,9 @@ Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 Evan Mobley|C|Out|toe sprain|Dec 10
 #Dallas Mavericks
-Caleb Martin|F|Out|ankle sprain|Dec 4
+Marcus Sasser|G|Day-To-Day|leg|Dec 4
+Caleb Martin|F|Day-To-Day|ankle sprain|Dec 4
 Tobi Lawal|F|Out|groin strain|Dec 14
-Marcus Sasser|G|Out|leg|Dec 4
 Tarik Biberovic|F|Out|heel inflammation|Dec 19
 Dereck Lively II|C|Out|foot surgery|Dec 14
 Sergio de Larrea|F|Out|knee strain|Dec 14
@@ -42,20 +42,20 @@ Jimmy Butler III|F|Out|knee surgery|Jan 2
 Fred VanVleet|G|Day-To-Day|rest|Dec 6
 Isaiah Crawford|F|Day-To-Day|knee not specified|Dec 6
 #Indiana Pacers
+T.J. McConnell|G|Day-To-Day|hamstring|Dec 7
 Quenton Jackson|G|Day-To-Day|foot soreness|Dec 2
 Tyrese Haliburton|G|Out|hamstring|Dec 7
-T.J. McConnell|G|Out|hamstring|Dec 7
 Johnny Furphy|G|Out|knee surgery|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Derrick Jones Jr.|F|Day-To-Day|ankle|Dec 2
-Rui Hachimura|F|Out|hamstring|Dec 6
+Brandon Ingram|F|Day-To-Day|achilles|Dec 6
+Rui Hachimura|F|Day-To-Day|hamstring|Dec 6
+Darius Garland|G|Day-To-Day|groin soreness|Dec 2
 Yanic Konan Niederhauser|C|Out|toe soreness|Dec 6
-Brandon Ingram|F|Out|achilles|Dec 6
 Bradley Beal|G|Out|knee inflammation|Dec 6
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Matisse Thybulle|G|Out|ribs|Dec 6
+Matisse Thybulle|G|Day-To-Day|ribs|Dec 6
 #Memphis Grizzlies
 Scotty Pippen Jr.|G|Out|back soreness|Dec 12
 Cameron Boozer|F|Out|ankle sprain|Dec 21
@@ -67,20 +67,20 @@ Kasparas Jakucionis|G|Out|coach's decision|Dec 6
 Cormac Ryan|G|Day-To-Day|ankle soreness|Dec 2
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Rudy Gobert|C|Out|foot|Dec 6
+Rudy Gobert|C|Day-To-Day|foot|Dec 6
 LaMelo Ball|G|Out|ankle sprain|Dec 6
 Jaylen Clark|G|Out|hamstring strain|Dec 10
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
-Bennedict Mathurin|G|Out|foot|Dec 7
-Herbert Jones|F|Out|knee tendinitis|Dec 7
+Herbert Jones|F|Day-To-Day|knee tendinitis|Dec 7
+Bennedict Mathurin|G|Day-To-Day|foot|Dec 7
+Jalen Green|G|Day-To-Day|illness|Dec 7
 Malik Dia|F|Day-To-Day|hip|Dec 2
-Julian Reese|F|Day-To-Day|knee|Dec 2
-Dejounte Murray|G|Out|ankle|Dec 7
+Julian Reese|F|Day-To-Day|knee|Dec 4
 #New York Knicks
-Karl-Anthony Towns|C|Out|achilles soreness|Dec 6
-Jordan Clarkson|G|Out|foot|Dec 6
+Karl-Anthony Towns|C|Day-To-Day|achilles soreness|Dec 6
+Jordan Clarkson|G|Day-To-Day|foot|Dec 6
 Andre Drummond|C|Out|concussion not specified|Dec 6
 #Oklahoma City Thunder
 Ajay Mitchell|G|Day-To-Day|undisclosed|Dec 6
@@ -95,14 +95,14 @@ Izaiyah Nelson|F|Out|ankle surgery|Dec 6
 Jonathan Isaac|F|Out|knee not specified|Dec 6
 Noah Penda|F|Out|hamstring strain|Dec 6
 #Philadelphia 76ers
-LeBron James|F|Out|back|Dec 4
-Dominick Barlow|F|Out|back|Dec 4
+Joel Embiid|C|Day-To-Day|foot|Dec 4
+Dominick Barlow|F|Day-To-Day|back|Dec 4
+LeBron James|F|Day-To-Day|back|Dec 4
 Dean Wade|F|Out|hamstring|Dec 4
 Jaylen Brown|G|Out|hamstring|Dec 4
-Joel Embiid|C|Out|foot|Dec 4
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Jalen Green|G|Out|illness|Dec 6
+Dejounte Murray|G|Out|ankle|Dec 6
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Chris Youngblood|G|Out|heel bruise|Dec 3
@@ -115,14 +115,14 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Stephon Castle|G|Out|hip|Dec 4
+Stephon Castle|G|Day-To-Day|hip|Dec 4
 Tobias Harris|F|Out|calf strain|Dec 4
 Jayden Quaintance|F|Out|knee surgery|Dec 4
 #Toronto Raptors
-Trayce Jackson-Davis|F|Out|ankle sprain|Dec 7
-Scottie Barnes|F|Out|knee soreness|Dec 7
-Collin Murray-Boyles|F|Out|lower leg|Dec 7
-Immanuel Quickley|G|Out|foot|Dec 7
+Collin Murray-Boyles|F|Day-To-Day|lower leg|Dec 7
+Trayce Jackson-Davis|F|Day-To-Day|ankle sprain|Dec 7
+Scottie Barnes|F|Day-To-Day|knee soreness|Dec 7
+Immanuel Quickley|G|Day-To-Day|foot|Dec 7
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
