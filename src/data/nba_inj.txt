@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 04:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 04:51Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -48,6 +48,7 @@ T.J. McConnell|G|Out|hamstring|Dec 7
 Johnny Furphy|G|Out|knee surgery|Dec 13
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
+Derrick Jones Jr.|F|Day-To-Day|ankle|Dec 2
 Rui Hachimura|F|Out|hamstring|Dec 6
 Yanic Konan Niederhauser|C|Out|toe soreness|Dec 6
 Brandon Ingram|F|Out|achilles|Dec 6
