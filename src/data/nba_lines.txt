@@ -1,5 +1,5 @@
 # AWAY@HOME|open home spread|open total|home spread|spread price|total|over price|under price|away ML|home ML   (ESPN odds feed, DraftKings) — auto
-# asof: Thu Dec 3, 7:54 PM ET
+# asof: Thu Dec 3, 8:19 PM ET
 WSH@MIA|-10.5|232.5|-10.5|-106|232.5|-105|-115|348|-449
 CLE@CHI|4.5|240.5|4.5|-106|236.5|-110|-110|-188|157
 UTAH@POR|-11.5|224.5|-10.5|-112|226.5|-108|-112|331|-423

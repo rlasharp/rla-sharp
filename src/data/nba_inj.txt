@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 00:54Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 01:19Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
