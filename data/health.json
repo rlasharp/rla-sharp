@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-04T13:43:20+00:00",
+  "at": "2026-12-04T16:16:08+00:00",
   "ok": true,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 4 games today, 12 tomorrow, 32 teams, 715 skaters, 69 goalies, 375 props, 451 finals, 42 requests\ntrack: nba 2026-12-04: snapshot 1 props, 2 games \u00b7 graded: NHL plays 20-16, best props NBA 101-117 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-04T13:42:41Z)\n"
+  "summary": "NBA finals from ESPN: 67 games kept (0 new), 1404 player lines\nnbaespn: 14 game(s) filled from ESPN box scores (hoopR doesn't have them yet): UTAH@POR, CLE@CHI, WSH@MIA, MIN@LAC, SAC@PHX, ORL@DAL, NY@MIL, LAL@NO, BKN@OKC, IND@ATL, TOR@SA, CHA@BOS, MEM@DET, DEN@PHI\nNBA injuries refreshed\nnbalineups: 2 games, 0 confirmed / 20 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 0 summaries checked, 325 games cached\nNBA refs: 2 crews posted today\nliveprops: 269 feed lines merged (0 skipped from other days), 265 total, unmatched names: []\nFirst tip is 465 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 325 (through 2026-12-03), players 490, slate 2, lines 2, props 265, inj teams 30, prev-season players 50, play log 48, adv 438, qtr games 311, h2h 4/4\ntrack: nba 2026-12-04: snapshot 1 props, 2 games \u00b7 graded: NHL plays 20-16, best props NBA 101-117 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-04T16:15:29Z)\n"
  },
  "site": {
   "at": "2026-12-04T13:43:20+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-04T13:43:20+00:00",
+  "at": "2026-12-04T16:16:08+00:00",
   "ok": true,
   "issue": "",
   "gen": "Fri Dec 4 8:42 AM ET",
@@ -18,20 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-11T09:35:51+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "nbalineups: HTTP Error 404: Not Found \u2014 keeping the old file",
-    "NBA starting lineups: kept old",
-    "liveprops: 733 feed lines merged (0 skipped from other days), 710 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-11T13:48:28+00:00",
    "what": "all",
@@ -6517,6 +6503,16 @@
   {
    "at": "2026-12-04T13:43:20+00:00",
    "what": "nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-04T16:16:08+00:00",
+   "what": "nba",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
