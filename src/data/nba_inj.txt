@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 16:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 16:41Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -34,7 +34,7 @@ Taurean Prince|F|Out|knee surgery|Dec 26
 #Golden State Warriors
 Stephen Curry|G|Out|abdomen|Dec 7
 Kristaps Porzingis|C|Out|illness|Jan 2
-Moses Moody|G|Out|knee surgery|Dec 7
+Moses Moody|G|Out|knee surgery|Dec 30
 Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
 Fred VanVleet|G|Day-To-Day|rest|Dec 6
