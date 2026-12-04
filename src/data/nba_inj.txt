@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 22:28Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 23:13Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -27,9 +27,9 @@ Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
 Spencer Jones|F|Out|thumb sprain|Dec 17
 #Detroit Pistons
-Jalen Duren|C|Out|ankle sprain|Dec 13
+Ebuka Okorie|G|Out|oblique strain|Dec 5
 Cade Cunningham|G|Out|knee|Dec 13
-Ebuka Okorie|G|Out|oblique strain|Dec 13
+Jalen Duren|C|Out|ankle sprain|Dec 13
 Taurean Prince|F|Out|knee surgery|Dec 26
 #Golden State Warriors
 Stephen Curry|G|Out|abdomen|Dec 7
