@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-04 04:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-04 05:54Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Harrison Wallace III|WR|Questionable|Quadriceps|Dec 6
@@ -167,6 +167,7 @@ Bud Dupree|LB|Questionable|Illness|Dec 6
 Rashawn Slater|OT|IR|Ankle|Dec 13
 Derwin James Jr.|S|IR|Hamstring|Dec 13
 #LAR
+Matthew Stafford|QB|Questionable|Shoulder|Dec 13
 Myles Garrett|DE|Questionable|Hamstring|Dec 13
 Ethan Evans|P|Questionable|Knee|Dec 13
 Ty Simpson|QB|Out|Coach's Decision|Dec 13

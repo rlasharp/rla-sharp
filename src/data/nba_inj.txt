@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 04:16Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 05:54Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -120,7 +120,7 @@ Immanuel Quickley|G|Day-To-Day|foot|Dec 7
 Kawhi Leonard|F|Out|knee inflammation|Dec 7
 RJ Barrett|F|Out|hamstring strain|Dec 13
 #Utah Jazz
-Josh Green|G|Out|ankle sprain|Dec 6
+Josh Green|G|Day-To-Day|ankle sprain|Dec 6
 Svi Mykhailiuk|G|Out|calf strain|Dec 6
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
