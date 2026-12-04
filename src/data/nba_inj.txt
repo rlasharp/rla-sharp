@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 02:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 03:13Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -61,7 +61,7 @@ Jerami Grant|F|Out|calf not specified|Dec 12
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
-Pelle Larsson|G|Day-To-Day|ankle|Dec 3
+Pelle Larsson|G|Day-To-Day|ankle sprain|Dec 7
 #Milwaukee Bucks
 Kasparas Jakucionis|G|Out|coach's decision|Dec 6
 Cormac Ryan|G|Day-To-Day|ankle soreness|Dec 5
