@@ -17,7 +17,7 @@ const TEAMS = {
 const TEAM_IDS = Object.keys(TEAMS);
 // Week 13 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
 const SLATE = [
- {id:1,away:"KC",home:"LAR",when:"Thu Dec 3 · 8:15 PM",wp:null,tv:"TNF"},
+ {id:1,away:"KC",home:"LAR",final:[17,10],when:"Thu Dec 3 · 8:15 PM",wp:null,tv:"TNF"},
  {id:2,away:"DET",home:"ATL",when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:3,away:"JAX",home:"CHI",when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:4,away:"CIN",home:"CLE",when:"Sun Dec 6 · 1:00 PM",wp:null},
@@ -36,17 +36,17 @@ const SLATE = [
 const LINES = {
  1:{sp:-1.5,ml:[-101,-117],tot:43.5},
  2:{sp:5.5,ml:[-249,205],tot:54.5},
- 3:{sp:-3,ml:[135,-160],tot:44.5},
- 4:{sp:7,ml:[-360,288],tot:42.5},
- 5:{sp:3.5,ml:[-202,169],tot:43.5},
- 6:{sp:5.5,ml:[-278,228],tot:43.5},
- 7:{sp:6.5,ml:[-315,255],tot:46.5},
- 8:{sp:-6,ml:[238,-292],tot:41.5},
- 9:{sp:-16.5,ml:[820,-1380],tot:36.5},
- 10:{sp:4.5,ml:[-216,180],tot:38.5},
+ 3:{sp:-3,ml:[135,-161],tot:44.5},
+ 4:{sp:7,ml:[-353,283],tot:42.5},
+ 5:{sp:3.5,ml:[-203,169],tot:43.5},
+ 6:{sp:5.5,ml:[-266,219],tot:43.5},
+ 7:{sp:6.5,ml:[-314,254],tot:46.5},
+ 8:{sp:-6,ml:[244,-300],tot:41.5},
+ 9:{sp:-16.5,ml:[800,-1340],tot:36.5},
+ 10:{sp:4.5,ml:[-208,174],tot:38.5},
  11:{sp:-7,ml:[256,-316],tot:44.5},
- 12:{sp:8.5,ml:[-478,369],tot:44.5},
- 13:{sp:2.5,ml:[-133,114],tot:37.5},
+ 12:{sp:8.5,ml:[-512,391],tot:44.5},
+ 13:{sp:2.5,ml:[-135,115],tot:37.5},
  14:{sp:-6.5,ml:[235,-288],tot:51.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
