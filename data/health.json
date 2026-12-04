@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-04T05:59:59+00:00",
+  "at": "2026-12-04T06:33:42+00:00",
   "ok": true,
-  "summary": "ays), 264 total, unmatched names: []\nFirst tip is 1086 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 325 (through 2026-12-03), players 490, slate 2, lines 2, props 264, inj teams 30, prev-season players 50, play log 48, adv 438, qtr games 311, h2h 4/4\nnfl-update: 13 lines refreshed, 0 new finals (weeks [12, 13])\nnfl-lines-next: 14 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 9 with a forecast\nnflrefs: 180 games (0 new), 21 referees, 0 of this week's crews posted\n281 players, 32 teams\nnfl-inj: 281 players\nnfl-qtr: 180 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 717 players, 13 ESPN requests this run\nNHL data: 4 games today, 12 tomorrow, 32 teams, 715 skaters, 69 goalies, 299 props, 451 finals, 51 requests\nsocmgr: 5 new headlines, 19 clubs with manager news\nsoccer: 282 upcoming matches (76 with odds, 282 with estimates, 247 with weather, 12 with referee), 46775 player props, 5999 players\nUFC: 270 fighters, 2591 past fights, 219 requests\ncfb: 344 players with logs, 10 focus games, 531 requests\ncbb: 3193 players with logs, 183 focus games, 588 requests\nFutures: nba: 17 futures markets, 383 prices nhl: 1 futures markets, 78 prices nfl: 21 futures markets, 314 prices \ntrack: nba 2026-12-04: snapshot 2 props, 2 games \u00b7 graded: NHL plays 20-16, best props NBA 101-117 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-04T05:57:29Z)\n"
+  "summary": "ays), 264 total, unmatched names: []\nFirst tip is 1055 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 325 (through 2026-12-03), players 490, slate 2, lines 2, props 264, inj teams 30, prev-season players 50, play log 48, adv 438, qtr games 311, h2h 4/4\nnfl-update: 13 lines refreshed, 0 new finals (weeks [12, 13])\nnfl-lines-next: 14 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 7 with a forecast\nnflrefs: 180 games (0 new), 21 referees, 0 of this week's crews posted\n281 players, 32 teams\nnfl-inj: 281 players\nnfl-qtr: 180 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 4 games today, 12 tomorrow, 32 teams, 715 skaters, 69 goalies, 299 props, 451 finals, 42 requests\nsocmgr: 5 new headlines, 19 clubs with manager news\nsoccer: 282 upcoming matches (76 with odds, 282 with estimates, 247 with weather, 12 with referee), 46775 player props, 5999 players\nUFC: 270 fighters, 2591 past fights, 483 requests\ncfb: 344 players with logs, 10 focus games, 531 requests\ncbb: 3193 players with logs, 183 focus games, 574 requests\nFutures: nba: 17 futures markets, 383 prices nhl: 9 futures markets, 203 prices nfl: 21 futures markets, 314 prices \ntrack: nba 2026-12-04: snapshot 2 props, 2 games \u00b7 graded: NHL plays 20-16, best props NBA 101-117 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-04T06:31:12Z)\n"
  },
  "site": {
-  "at": "2026-12-04T05:59:59+00:00",
+  "at": "2026-12-04T06:33:42+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-04T05:59:59+00:00",
+  "at": "2026-12-04T06:33:42+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Fri Dec 4 12:56 AM ET",
+  "gen": "Fri Dec 4 1:29 AM ET",
   "odds_at": "2026-12-04T05:08:09+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-11T08:01:47+00:00",
-   "what": "nfl,soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-11T08:09:31+00:00",
    "what": "all",
@@ -6528,6 +6518,16 @@
   },
   {
    "at": "2026-12-04T05:59:59+00:00",
+   "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-04T06:33:42+00:00",
    "what": "all",
    "ok": true,
    "site_ok": true,
