@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-04 06:29Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-04 09:51Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Harrison Wallace III|WR|Questionable|Quadriceps|Dec 6
