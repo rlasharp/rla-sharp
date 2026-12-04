@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-03 23:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 00:14Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -109,9 +109,8 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Stephon Castle|G|Day-To-Day|hip|Dec 4
-Tobias Harris|F|Out|calf strain|Dec 4
-Jayden Quaintance|F|Out|knee surgery|Dec 4
+Jayden Quaintance|F|Out|knee surgery|Dec 13
+Tobias Harris|F|Out|calf strain|Dec 13
 #Toronto Raptors
 Collin Murray-Boyles|F|Day-To-Day|lower leg|Dec 7
 Trayce Jackson-Davis|F|Day-To-Day|ankle sprain|Dec 7
