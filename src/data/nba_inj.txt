@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 13:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 16:15Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -78,9 +78,9 @@ Bennedict Mathurin|G|Day-To-Day|foot|Dec 7
 Jalen Green|G|Day-To-Day|illness|Dec 7
 Julian Reese|F|Day-To-Day|knee|Dec 4
 #New York Knicks
+Andre Drummond|C|Out|concussion not specified|Dec 6
 Karl-Anthony Towns|C|Day-To-Day|achilles soreness|Dec 6
 Jordan Clarkson|G|Day-To-Day|foot|Dec 6
-Andre Drummond|C|Out|concussion not specified|Dec 6
 #Oklahoma City Thunder
 Ajay Mitchell|G|Day-To-Day|undisclosed|Dec 6
 Jaylin Williams|F|Out|back spasms|Dec 10
@@ -110,8 +110,8 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Jayden Quaintance|F|Out|knee surgery|Dec 13
 Tobias Harris|F|Out|calf strain|Dec 13
+Jayden Quaintance|F|Out|knee surgery|Dec 13
 #Toronto Raptors
 Collin Murray-Boyles|F|Day-To-Day|lower leg|Dec 7
 Trayce Jackson-Davis|F|Day-To-Day|ankle sprain|Dec 7
