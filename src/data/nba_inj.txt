@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 00:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 00:54Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -14,7 +14,6 @@ Kon Knueppel|G|Out|hamstring strain|Dec 12
 Norman Powell|G|Out|hamstring strain|Dec 10
 Caleb Wilson|F|Out|hand|Dec 13
 #Cleveland Cavaliers
-James Harden|G|Day-To-Day|illness|Dec 3
 Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 Evan Mobley|C|Out|toe sprain|Dec 10
