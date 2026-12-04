@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-04T19:34:11+00:00",
+  "at": "2026-12-04T21:15:35+00:00",
   "ok": true,
-  "summary": "rom other days), 271 total, unmatched names: []\nNo plays qualify yet for 2026-12-04 \u2014 not locking.\nNBA data: teams 30, results 325 (through 2026-12-03), players 490, slate 2, lines 2, props 271, inj teams 30, prev-season players 50, play log 48, adv 438, qtr games 311, h2h 4/4\nnfl-update: 13 lines refreshed, 0 new finals (weeks [12, 13])\nnfl-lines-next: 14 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 9 with a forecast\nnflrefs: 180 games (0 new), 21 referees, 0 of this week's crews posted\n277 players, 32 teams\nnfl-inj: 277 players\nnfl-qtr: 180 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 4 games today, 12 tomorrow, 32 teams, 715 skaters, 69 goalies, 589 props, 451 finals, 42 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 304 upcoming matches (77 with odds, 304 with estimates, 276 with weather, 12 with referee), 49441 player props, 5999 players\nUFC: 270 fighters, 2591 past fights, 225 requests\ncfb: 344 players with logs, 10 focus games, 531 requests\ncbb: 3193 players with logs, 183 focus games, 574 requests\nFutures: nba: 17 futures markets, 383 prices nhl: 11 futures markets, 305 prices nfl: 23 futures markets, 333 prices \ntrack: nba 2026-12-04: snapshot 1 props, 2 games \u00b7 graded: NHL plays 20-16, best props NBA 101-117 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-04T19:31:39Z)\n"
+  "summary": "socmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 306 upcoming matches (76 with odds, 306 with estimates, 279 with weather, 11 with referee), 49270 player props, 5999 players\ntrack: nba 2026-12-04: snapshot 1 props, 2 games \u00b7 graded: NHL plays 20-16, best props NBA 101-117 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-04T21:14:57Z)\n"
  },
  "site": {
   "at": "2026-12-04T19:34:11+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-04T19:34:11+00:00",
+  "at": "2026-12-04T21:15:35+00:00",
   "ok": true,
   "issue": "",
   "gen": "Fri Dec 4 2:29 PM ET",
@@ -18,18 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-11T17:39:41+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "liveprops: 1110 feed lines merged (0 skipped from other days), 1041 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-11T18:07:25+00:00",
    "what": "all",
@@ -6507,6 +6495,16 @@
   {
    "at": "2026-12-04T19:34:11+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-04T21:15:35+00:00",
+   "what": "soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
