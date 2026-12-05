@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-05T20:57:25+00:00",
+  "at": "2026-12-05T21:15:45+00:00",
   "ok": true,
-  "summary": " from other days), 265 total, unmatched names: []\nNo plays qualify yet for 2026-12-05 \u2014 not locking.\nNBA data: teams 30, results 327 (through 2026-12-04), players 490, slate 2, lines 2, props 265, inj teams 29, prev-season players 61, play log 48, adv 438, qtr games 327, h2h 4/4\nnfl-update: 13 lines refreshed, 0 new finals (weeks [12, 13])\nnfl-lines-next: 14 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 9 with a forecast\nnflrefs: 180 games (0 new), 21 referees, 0 of this week's crews posted\n233 players, 32 teams\nnfl-inj: 233 players\nnfl-qtr: 180 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 12 games today, 6 tomorrow, 32 teams, 716 skaters, 69 goalies, 1286 props, 457 finals, 56 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 272 upcoming matches (44 with odds, 272 with estimates, 266 with weather, 4 with referee), 26526 player props, 6007 players\nUFC: 271 fighters, 2594 past fights, 402 requests\ncfb: 205 players with logs, 5 focus games, 532 requests\ncbb: 3187 players with logs, 119 focus games, 600 requests\nFutures: nba: 17 futures markets, 381 prices nhl: 9 futures markets, 203 prices nfl: 23 futures markets, 332 prices \ntrack: nba 2026-12-05: snapshot 0 props, 2 games \u00b7 graded: NHL plays 21-16, best props NBA 101-118 NFL 47-68 NHL 94-86\nSite check OK \u2014 published (2026-12-05T20:55:09Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 12 games today, 6 tomorrow, 32 teams, 716 skaters, 69 goalies, 1286 props, 457 finals, 50 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 271 upcoming matches (43 with odds, 271 with estimates, 265 with weather, 4 with referee), 26353 player props, 6007 players\ntrack: nba 2026-12-05: snapshot 0 props, 2 games \u00b7 graded: NHL plays 21-16, best props NBA 101-118 NFL 47-68 NHL 94-86\nSite check OK \u2014 published (2026-12-05T21:15:10Z)\n"
  },
  "site": {
   "at": "2026-12-05T20:57:25+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-05T20:57:25+00:00",
+  "at": "2026-12-05T21:15:45+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 5 3:53 PM ET",
+  "gen": "Sat Dec 5 4:14 PM ET",
   "odds_at": "2026-12-05T18:44:08+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-12T15:47:18+00:00",
-   "what": "nhl",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-12T15:59:19+00:00",
    "what": "nhl",
@@ -6461,6 +6451,16 @@
   {
    "at": "2026-12-05T20:57:25+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-05T21:15:45+00:00",
+   "what": "nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
