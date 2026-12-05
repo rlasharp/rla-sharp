@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-05T16:17:03+00:00",
+  "at": "2026-12-05T16:54:09+00:00",
   "ok": true,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 12 games today, 6 tomorrow, 32 teams, 717 skaters, 69 goalies, 1074 props, 455 finals, 50 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 293 upcoming matches (66 with odds, 293 with estimates, 280 with weather, 9 with referee), 38387 player props, 6003 players\ntrack: nba 2026-12-05: snapshot 2 props, 2 games \u00b7 graded: NHL plays 21-16, best props NBA 101-118 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-05T16:16:28Z)\n"
+  "summary": "NBA finals from ESPN: 66 games kept (0 new), 1372 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 2 games, 0 confirmed / 20 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 7 upcoming games with lines\nNBA refs: 0 summaries checked, 327 games cached\nNBA refs: 1 crews posted today\nliveprops: 231 feed lines merged (0 skipped from other days), 231 total, unmatched names: []\nFirst tip is 458 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 327 (through 2026-12-04), players 490, slate 2, lines 2, props 231, inj teams 29, prev-season players 61, play log 48, adv 438, qtr games 327, h2h 4/4\nnhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 12 games today, 6 tomorrow, 32 teams, 717 skaters, 69 goalies, 1074 props, 455 finals, 50 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 288 upcoming matches (61 with odds, 288 with estimates, 277 with weather, 9 with referee), 34785 player props, 6003 players\ntrack: nba 2026-12-05: snapshot 0 props, 2 games \u00b7 graded: NHL plays 21-16, best props NBA 101-118 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-05T16:53:35Z)\n"
  },
  "site": {
   "at": "2026-12-05T11:17:18+00:00",
@@ -10,28 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-05T16:17:03+00:00",
+  "at": "2026-12-05T16:54:09+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 5 11:15 AM ET",
+  "gen": "Sat Dec 5 11:52 AM ET",
   "odds_at": "2026-12-05T13:15:33+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-12T06:58:11+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "nbalineups: HTTP Error 404: Not Found \u2014 keeping the old file",
-    "NBA starting lineups: kept old",
-    "liveprops: 285 feed lines merged (0 skipped from other days), 278 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-12T08:03:12+00:00",
    "what": "all",
@@ -6479,6 +6465,16 @@
   {
    "at": "2026-12-05T16:17:03+00:00",
    "what": "nhl,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-05T16:54:09+00:00",
+   "what": "nba,nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
