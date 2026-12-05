@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-04 23:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-05 01:13Z
 #Atlanta Hawks
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -98,9 +98,10 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 Dejounte Murray|G|Out|ankle|Dec 6
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Jrue Holiday|G|Day-To-Day|shoulder soreness|Dec 5
+Damian Lillard|G|Out|calf soreness|Dec 12
 Robert Williams III|C|Out|illness|Dec 5
 Yang Hansen|C|Out|ankle sprain|Dec 5
-Damian Lillard|G|Out|calf soreness|Dec 5
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
