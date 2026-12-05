@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-05 02:41Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-05 06:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zaven Collins|LB|Questionable|Hip|Dec 6
@@ -79,6 +79,7 @@ Isiah Pacheco|RB|IR|Back|Dec 13
 Jack Campbell|LB|IR|Neck|Dec 28
 Skyler Gill-Howard|DT|IR|Knee|Feb 15
 #GB
+Kevin Zeitler|G|Questionable|Back|Dec 6
 Lukas Van Ness|DE|Questionable|Toe|Dec 6
 Keisean Nixon|CB|Questionable|Foot|Dec 6
 Javon Bullard|S|Questionable|Neck|Dec 6
@@ -88,14 +89,13 @@ Matthew Golden|WR|Questionable|Ankle|Dec 6
 Josh Jacobs|RB|Questionable|Finger|Dec 6
 Christian Watson|WR|Questionable|Concussion|Dec 6
 Jonathan Ford|DT|IR|Calf|Dec 6
-Kevin Zeitler|G|Questionable|Back|Dec 6
 #HOU
+Jake Hansen|LB|Out|Back|Dec 13
+Jake Hummel|LB|Out|Abdomen|Dec 13
 Nikko Remigio|WR|Out|Concussion|Dec 13
 Danielle Hunter|DE|Out|Hamstring|Dec 13
 Tank Dell|WR|Questionable|Shoulder|Dec 6
 Kayshon Boutte|WR|Out|Hip|Dec 13
-Jake Hummel|LB|Out|Abdomen|Dec 13
-Jake Hansen|LB|Out|Back|Dec 13
 Marvin Harrison Jr.|WR|Questionable|Hamstring|Dec 6
 Azeez Al-Shaair|LB|IR|Groin|Jan 16
 #IND
@@ -108,12 +108,12 @@ Arden Key|DE|Questionable|Calf|Dec 13
 Caden Curry|LB|IR|Wrist|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 10
 #JAX
+Walker Little|OT|IR|Knee|Feb 15
+Jarrian Jones|CB|IR|Knee - ACL|Feb 15
 Wyatt Milum|G|Out|Concussion|Dec 14
 Kaevon Merriweather|S|Questionable|Foot|Dec 6
 Caleb Ransaw|S|Questionable|Knee|Dec 6
 Patrick Mekari|G|Questionable|Back|Dec 6
-Walker Little|OT|IR|Knee|Feb 15
-Jarrian Jones|CB|IR|Knee - ACL|Feb 15
 Brenton Strange|TE|Out|Concussion|Dec 14
 Bhayshul Tuten|RB|Out|Ankle|Dec 14
 Parker Washington|WR|Out|Shoulder|Dec 14
@@ -153,16 +153,15 @@ Bud Dupree|LB|Questionable|Illness|Dec 6
 Rashawn Slater|OT|IR|Ankle|Dec 13
 Derwin James Jr.|S|IR|Hamstring|Dec 13
 #LAR
+Ethan Evans|P|Questionable|Knee|Dec 13
 Myles Garrett|DE|Questionable|Hamstring|Dec 13
 Matthew Stafford|QB|Questionable|Shoulder|Dec 13
-Ethan Evans|P|Questionable|Knee|Dec 13
 Ty Simpson|QB|Out|Coach's Decision|Dec 13
 Coleman Shelton|C|Out|Hamstring|Dec 13
 Desjuan Johnson|DE|Out|Coach's Decision|Dec 13
 Larrell Murchison|DE|Out|Coach's Decision|Dec 13
 Darryl Peterson III|LB|Out|Coach's Decision|Dec 13
 Bill Murray|G|IR|Achilles|Feb 15
-Davis Allen|TE|IR|Ankle|Jan 3
 #MIA
 Bradley Pinion|P|Out|Groin|Dec 13
 Austin Jackson|OT|Out|Elbow|Dec 13
@@ -211,10 +210,10 @@ Omar Cooper Jr.|WR|Out|Ankle|Dec 13
 David Bailey|LB|Questionable|Knee|Dec 13
 David Onyemata|DT|IR|Abdomen|Dec 13
 #PHI
+Jonathan Jones|CB|Out|Ankle|Dec 13
 Marcus Epps|S|Out|Foot|Dec 13
 Jalen Hurts|QB|IR|Calf|Feb 15
 Tank Bigsby|RB|IR|Abdomen|Dec 6
-Jonathan Jones|CB|Out|Ankle|Dec 13
 Dallas Goedert|TE|Out|Shoulder|Dec 13
 DeVonta Smith|WR|Questionable|Undisclosed|Dec 6
 #PIT
@@ -225,14 +224,15 @@ Pat Freiermuth|TE|Questionable|Illness|Dec 6
 DeShon Elliott|S|IR|Knee|Feb 15
 Derrick Harmon|DT|IR|Foot|Jan 3
 #SF
+Dominick Puni|G|Questionable|Knee|Dec 6
 Mac Jones|QB|Questionable|Ankle|Dec 6
 DeForest Buckner|DT|Questionable|Neck|Dec 6
-Brock Purdy|QB|Questionable|Personal|Dec 6
-Dominick Puni|G|Questionable|Knee|Dec 6
 Deebo Samuel Sr.|WR|Out|Shoulder|Dec 13
 Mike Evans|WR|Questionable|Achilles|Dec 6
+Brock Purdy|QB|Questionable|Personal|Dec 6
 De'Zhaun Stribling|WR|IR|Ankle|Dec 27
 #SEA
+Abraham Lucas|OT|Questionable|Ankle|Dec 7
 Cooper Kupp|WR|Questionable|Hip|Dec 7
 Jadarian Price|RB|Questionable|Knee|Dec 7
 Drew Lock|QB|IR|Elbow|Feb 15
@@ -243,7 +243,6 @@ Ernest Jones IV|LB|Questionable|Knee|Dec 7
 Leonard Williams|DT|Questionable|Upper Body|Dec 7
 Anthony Bradford|G|Questionable|Knee|Dec 7
 Chris Stoll|LS|IR|Neck|Jan 3
-Abraham Lucas|OT|Questionable|Ankle|Dec 7
 #TB
 Josh Hayes|CB|IR|Knee|Dec 13
 Antoine Winfield Jr.|S|Out|Ankle|Dec 13
