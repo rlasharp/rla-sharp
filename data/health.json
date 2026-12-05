@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-05T14:15:03+00:00",
+  "at": "2026-12-05T15:15:31+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 300 upcoming matches (67 with odds, 300 with estimates, 283 with weather, 9 with referee), 39350 player props, 6000 players\ntrack: nba 2026-12-05: snapshot 2 props, 2 games; cfb pick'em: locked 1 \u00b7 graded: NHL plays 21-16, best props NBA 101-118 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-05T14:14:26Z)\n"
+  "summary": "socmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 294 upcoming matches (67 with odds, 294 with estimates, 278 with weather, 9 with referee), 39350 player props, 6003 players\ntrack: nba 2026-12-05: snapshot 2 props, 2 games \u00b7 graded: NHL plays 21-16, best props NBA 101-118 NFL 47-68 NHL 93-86\nSite check OK \u2014 published (2026-12-05T15:14:56Z)\n"
  },
  "site": {
   "at": "2026-12-05T11:17:18+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-05T14:15:03+00:00",
+  "at": "2026-12-05T15:15:31+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sat Dec 5 6:13 AM ET",
@@ -18,20 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-12T06:05:50+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "nbalineups: HTTP Error 404: Not Found \u2014 keeping the old file",
-    "NBA starting lineups: kept old",
-    "liveprops: 285 feed lines merged (0 skipped from other days), 278 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-12T06:33:01+00:00",
    "what": "all",
@@ -6482,6 +6468,16 @@
   },
   {
    "at": "2026-12-05T14:15:03+00:00",
+   "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-05T15:15:31+00:00",
    "what": "soc",
    "ok": true,
    "site_ok": true,
