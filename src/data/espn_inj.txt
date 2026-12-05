@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-05 06:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-05 11:12Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Zaven Collins|LB|Questionable|Hip|Dec 6
@@ -75,7 +75,7 @@ Derrick Moore|DE|Questionable|Ankle|Dec 6
 DJ Wonnum|LB|Questionable|Back|Dec 6
 Malcolm Rodriguez|LB|Out|Ankle|Dec 13
 Brian Branch|S|Questionable|Shoulder|Dec 6
-Isiah Pacheco|RB|IR|Back|Dec 13
+Isiah Pacheco|RB|IR|Back|Dec 6
 Jack Campbell|LB|IR|Neck|Dec 28
 Skyler Gill-Howard|DT|IR|Knee|Feb 15
 #GB

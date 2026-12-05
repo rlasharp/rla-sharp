@@ -1,6 +1,6 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-05 06:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-05 11:12Z
 #Atlanta Hawks
-Luguentz Dort|G|Out|shoulder bruise|Dec 12
+Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 12
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Dec 12
