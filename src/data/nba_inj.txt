@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-05 02:41Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-05 03:13Z
 #Atlanta Hawks
 Luguentz Dort|G|Out|shoulder bruise|Dec 12
 Asa Newell|F|Out|toe|Mar 17
