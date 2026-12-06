@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 18:37Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 19:13Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -21,8 +21,8 @@ Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 Evan Mobley|C|Out|toe sprain|Dec 10
 #Dallas Mavericks
-Marcus Sasser|G|Out|leg|Dec 14
-Caleb Martin|F|Out|ankle sprain|Dec 14
+Marcus Sasser|G|Out|leg|Dec 10
+Caleb Martin|F|Out|ankle sprain|Dec 10
 Tarik Biberovic|F|Out|heel inflammation|Dec 19
 Dereck Lively II|C|Out|foot surgery|Dec 14
 Sergio de Larrea|F|Out|knee strain|Dec 14
@@ -89,8 +89,8 @@ Noah Penda|F|Out|hamstring strain|Dec 14
 Jonathan Isaac|F|Out|knee not specified|Dec 14
 Paolo Banchero|F|Out|ankle sprain|Dec 14
 #Philadelphia 76ers
-Dean Wade|F|Out|hamstring|Dec 12
-Jaylen Brown|G|Out|hamstring|Dec 12
+Dean Wade|F|Out|hamstring|Dec 10
+Jaylen Brown|G|Out|hamstring|Dec 10
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Dejounte Murray|G|Out|not injury related|Dec 6
