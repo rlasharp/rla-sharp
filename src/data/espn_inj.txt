@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-06 21:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-06 22:04Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Out|Ankle|Dec 20
@@ -10,10 +10,10 @@ Bam Knight|RB|Out|Back|Dec 20
 Carson Beck|QB|Out|Back|Dec 20
 Jeremiyah Love|RB|IR|Ankle|Dec 20
 #ATL
+Michael Penix Jr.|QB|Questionable|Shoulder|Dec 13
 Beaux Collins|WR|Questionable|Concussion|Dec 13
 Austin Hooper|TE|Questionable|Head|Dec 6
 Sydney Brown|S|Questionable|Calf|Dec 6
-Michael Penix Jr.|QB|Out|Shoulder|Dec 13
 Jack Strand|QB|Out|Coach's Decision|Dec 13
 Cameron Williams|OL|Out|Coach's Decision|Dec 13
 Robert Longerbeam|CB|Out|Coach's Decision|Dec 13
@@ -60,9 +60,8 @@ Landon Robinson|DT|Out|Coach's Decision|Dec 13
 Jalen Davis|CB|Out|Coach's Decision|Dec 13
 Demetrius Knight Jr.|LB|Out|Knee|Dec 13
 #CLE
-Toriano Pride Jr.|CB|Questionable|Head|Dec 6
-Quinshon Judkins|RB|Questionable|Undisclosed|Dec 6
-Carson Schwesinger|LB|Questionable|Ankle|Dec 13
+Carson Schwesinger|LB|Out|Lower Leg|Feb 15
+Toriano Pride Jr.|CB|Questionable|Concussion|Dec 6
 Taylen Green|QB|Out|Coach's Decision|Dec 13
 Malachi Corley|WR|Out|Quadriceps|Dec 13
 Noah Igbinoghene|CB|Out|Coach's Decision|Dec 13
@@ -89,8 +88,8 @@ Dallen Bentley|TE|Out|Coach's Decision|Dec 13
 Caleb Lohner|TE|IR|Foot|Dec 13
 Sai'vion Jones|DE|IR|Hamstring|Dec 25
 #DET
-Jahmyr Gibbs|RB|Questionable|Ankle|Dec 6
-Penei Sewell|OT|Questionable|Knee|Dec 13
+Jahmyr Gibbs|RB|Questionable|Ankle|Dec 13
+Penei Sewell|OT|Questionable|Knee - MCL|Dec 13
 Derrick Moore|DE|Out|Ankle|Dec 13
 Nick Whiteside|CB|Out|Coach's Decision|Dec 13
 Ennis Rakestraw Jr.|CB|Out|Shoulder|Dec 13
@@ -249,7 +248,8 @@ Brandin Echols|CB|Out|Quadriceps|Dec 13
 DeShon Elliott|S|IR|Knee|Feb 15
 Derrick Harmon|DT|IR|Foot|Jan 3
 #SF
-Malik Mustapha|S|Questionable|Forearm|Dec 13
+Malik Mustapha|S|Out|Forearm|Jan 3
+C.J. West|DT|Questionable|Knee|Dec 13
 Dominick Puni|G|Out|Knee|Dec 13
 Kurtis Rourke|QB|Out|Coach's Decision|Dec 13
 Deebo Samuel Sr.|WR|Out|Shoulder|Dec 13
@@ -283,7 +283,7 @@ Jaylon Jones|CB|Out|Coach's Decision|Dec 13
 Chimere Dike|WR|IR|Shoulder|Feb 15
 Jackson Slater|G|IR|Foot|Dec 13
 #WAS
-Jayden Daniels|QB|Out|Ankle|Dec 13
+Jayden Daniels|QB|Questionable|Ankle|Dec 13
 Athan Kaliakmanis|QB|Out|Coach's Decision|Dec 13
 Robert Henry Jr.|RB|Out|Coach's Decision|Dec 13
 Antonio Williams|WR|Out|Knee - Meniscus|Dec 20

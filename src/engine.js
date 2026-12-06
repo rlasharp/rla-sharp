@@ -19,10 +19,10 @@ const TEAM_IDS = Object.keys(TEAMS);
 const SLATE = [
  {id:1,away:"KC",home:"LAR",final:[17,10],when:"Thu Dec 3 · 8:15 PM",wp:null,tv:"TNF"},
  {id:2,away:"DET",home:"ATL",final:[20,12],when:"Sun Dec 6 · 1:00 PM",wp:null},
- {id:3,away:"JAX",home:"CHI",when:"Sun Dec 6 · 1:00 PM",wp:null},
- {id:4,away:"CIN",home:"CLE",when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:3,away:"JAX",home:"CHI",final:[9,27],when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:4,away:"CIN",home:"CLE",final:[10,27],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:5,away:"WAS",home:"TEN",final:[20,27],when:"Sun Dec 6 · 1:00 PM",wp:null},
- {id:6,away:"GB",home:"NO",when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:6,away:"GB",home:"NO",final:[33,20],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:7,away:"SF",home:"NYG",final:[33,23],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:8,away:"LAC",home:"TB",final:[12,20],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:9,away:"MIA",home:"DEN",when:"Sun Dec 6 · 4:05 PM",wp:null},

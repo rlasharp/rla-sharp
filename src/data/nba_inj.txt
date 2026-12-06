@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 21:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 22:04Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -59,7 +59,6 @@ Richie Saunders|G|Out|knee surgery|Jan 18
 Pelle Larsson|G|Day-To-Day|ankle sprain|Dec 7
 Giannis Antetokounmpo|F|Day-To-Day|toe soreness|Dec 7
 #Milwaukee Bucks
-Kasparas Jakucionis|G|Out|coach's decision|Dec 6
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Jaden McDaniels|F|Day-To-Day|illness|Dec 6
@@ -68,13 +67,12 @@ Jaylen Clark|G|Out|hamstring strain|Dec 10
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
-Jalen Green|G|Day-To-Day|illness|Dec 7
-Herbert Jones|F|Day-To-Day|knee tendinitis|Dec 7
 Bennedict Mathurin|G|Day-To-Day|foot|Dec 7
+Karlo Matkovic|F|Day-To-Day|achilles soreness|Dec 7
 Julian Reese|F|Day-To-Day|knee|Dec 6
 #New York Knicks
+OG Anunoby|F|Out|hamstring soreness|Dec 10
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 10
-OG Anunoby|F|Day-To-Day|hamstring soreness|Dec 6
 Jaden Akins|G|Day-To-Day|ankle|Dec 6
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 10
@@ -107,9 +105,9 @@ Ben Simmons|G|Out|achilles surgery|Oct 1
 Tobias Harris|F|Out|calf strain|Dec 8
 Jayden Quaintance|F|Out|knee surgery|Dec 13
 #Toronto Raptors
-RJ Barrett|F|Out|hamstring strain|Dec 13
+Trayce Jackson-Davis|F|Out|ankle sprain|Dec 10
+RJ Barrett|F|Out|hamstring strain|Dec 7
 Kawhi Leonard|F|Out|knee inflammation|Dec 13
-Trayce Jackson-Davis|F|Day-To-Day|ankle sprain|Dec 7
 #Utah Jazz
 Svi Mykhailiuk|G|Out|calf strain|Dec 10
 Josh Green|G|Out|ankle sprain|Dec 16
