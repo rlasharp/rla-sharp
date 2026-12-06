@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-06 22:04Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-06 22:13Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Out|Ankle|Dec 20
@@ -232,6 +232,7 @@ Omar Cooper Jr.|WR|Out|Ankle|Dec 13
 David Bailey|LB|Questionable|Knee|Dec 13
 David Onyemata|DT|IR|Abdomen|Dec 13
 #PHI
+Jeremiah Trotter Jr.|LB|Questionable|Concussion|Dec 13
 Cole Payton|QB|Out|Coach's Decision|Dec 13
 Jonathan Jones|CB|Out|Ankle|Dec 13
 Ajani Cornelius|OT|Out|Coach's Decision|Dec 13
