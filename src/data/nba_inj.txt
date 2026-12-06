@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 16:51Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 18:14Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -15,6 +15,7 @@ Kon Knueppel|G|Out|hamstring strain|Dec 12
 Norman Powell|G|Out|hamstring strain|Dec 10
 Caleb Wilson|F|Out|hand|Dec 13
 #Cleveland Cavaliers
+Meleek Thomas|G|Day-To-Day|illness|Dec 6
 Jarrett Allen|C|Day-To-Day|oblique strain|Dec 6
 Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
@@ -62,6 +63,7 @@ Pelle Larsson|G|Day-To-Day|ankle sprain|Dec 7
 Kasparas Jakucionis|G|Out|coach's decision|Dec 6
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Jaden McDaniels|F|Day-To-Day|illness|Dec 6
 LaMelo Ball|G|Out|ankle sprain|Dec 10
 Jaylen Clark|G|Out|hamstring strain|Dec 10
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
@@ -115,7 +117,7 @@ Josh Green|G|Out|ankle sprain|Dec 16
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards
-Deandre Ayton|C|Day-To-Day|illness|Dec 6
+Deandre Ayton|C|Out|illness|Dec 10
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 14
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
