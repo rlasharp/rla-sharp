@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 19:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 20:13Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -12,7 +12,7 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 Dennis Schroder|G|Out|hamstring strain|Dec 12
 Kon Knueppel|G|Out|hamstring strain|Dec 12
 #Chicago Bulls
-Norman Powell|G|Out|hamstring strain|Dec 10
+Norman Powell|G|Out|hamstring strain|Dec 7
 Caleb Wilson|F|Out|hand|Dec 13
 #Cleveland Cavaliers
 Meleek Thomas|G|Day-To-Day|illness|Dec 6
@@ -21,7 +21,7 @@ Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 Evan Mobley|C|Out|toe sprain|Dec 10
 #Dallas Mavericks
-Marcus Sasser|G|Out|leg|Dec 10
+Marcus Sasser|G|Day-To-Day|leg|Dec 10
 Caleb Martin|F|Out|ankle sprain|Dec 10
 Tarik Biberovic|F|Out|heel inflammation|Dec 19
 Dereck Lively II|C|Out|foot surgery|Dec 14
@@ -40,8 +40,8 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 Moses Moody|G|Out|knee surgery|Dec 30
 Jimmy Butler III|F|Out|knee surgery|Jan 2
 #Houston Rockets
-Tari Eason|F|Day-To-Day|illness|Dec 6
-Isaiah Crawford|F|Day-To-Day|knee|Dec 6
+Tari Eason|F|Day-To-Day|undisclosed|
+Isaiah Crawford|F|Day-To-Day|undisclosed|
 #Indiana Pacers
 Quenton Jackson|G|Out|foot fracture|Feb 26
 T.J. McConnell|G|Day-To-Day|hamstring|Dec 7
@@ -93,7 +93,7 @@ Dean Wade|F|Out|hamstring|Dec 10
 Jaylen Brown|G|Out|hamstring|Dec 10
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Dejounte Murray|G|Out|not injury related|Dec 6
+Dejounte Murray|G|Out|not injury related|Dec 10
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Jrue Holiday|G|Day-To-Day|shoulder soreness|Dec 10

@@ -42,11 +42,11 @@ const LINES = {
  6:{sp:6.5,ml:[-299,244],tot:44.5},
  7:{sp:7,ml:[-363,290],tot:47.5},
  8:{sp:-6,ml:[233,-285],tot:41.5},
- 9:{sp:-16.5,ml:[1040,-2000],tot:36.5},
- 10:{sp:3.5,ml:[-207,173],tot:38.5},
- 11:{sp:-7,ml:[255,-314],tot:44.5},
- 12:{sp:8.5,ml:[-455,354],tot:44.5},
- 13:{sp:2.5,ml:[-129,110],tot:36.5},
+ 9:{sp:-16.5,ml:[1000,-1880],tot:36.5},
+ 10:{sp:3.5,ml:[-201,168],tot:38.5},
+ 11:{sp:-6.5,ml:[236,-289],tot:44.5},
+ 12:{sp:8.5,ml:[-461,358],tot:44.5},
+ 13:{sp:2.5,ml:[-131,111],tot:36.5},
  14:{sp:-7,ml:[265,-329],tot:51.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
