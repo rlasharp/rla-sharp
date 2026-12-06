@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 01:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 02:14Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -28,6 +28,7 @@ Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
 Spencer Jones|F|Out|thumb sprain|Dec 17
 #Detroit Pistons
+Javonte Green|G|Out|groin|Dec 13
 Cade Cunningham|G|Out|knee|Dec 13
 Jalen Duren|C|Out|ankle sprain|Dec 13
 Taurean Prince|F|Out|knee surgery|Dec 26
@@ -46,10 +47,7 @@ Tyrese Haliburton|G|Out|hamstring|Dec 7
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
 Yanic Konan Niederhauser|C|Out|toe soreness|Dec 10
-Darius Garland|G|Day-To-Day|groin soreness|Dec 6
-Brandon Ingram|F|Day-To-Day|achilles|Dec 6
-Rui Hachimura|F|Day-To-Day|hamstring|Dec 6
-Bradley Beal|G|Out|knee inflammation|Dec 6
+Bradley Beal|G|Out|knee inflammation|Dec 10
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Memphis Grizzlies
 Scotty Pippen Jr.|G|Out|back soreness|Dec 12
