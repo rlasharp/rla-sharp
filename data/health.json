@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-06T13:16:00+00:00",
+  "at": "2026-12-06T13:43:18+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 59 games kept (0 new), 1231 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 7 games, 0 confirmed / 70 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 1 summaries checked, 329 games cached\nNBA refs: 0 crews posted today\nliveprops: 707 feed lines merged (0 skipped from other days), 649 total, unmatched names: []\nFirst tip is 436 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 329 (through 2026-12-05), players 490, slate 7, lines 7, props 649, inj teams 29, prev-season players 198, play log 48, adv 438, qtr games 0, h2h 4/2/4/3/4/8/4\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 261 upcoming matches (48 with odds, 261 with estimates, 255 with weather, 3 with referee), 15298 player props, 6012 players\ntrack: nba 2026-12-06: snapshot 1 props, 7 games \u00b7 graded: NHL plays 21-17, best props NBA 101-118 NFL 47-68 NHL 94-86\nSite check OK \u2014 published (2026-12-06T13:15:26Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 722 players, 0 ESPN requests this run\nNHL data: 6 games today, 4 tomorrow, 32 teams, 718 skaters, 69 goalies, 526 props, 467 finals, 44 requests\ntrack: nba 2026-12-06: snapshot 1 props, 7 games \u00b7 graded: NHL plays 21-17, best props NBA 101-118 NFL 47-68 NHL 94-86\nSite check OK \u2014 published (2026-12-06T13:42:41Z)\n"
  },
  "site": {
-  "at": "2026-12-06T06:20:31+00:00",
+  "at": "2026-12-06T13:43:18+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-06T13:16:00+00:00",
+  "at": "2026-12-06T13:43:18+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sun Dec 6 1:17 AM ET",
-  "odds_at": "2026-12-06T07:16:32+00:00",
+  "gen": "Sun Dec 6 8:42 AM ET",
+  "odds_at": "2026-12-06T13:18:21+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-13T01:53:50+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-13T02:23:55+00:00",
    "what": "nhl",
@@ -6445,6 +6435,16 @@
   {
    "at": "2026-12-06T13:16:00+00:00",
    "what": "nba,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-06T13:43:18+00:00",
+   "what": "nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
