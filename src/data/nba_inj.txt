@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 00:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 01:13Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -111,8 +111,8 @@ RJ Barrett|F|Out|hamstring strain|Dec 13
 Kawhi Leonard|F|Out|knee inflammation|Dec 13
 Trayce Jackson-Davis|F|Day-To-Day|ankle sprain|Dec 7
 #Utah Jazz
-Josh Green|G|Out|ankle sprain|Dec 16
 Svi Mykhailiuk|G|Out|calf strain|Dec 10
+Josh Green|G|Out|ankle sprain|Dec 16
 Lauri Markkanen|F|Out|hand fracture|Jan 4
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
 #Washington Wizards
