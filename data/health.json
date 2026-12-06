@@ -1,35 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-06T03:08:57+00:00",
+  "at": "2026-12-06T03:35:29+00:00",
   "ok": true,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 12 games today, 6 tomorrow, 32 teams, 718 skaters, 69 goalies, 1215 props, 464 finals, 62 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 261 upcoming matches (48 with odds, 261 with estimates, 255 with weather, 3 with referee), 14011 player props, 6012 players\ntrack: no new snapshots \u00b7 graded: NHL plays 21-17, best props NBA 101-118 NFL 47-68 NHL 94-86\nSite check OK \u2014 published (2026-12-06T03:08:20Z)\n"
+  "summary": "days), 265 total, unmatched names: []\nFirst game of 2026-12-05 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 328 (through 2026-12-05), players 490, slate 2, lines 2, props 265, inj teams 29, prev-season players 61, play log 48, adv 438, qtr games 327, h2h 4/4\nnfl-update: 13 lines refreshed, 0 new finals (weeks [12, 13])\nnfl-lines-next: 14 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 9 with a forecast\nnflrefs: 180 games (0 new), 21 referees, 0 of this week's crews posted\n221 players, 32 teams\nnfl-inj: 221 players\nnfl-qtr: 180 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 717 players, 0 ESPN requests this run\nNHL data: 12 games today, 6 tomorrow, 32 teams, 718 skaters, 69 goalies, 1215 props, 464 finals, 50 requests\nsocmgr: 5 new headlines, 21 clubs with manager news\nsoccer: 261 upcoming matches (48 with odds, 261 with estimates, 255 with weather, 3 with referee), 14011 player props, 6012 players\nUFC: 271 fighters, 2594 past fights, 255 requests\ncfb: 205 players with logs, 2 focus games, 541 requests\ncbb: 3227 players with logs, 62 focus games, 660 requests\nFutures: nba: 16 futures markets, 375 prices nhl: 9 futures markets, 203 prices nfl: 23 futures markets, 324 prices \ntrack: no new snapshots \u00b7 graded: NHL plays 21-17, best props NBA 101-118 NFL 47-68 NHL 94-86\nSite check OK \u2014 published (2026-12-06T03:33:15Z)\n"
  },
  "site": {
-  "at": "2026-12-05T20:57:25+00:00",
+  "at": "2026-12-06T03:35:29+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-06T03:08:57+00:00",
+  "at": "2026-12-06T03:35:29+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 5 10:07 PM ET",
+  "gen": "Sat Dec 5 10:32 PM ET",
   "odds_at": "2026-12-05T22:40:26+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-12T19:42:57+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "liveprops: 504 feed lines merged (0 skipped from other days), 494 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-12T19:53:54+00:00",
    "what": "nhl",
@@ -6455,6 +6443,16 @@
   {
    "at": "2026-12-06T03:08:57+00:00",
    "what": "nhl,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-06T03:35:29+00:00",
+   "what": "all",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
