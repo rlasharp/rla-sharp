@@ -18,13 +18,13 @@ const TEAM_IDS = Object.keys(TEAMS);
 // Week 13 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
 const SLATE = [
  {id:1,away:"KC",home:"LAR",final:[17,10],when:"Thu Dec 3 · 8:15 PM",wp:null,tv:"TNF"},
- {id:2,away:"DET",home:"ATL",when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:2,away:"DET",home:"ATL",final:[20,12],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:3,away:"JAX",home:"CHI",when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:4,away:"CIN",home:"CLE",when:"Sun Dec 6 · 1:00 PM",wp:null},
- {id:5,away:"WAS",home:"TEN",when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:5,away:"WAS",home:"TEN",final:[20,27],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:6,away:"GB",home:"NO",when:"Sun Dec 6 · 1:00 PM",wp:null},
- {id:7,away:"SF",home:"NYG",when:"Sun Dec 6 · 1:00 PM",wp:null},
- {id:8,away:"LAC",home:"TB",when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:7,away:"SF",home:"NYG",final:[33,23],when:"Sun Dec 6 · 1:00 PM",wp:null},
+ {id:8,away:"LAC",home:"TB",final:[12,20],when:"Sun Dec 6 · 1:00 PM",wp:null},
  {id:9,away:"MIA",home:"DEN",when:"Sun Dec 6 · 4:05 PM",wp:null},
  {id:10,away:"PHI",home:"ARI",when:"Sun Dec 6 · 4:05 PM",wp:null},
  {id:11,away:"CAR",home:"MIN",when:"Sun Dec 6 · 4:25 PM",wp:null},
@@ -44,7 +44,7 @@ const LINES = {
  8:{sp:-6,ml:[233,-285],tot:41.5},
  9:{sp:-16.5,ml:[1000,-1880],tot:36.5},
  10:{sp:3.5,ml:[-201,168],tot:38.5},
- 11:{sp:-6.5,ml:[236,-289],tot:44.5},
+ 11:{sp:-6.5,ml:[239,-293],tot:44.5},
  12:{sp:8.5,ml:[-461,358],tot:44.5},
  13:{sp:2.5,ml:[-131,111],tot:36.5},
  14:{sp:-7,ml:[265,-329],tot:51.5}
