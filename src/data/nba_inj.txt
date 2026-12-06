@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-06 03:30Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -28,6 +28,7 @@ Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
 Spencer Jones|F|Out|thumb sprain|Dec 17
 #Detroit Pistons
+Paul Reed|F|Day-To-Day|ankle|Dec 5
 Javonte Green|G|Out|groin|Dec 13
 Cade Cunningham|G|Out|knee|Dec 13
 Jalen Duren|C|Out|ankle sprain|Dec 13
