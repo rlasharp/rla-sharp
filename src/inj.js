@@ -1,6 +1,6 @@
 /* ---------- Injuries: ESPN NFL injury report (espn.com/nfl/injuries + ESPN team injury pages) ----------
    Every player ESPN lists, incl. injured reserve / PUP / NFI. Regenerate with tools/injgen.py data/espn_inj.txt "<date>". */
-const INJ_ASOF="Sat Dec 5";
+const INJ_ASOF="Sun Dec 6";
 const INJ={
   ARI:[["Zaven Collins", "LB", "Questionable", "Hip", "Dec 6"], ["Jeremiyah Love", "RB", "IR", "Ankle", "Dec 20"], ["Bam Knight", "RB", "Out", "Back", "Dec 20"], ["Carson Beck", "QB", "Out", "Back", "Dec 20"], ["Max Melton", "CB", "Questionable", "Foot", "Dec 6"], ["Eku Leota", "LB", "Questionable", "Ribs", "Dec 6"], ["Jon Gaines II", "G", "Questionable", "Ankle", "Dec 6"], ["Cody Simon", "LB", "Out", "Shoulder", "Dec 20"]],
   ATL:[["Divine Deablo", "LB", "IR", "Hamstring", "Jan 3"], ["Matthew Bergeron", "G", "Questionable", "Back", "Dec 6"], ["DeMarcco Hellams", "S", "Questionable", "Foot", "Dec 6"], ["Billy Bowman Jr.", "CB", "Out", "Hamstring", "Dec 13"], ["Zachariah Branch", "WR", "Questionable", "Hamstring", "Dec 6"], ["Jahan Dotson", "WR", "Out", "Hamstring", "Dec 13"], ["Michael Penix Jr.", "QB", "Questionable", "Back", "Dec 6"], ["Cameron Thomas", "DE", "Questionable", "Groin", "Dec 6"], ["Delarrin Turner-Yell", "S", "IR", "Wrist", "Jan 3"]],
