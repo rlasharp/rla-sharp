@@ -29,7 +29,7 @@ const SLATE = [
  {id:10,away:"PHI",home:"ARI",final:[38,39],when:"Sun Dec 6 · 4:05 PM",wp:null},
  {id:11,away:"CAR",home:"MIN",final:[17,30],when:"Sun Dec 6 · 4:25 PM",wp:null},
  {id:12,away:"BUF",home:"NE",final:[24,26],when:"Sun Dec 6 · 4:25 PM",wp:null},
- {id:13,away:"HOU",home:"PIT",when:"Sun Dec 6 · 8:20 PM",wp:null,tv:"SNF"},
+ {id:13,away:"HOU",home:"PIT",final:[10,13],when:"Sun Dec 6 · 8:20 PM",wp:null,tv:"SNF"},
  {id:14,away:"DAL",home:"SEA",when:"Mon Dec 7 · 8:15 PM",wp:null,tv:"MNF"}
 ];
 // REAL lines: DraftKings via ESPN, Tue Dec 1 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]

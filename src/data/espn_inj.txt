@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 03:48Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 04:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Out|Ankle|Dec 20
@@ -109,6 +109,7 @@ Donovan Jennings|G|Out|Coach's Decision|Dec 13
 Mekhi Becton|G|Out|Coach's Decision|Dec 13
 Jonathan Ford|DT|IR|Calf|Dec 13
 #HOU
+Aireontae Ersery|OT|Questionable|Groin|Dec 13
 Nikko Remigio|WR|Out|Concussion|Dec 13
 Braden Smith|OT|Out|Coach's Decision|Dec 13
 Wyatt Teller|G|Out|Coach's Decision|Dec 13
@@ -117,7 +118,6 @@ Jake Hansen|LB|Out|Back|Dec 13
 Danielle Hunter|DE|Out|Hamstring|Dec 13
 Kayshon Boutte|WR|Out|Hip|Dec 13
 Jake Hummel|LB|IR|Abdomen|Jan 4
-Azeez Al-Shaair|LB|IR|Groin|Jan 16
 #IND
 Jerry Tillery|DT|Out|Calf|Dec 13
 Jalen Travis|OT|Out|Knee|Dec 13
@@ -192,8 +192,6 @@ Christian Haynes|G|Out|Coach's Decision|Dec 13
 Austin Jackson|OT|Out|Elbow|Dec 13
 Justin Joly|TE|Out|Coach's Decision|Dec 13
 Malik Willis|QB|IR|Abdomen|Dec 13
-Ronnie Harrison Jr.|LB|IR|Wrist|Jan 3
-Malik Washington|WR|IR|Knee - ACL|Feb 15
 #MIN
 Andrew Van Ginkel|LB|Questionable|Shoulder|Dec 10
 Myles Price|WR|Out|Groin|Dec 10
