@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-07 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-07 03:12Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -59,7 +59,7 @@ Giannis Antetokounmpo|F|Day-To-Day|toe soreness|Dec 7
 #Milwaukee Bucks
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Jaden McDaniels|F|Out|illness|Dec 10
+Jaden McDaniels|F|Day-To-Day|illness|Dec 10
 LaMelo Ball|G|Out|ankle sprain|Dec 10
 Jaylen Clark|G|Out|hamstring strain|Dec 10
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
