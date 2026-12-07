@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-07T00:16:04+00:00",
+  "at": "2026-12-07T01:15:03+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 60 games kept (0 new), 1256 player lines\nnbaespn: 1 game(s) filled from ESPN box scores (hoopR doesn't have them yet): PHX@HOU\nNBA injuries refreshed\nnbalineups: 7 games, 60 confirmed / 10 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 1 summaries checked, 330 games cached\nNBA refs: 7 crews posted today\nliveprops: 678 feed lines merged (0 skipped from other days), 913 total, unmatched names: []\nFirst game of 2026-12-06 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 330 (through 2026-12-06), players 490, slate 7, lines 7, props 913, inj teams 28, prev-season players 198, play log 48, adv 438, qtr games 0, h2h 4/2/4/3/4/8/4\nnfl-update: 2 lines refreshed, 2 new finals (weeks [12, 13])\nnfl-lines-next: 15 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 2 with a forecast\nnflrefs: 189 games (2 new), 21 referees, 3 of this week's crews posted\n269 players, 32 teams\nnfl-inj: 269 players\nnfl-qtr: 189 games with quarter scores\nnflbox: 2 new ESPN box scores, 10 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 722 players, 0 ESPN requests this run\nNHL data: 6 games today, 4 tomorrow, 32 teams, 715 skaters, 69 goalies, 626 props, 468 finals, 44 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 21-17, best props NBA 101-118 NFL 47-68 NHL 94-87\nSite check OK \u2014 published (2026-12-07T00:15:31Z)\n"
+  "summary": "ls from ESPN: 61 games kept (1 new), 1280 player lines\nnbaespn: 2 game(s) filled from ESPN box scores (hoopR doesn't have them yet): MIL@UTAH, PHX@HOU\nNBA injuries refreshed\nnbalineups: 7 games, 60 confirmed / 10 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 0 summaries checked, 330 games cached\nNBA refs: 7 crews posted today\nliveprops: 678 feed lines merged (0 skipped from other days), 913 total, unmatched names: []\nFirst game of 2026-12-06 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 331 (through 2026-12-06), players 490, slate 7, lines 7, props 913, inj teams 28, prev-season players 198, play log 48, adv 438, qtr games 0, h2h 4/2/4/3/4/8/4\nnfl-update: 2 lines refreshed, 2 new finals (weeks [12, 13])\nnfl-lines-next: 15 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 13 \u00b7 4 indoors, 2 with a forecast\nnflrefs: 191 games (2 new), 21 referees, 1 of this week's crews posted\n268 players, 32 teams\nnfl-inj: 268 players\nnfl-qtr: 191 games with quarter scores\nnflbox: 2 new ESPN box scores, 12 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 722 players, 0 ESPN requests this run\nNHL data: 6 games today, 4 tomorrow, 32 teams, 715 skaters, 69 goalies, 626 props, 469 finals, 47 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 21-17, best props NBA 101-118 NFL 47-68 NHL 94-87\nSite check OK \u2014 published (2026-12-07T01:14:27Z)\n"
  },
  "site": {
   "at": "2026-12-06T22:10:14+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-07T00:16:04+00:00",
+  "at": "2026-12-07T01:15:03+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sun Dec 6 7:15 PM ET",
+  "gen": "Sun Dec 6 8:14 PM ET",
   "odds_at": "2026-12-06T22:44:38+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-13T22:27:44+00:00",
-   "what": "nba",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "liveprops: 1182 feed lines merged (0 skipped from other days), 1163 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-13T23:10:08+00:00",
    "what": "nba",
@@ -6424,6 +6412,16 @@
   },
   {
    "at": "2026-12-07T00:16:04+00:00",
+   "what": "nba,nfl,nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-07T01:15:03+00:00",
    "what": "nba,nfl,nhl",
    "ok": true,
    "site_ok": true,
