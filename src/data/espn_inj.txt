@@ -1,22 +1,20 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 05:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 16:12Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
-Jon Gaines II|G|Out|Ankle|Dec 20
-Max Melton|CB|Out|Foot|Dec 20
-Eku Leota|LB|Out|Ribs|Dec 20
-Joey Aguilar|QB|Out|Coach's Decision|Dec 20
 Cody Simon|LB|Out|Shoulder|Dec 20
 Bam Knight|RB|Out|Back|Dec 20
 Carson Beck|QB|Out|Back|Dec 20
+Jon Gaines II|G|Out|Ankle|Dec 20
+Max Melton|CB|Out|Foot|Dec 20
+Eku Leota|LB|Out|Ribs|Dec 20
 Jeremiyah Love|RB|IR|Ankle|Dec 20
 #ATL
 Beaux Collins|WR|Questionable|Concussion|Dec 13
 Austin Hooper|TE|Questionable|Head|Dec 13
 Sydney Brown|S|Questionable|Calf|Dec 13
-Jack Strand|QB|Out|Coach's Decision|Dec 13
 Michael Penix Jr.|QB|Questionable|Shoulder|Dec 13
 Cameron Williams|OL|Out|Coach's Decision|Dec 13
-Robert Longerbeam|CB|Out|Coach's Decision|Dec 13
+Robert Longerbeam|CB|Out|Undisclosed|
 Jahan Dotson|WR|Out|Hamstring|Dec 13
 Darren Hall|S|Out|Coach's Decision|Dec 13
 Billy Bowman Jr.|CB|Out|Hamstring|Dec 13
@@ -36,22 +34,13 @@ Mike Danna|DE|Out|Coach's Decision|Dec 13
 Jude Bowry|OT|Out|Coach's Decision|Dec 13
 Joshua Palmer|WR|IR|Hamstring|Dec 13
 #CAR
-Ja'Tavion Sanders|TE|Out|Coach's Decision|Dec 13
-Haynes King|QB|Out|Coach's Decision|Dec 13
-Aaron Hall|DT|Out|Coach's Decision|Dec 13
-Sam Hecht|C|Out|Coach's Decision|Dec 13
-TeRah Edwards|DT|Out|Coach's Decision|Dec 13
 Xavier Legette|WR|IR|Knee|Jan 3
 Jaycee Horn|CB|IR|Quadriceps|Dec 13
 #CHI
+Colston Loveland|TE|Out|Knee|Dec 19
+Kyler Gordon|CB|Out|Shoulder|Dec 13
 Caleb Williams|QB|Questionable|Finger|Dec 13
 Josh Blackwell|CB|Questionable|Ankle|Dec 13
-Case Keenum|QB|Out|Coach's Decision|Dec 13
-Kyler Gordon|CB|Out|Shoulder|Dec 13
-Colston Loveland|TE|Out|Knee|Dec 25
-Jayden Loving|DT|Out|Coach's Decision|Dec 13
-Jordan McFadden|G|Out|Coach's Decision|Dec 13
-Keyshaun Elliott|LB|Out|Coach's Decision|Dec 13
 Hayden Large|TE|IR|Abdomen|Dec 13
 Coby Bryant|S|IR|Knee|Dec 19
 #CIN
@@ -91,7 +80,7 @@ Caleb Lohner|TE|IR|Foot|Dec 13
 Sai'vion Jones|DE|IR|Hamstring|Dec 25
 #DET
 Jahmyr Gibbs|RB|Questionable|Ankle|Dec 13
-Penei Sewell|OT|Questionable|Knee - MCL|Dec 13
+Penei Sewell|OT|Doubtful|Knee - MCL|Dec 13
 Derrick Moore|DE|Out|Ankle|Dec 13
 Nick Whiteside|CB|Out|Coach's Decision|Dec 13
 Ennis Rakestraw Jr.|CB|Out|Shoulder|Dec 13

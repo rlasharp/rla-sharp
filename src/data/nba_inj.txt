@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-07 13:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-07 16:12Z
 #Atlanta Hawks
 Luguentz Dort|G|Day-To-Day|shoulder bruise|Dec 8
 Asa Newell|F|Out|toe|Mar 17
@@ -21,10 +21,10 @@ Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 Evan Mobley|C|Out|toe sprain|Dec 10
 #Dallas Mavericks
+Dereck Lively II|C|Out|foot surgery|Dec 22
 Marcus Sasser|G|Day-To-Day|leg|Dec 10
 Caleb Martin|F|Out|ankle sprain|Dec 10
 Tarik Biberovic|F|Out|heel inflammation|Dec 19
-Dereck Lively II|C|Out|foot surgery|Dec 14
 Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
 Spencer Jones|F|Out|thumb sprain|Dec 17
@@ -35,6 +35,7 @@ Cade Cunningham|G|Out|knee|Dec 10
 Jalen Duren|C|Out|ankle sprain|Dec 10
 Taurean Prince|F|Out|knee surgery|Dec 26
 #Golden State Warriors
+Gary Payton II|G|Out|knee|Dec 10
 Stephen Curry|G|Out|abdomen|Dec 7
 Kristaps Porzingis|C|Out|illness|Jan 2
 Moses Moody|G|Out|knee surgery|Dec 30
@@ -45,7 +46,7 @@ Quenton Jackson|G|Out|foot fracture|Feb 26
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
 Yanic Konan Niederhauser|C|Out|toe soreness|Dec 10
-Bradley Beal|G|Out|knee inflammation|Dec 10
+Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Memphis Grizzlies
 Scotty Pippen Jr.|G|Out|back soreness|Dec 8
@@ -67,7 +68,7 @@ Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
 Bennedict Mathurin|G|Day-To-Day|foot|Dec 7
 Karlo Matkovic|F|Day-To-Day|achilles soreness|Dec 7
-Julian Reese|F|Day-To-Day|knee|Dec 6
+Julian Reese|F|Day-To-Day|knee|Dec 11
 #New York Knicks
 OG Anunoby|F|Day-To-Day|hamstring soreness|Dec 10
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 10
@@ -103,7 +104,7 @@ Ben Simmons|G|Out|achilles surgery|Oct 1
 Tobias Harris|F|Out|calf strain|Dec 8
 Jayden Quaintance|F|Out|knee surgery|Dec 13
 #Toronto Raptors
-Trayce Jackson-Davis|F|Out|ankle sprain|Dec 10
+Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 RJ Barrett|F|Out|hamstring strain|Dec 7
 Kawhi Leonard|F|Out|knee inflammation|Dec 13
 #Utah Jazz
