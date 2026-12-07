@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 01:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 03:48Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Out|Ankle|Dec 20
@@ -28,9 +28,9 @@ Jaylinn Hawkins|S|Out|Knee|Dec 13
 Tyler Loop|PK|IR|Groin|Dec 13
 Lamar Jackson|QB|IR|Thumb|Dec 27
 #BUF
-Terrel Bernard|LB|Questionable|Hip|Dec 6
-T.J. Sanders|DT|Out|Shoulder|Dec 13
 Keon Coleman|WR|Out|Coach's Decision|Dec 13
+Terrel Bernard|LB|Questionable|Hip|Dec 13
+T.J. Sanders|DT|Out|Shoulder|Dec 13
 Jalon Kilgore|S|Out|Coach's Decision|Dec 13
 Mike Danna|DE|Out|Coach's Decision|Dec 13
 Jude Bowry|OT|Out|Coach's Decision|Dec 13
@@ -195,7 +195,7 @@ Malik Willis|QB|IR|Abdomen|Dec 13
 Ronnie Harrison Jr.|LB|IR|Wrist|Jan 3
 Malik Washington|WR|IR|Knee - ACL|Feb 15
 #MIN
-Andrew Van Ginkel|LB|Questionable|Shoulder|Dec 6
+Andrew Van Ginkel|LB|Questionable|Shoulder|Dec 10
 Myles Price|WR|Out|Groin|Dec 10
 Carson Wentz|QB|Out|Coach's Decision|Dec 10
 Isaiah Rodgers|CB|Out|Thigh|Dec 10
@@ -247,6 +247,7 @@ Dallas Goedert|TE|Out|Shoulder|Dec 13
 Tank Bigsby|RB|IR|Abdomen|Dec 13
 Jalen Hurts|QB|IR|Calf|Feb 15
 #PIT
+Rico Dowdle|RB|Out|Concussion|Dec 14
 Drew Allar|QB|Out|Coach's Decision|Dec 14
 Jack Sawyer|LB|Out|Knee|Dec 14
 Kaden Wetjen|WR|Out|Coach's Decision|Dec 14
