@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 00:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-07 01:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Out|Ankle|Dec 20
@@ -247,13 +247,12 @@ Dallas Goedert|TE|Out|Shoulder|Dec 13
 Tank Bigsby|RB|IR|Abdomen|Dec 13
 Jalen Hurts|QB|IR|Calf|Feb 15
 #PIT
+Drew Allar|QB|Out|Coach's Decision|Dec 14
 Jack Sawyer|LB|Out|Knee|Dec 14
 Kaden Wetjen|WR|Out|Coach's Decision|Dec 14
-Esezi Otomewo|DT|Out|Coach's Decision|
+Esezi Otomewo|DT|Out|Coach's Decision|Dec 14
 Eli Heidenreich|RB|Out|Coach's Decision|Dec 14
-Drew Allar|QB|Out|Coach's Decision|Dec 14
-Brandin Echols|CB|Out|Quadriceps|Dec 13
-Michael Pittman Jr.|WR|Questionable|Undisclosed|
+Brandin Echols|CB|Out|Quadriceps|Dec 14
 DeShon Elliott|S|IR|Knee|Feb 15
 Derrick Harmon|DT|IR|Foot|Jan 3
 #SF
