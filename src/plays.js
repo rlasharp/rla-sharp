@@ -2,7 +2,7 @@
 /* ---------- Plays of the Week (Week 9) ----------
    Matchup-based leans built from this site's own data (game logs, defense vs position,
    score model). Numbers in each card are computed live from the loaded data. */
-const PLAYS_WEEK=13, PLAYS_ASOF="Tue Dec 1";
+const PLAYS_WEEK=14, PLAYS_ASOF="Tue Dec 8";
 const PLAYS=[
 ];
 

@@ -1,2 +1,2 @@
 /* NBA lines for upcoming games — ESPN odds feed (tools/auto_espn.py lines-next) */
-var NBA_LINES_NEXT={"2026-12-08|BOS@ATL":{"open":{"sp":4.5,"tot":207.5},"sp":3.5,"spx":-110.0,"tot":214.5,"ox":-112.0,"ux":-108.0,"mla":-166.0,"mlh":139.0,"at":"2026-12-07T18:16Z"},"2026-12-08|SA@MEM":{"open":{"sp":7.5,"tot":215.5},"sp":7.5,"spx":-105.0,"tot":221.5,"ox":-105.0,"ux":-115.0,"mla":-310.0,"mlh":251.0,"at":"2026-12-07T18:16Z"}};
+var NBA_LINES_NEXT={};
