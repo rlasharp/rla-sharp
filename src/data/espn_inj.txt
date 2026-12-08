@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-08 13:41Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-08 19:03Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -29,7 +29,6 @@ Terrel Bernard|LB|Questionable|Hip|Dec 13
 Joshua Palmer|WR|IR|Hamstring|Dec 13
 #CAR
 Xavier Legette|WR|IR|Knee|Jan 3
-Jaycee Horn|CB|IR|Quadriceps|Dec 13
 #CHI
 Kyler Gordon|CB|Questionable|Shoulder|Dec 13
 Josh Blackwell|CB|Questionable|Ankle|Dec 13
@@ -56,14 +55,13 @@ LT Overton|DT|IR|Shoulder|Jan 10
 Malik Davis|RB|IR|Hip|Feb 15
 #DEN
 Caleb Lohner|TE|IR|Foot|Dec 13
-Sai'vion Jones|DE|IR|Hamstring|Dec 25
 #DET
+Isiah Pacheco|RB|IR|Back|Dec 13
 Derrick Moore|DE|Questionable|Ankle|Dec 13
 Ennis Rakestraw Jr.|CB|Questionable|Shoulder|Dec 13
 Penei Sewell|OT|Out|Knee - MCL|Jan 10
 Jahmyr Gibbs|RB|Questionable|Ankle|Dec 13
 Malcolm Rodriguez|LB|IR|Ankle|Jan 3
-Isiah Pacheco|RB|IR|Back|Dec 13
 Jack Campbell|LB|IR|Neck|Dec 28
 #GB
 Kevin Zeitler|G|Questionable|Back|Dec 13
@@ -142,8 +140,8 @@ Trey Moore|LB|IR|Ankle|Dec 20
 Ollie Gordon II|RB|Questionable|Ankle|Dec 13
 Malik Willis|QB|IR|Groin|Dec 13
 #MIN
+Andrew Van Ginkel|LB|Out|Shoulder|Feb 15
 Isaiah Rodgers|CB|Questionable|Thigh|Dec 10
-Andrew Van Ginkel|LB|Questionable|Shoulder|Dec 10
 Blake Cashman|LB|Questionable|Back|Dec 10
 Myles Price|WR|Questionable|Groin|Dec 10
 Charles Demmings|CB|Questionable|Shoulder|Dec 10
@@ -180,7 +178,6 @@ Jaxson Dart|QB|IR|Knee - Meniscus|Jan 17
 Omar Cooper Jr.|WR|Questionable|Ankle|Dec 13
 Anez Cooper|G|IR|Shoulder|Dec 13
 David Bailey|LB|Questionable|Knee|Dec 13
-David Onyemata|DT|IR|Abdomen|Dec 13
 #PHI
 Jonathan Jones|CB|Questionable|Ankle|Dec 13
 Marcus Epps|S|Questionable|Foot|Dec 13
@@ -197,7 +194,7 @@ DeShon Elliott|S|IR|Knee|Feb 15
 Derrick Harmon|DT|IR|Foot|Jan 3
 #SF
 Dominick Puni|G|Questionable|Knee|Dec 13
-C.J. West|DT|Out|Knee|Dec 27
+C.J. West|DT|Out|Knee - MCL|Dec 27
 Malik Mustapha|S|Out|Forearm|Jan 3
 Deebo Samuel Sr.|WR|Questionable|Shoulder|Dec 13
 De'Zhaun Stribling|WR|IR|Ankle|Dec 27
