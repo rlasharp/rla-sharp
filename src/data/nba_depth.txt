@@ -4,11 +4,11 @@ PG|Kingston Flemings|Aaron Wiggins|Nickeil Alexander-Walker|Dyson Daniels|RayJ D
 SG|Nickeil Alexander-Walker|Corey Kispert|Dyson Daniels|Aaron Wiggins|Luguentz Dort
 SF|Dyson Daniels|Luguentz Dort|Aaron Wiggins|Corey Kispert|Nickeil Alexander-Walker
 PF|Jalen Johnson|Zuby Ejiofor|Luguentz Dort|Aaron Wiggins|Corey Kispert
-C|Onyeka Okongwu|Jock Landale|Zuby Ejiofor|Dorian Finney-Smith
+C|Onyeka Okongwu|Jock Landale|Zuby Ejiofor|Dorian Finney-Smith|Rafael Castro
 #BOS
 PG|Derrick White|Payton Pritchard|Mike Conley|Devin Carter
-SG|Hugo Gonzalez|Baylor Scheierman|Jordan Walsh|Derrick White|Payton Pritchard
-SF|Jayson Tatum|Jordan Walsh|Baylor Scheierman|Sam Hauser|Paul George
+SG|Jordan Walsh|Hugo Gonzalez|Payton Pritchard|Baylor Scheierman|Derrick White
+SF|Jayson Tatum|Baylor Scheierman|Sam Hauser|Paul George|Hugo Gonzalez
 PF|Paul George|Sam Hauser|Jayson Tatum|Baylor Scheierman|Hugo Gonzalez
 C|Neemias Queta|Mitchell Robinson|Luka Garza|Chris Cenac Jr.|Amari Williams
 #BKN
@@ -84,11 +84,11 @@ SF|Matisse Thybulle|Ziaire Williams|Quentin Grimes|Jake LaRavia|Cameron Carr
 PF|Jake LaRavia|Jarred Vanderbilt|Ziaire Williams|Matisse Thybulle|Sandro Mamukelashvili
 C|Walker Kessler|Sandro Mamukelashvili|Jarred Vanderbilt|Kevon Looney|Carson Cooper
 #MEM
-PG|Ty Jerome|Javon Small|Cam Spencer|Jahmai Mashack|Scotty Pippen Jr.
-SG|Cedric Coward|Cam Spencer|Ty Jerome|Jahmai Mashack|Javon Small
-SF|Jaylen Wells|Taylor Hendricks|Olivier-Maxence Prosper|Cam Spencer|Cedric Coward
-PF|Kris Murray|Olivier-Maxence Prosper|Taylor Hendricks|Isaiah Stewart|Jaylen Wells
-C|Zach Edey|Isaiah Stewart|Quinten Post|Taylor Hendricks|Olivier-Maxence Prosper
+PG|Ty Jerome|Scotty Pippen Jr.|Cam Spencer|Javon Small|Jahmai Mashack
+SG|Cedric Coward|Cam Spencer|Jahmai Mashack|Javon Small|Scotty Pippen Jr.
+SF|Jaylen Wells|Jerami Grant|Taylor Hendricks|Olivier-Maxence Prosper|Cam Spencer
+PF|Kris Murray|Taylor Hendricks|Jerami Grant|Olivier-Maxence Prosper|Isaiah Stewart
+C|Zach Edey|Isaiah Stewart|Lawson Lovering|Quinten Post|Taylor Hendricks
 #MIA
 PG|Davion Mitchell|Ryan Conwell|Dru Smith|Tre Donaldson
 SG|Klay Thompson|Simone Fontecchio|Ryan Conwell|Pelle Larsson|Myron Gardner
@@ -117,7 +117,7 @@ C|Yves Missi|Karlo Matkovic|Derik Queen|DeAndre Jordan|Zion Williamson
 PG|Jalen Brunson|Jose Alvarado|Tyler Kolek|Miles McBride|Jordan Clarkson
 SG|Josh Hart|Miles McBride|Landry Shamet|Jordan Clarkson|Pacome Dadiet
 SF|Mikal Bridges|Landry Shamet|Josh Hart|Jordan Clarkson|Pacome Dadiet
-PF|OG Anunoby|Landry Shamet|Pacome Dadiet|Karl-Anthony Towns|Josh Hart
+PF|OG Anunoby|Mohamed Diawara|Landry Shamet|Pacome Dadiet|Karl-Anthony Towns
 C|Karl-Anthony Towns|Andre Drummond|James Wiseman
 #OKC
 PG|Shai Gilgeous-Alexander|Jared McCain|Ajay Mitchell|Bennett Stirtz|Nikola Topic
@@ -174,10 +174,10 @@ SF|Josh Green|Josh Okogie|Brice Sensabaugh|Ace Bailey|Svi Mykhailiuk
 PF|Ace Bailey|Brice Sensabaugh|Kyle Filipowski|Josh Okogie|Harrison Ingram
 C|Jusuf Nurkic|Jaxson Hayes|Mo Bamba|Kyle Filipowski|Tony Bradley
 #WSH
-PG|Trae Young|Bub Carrington|Tre Mann|Tre Johnson|Reece Beekman
-SG|Kyshawn George|Tre Johnson|Will Riley|Bub Carrington|Tre Mann
-SF|AJ Dybantsa|Bilal Coulibaly|Khris Middleton|Will Riley|Kyshawn George
-PF|Anthony Davis|Khris Middleton|Will Riley|AJ Dybantsa|Bilal Coulibaly
+PG|Trae Young|Tre Johnson|Bub Carrington|Tre Mann|Reece Beekman
+SG|Kyshawn George|Bilal Coulibaly|Tre Johnson|Will Riley|Bub Carrington
+SF|AJ Dybantsa|Khris Middleton|Bilal Coulibaly|Will Riley|Kyshawn George
+PF|Anthony Davis|Will Riley|Khris Middleton|AJ Dybantsa|Bilal Coulibaly
 C|Alex Sarr|Deandre Ayton|Anthony Davis|Anthony Gill|Felix Okpara
 # Extra: players not on a current depth chart (injured or deep bench). Format =Name|POS
 =Jalen Williams|SF
