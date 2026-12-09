@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-09 05:02Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-09 13:41Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -203,7 +203,6 @@ Chris Stoll|LS|IR|Neck|Jan 3
 #TB
 Antoine Winfield Jr.|S|Questionable|Ankle|Dec 13
 Kenny Gainwell|RB|IR|Shoulder|Jan 3
-Benjamin Morrison|CB|IR|Hamstring|Dec 27
 #TEN
 Chandler Zavala|G|Questionable|Hamstring|Dec 13
 Alontae Taylor|CB|Questionable|Neck|Dec 13

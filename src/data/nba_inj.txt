@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-09 05:02Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-09 13:40Z
 #Atlanta Hawks
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
 Asa Newell|F|Out|toe|Mar 17
@@ -51,8 +51,8 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 Luka Doncic|G|Day-To-Day|calf|Dec 10
 Austin Reaves|G|Day-To-Day|heel|Dec 10
 #Memphis Grizzlies
-Jerami Grant|F|Out|calf strain|Dec 11
-Ty Jerome|G|Out|hamstring strain|Dec 11
+Ty Jerome|G|Day-To-Day|hamstring strain|Dec 12
+Jerami Grant|F|Out|calf strain|Dec 12
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
@@ -73,7 +73,7 @@ Bennedict Mathurin|G|Day-To-Day|foot|Dec 10
 Julian Reese|F|Day-To-Day|knee|Dec 11
 #New York Knicks
 OG Anunoby|F|Day-To-Day|hamstring soreness|Dec 10
-Dalton Knecht|F|Day-To-Day|knee|Dec 8
+Dalton Knecht|F|Day-To-Day|knee|Dec 11
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 10
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 10
@@ -103,8 +103,9 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
+Luke Kornet|C|Day-To-Day|personal|Dec 11
+Keldon Johnson|F|Day-To-Day|hamstring|Dec 11
 Dylan Harper|G|Day-To-Day|ankle|Dec 11
-Luke Kornet|C|Out|personal|Dec 11
 Tobias Harris|F|Out|calf strain|Dec 11
 Jayden Quaintance|F|Out|knee surgery|Dec 13
 #Toronto Raptors
