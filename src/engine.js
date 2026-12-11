@@ -17,7 +17,7 @@ const TEAMS = {
 const TEAM_IDS = Object.keys(TEAMS);
 // Week 14 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
 const SLATE = [
- {id:1,away:"MIN",home:"NE",when:"Thu Dec 10 · 8:15 PM",wp:null,tv:"TNF"},
+ {id:1,away:"MIN",home:"NE",final:[10,9],when:"Thu Dec 10 · 8:15 PM",wp:null,tv:"TNF"},
  {id:2,away:"KC",home:"CIN",when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:3,away:"ATL",home:"CLE",when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:4,away:"TEN",home:"DET",when:"Sun Dec 13 · 1:00 PM",wp:null},
@@ -36,20 +36,20 @@ const SLATE = [
 // REAL lines: DraftKings via ESPN, Tue Dec 8 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]
 const LINES = {
  1:{sp:4.5,ml:[-246,203],tot:40.5},
- 2:{sp:2.5,ml:[-144,122],tot:47.5},
- 3:{sp:-3,ml:[144,-170],tot:35.5},
- 4:{sp:-9.5,ml:[416,-552],tot:53.5},
- 5:{sp:15.5,ml:[-1320,800],tot:40.5},
- 6:{sp:3,ml:[-157,132],tot:42.5},
- 7:{sp:-3,ml:[138,-164],tot:42.5},
+ 2:{sp:2.5,ml:[-147,124],tot:47.5},
+ 3:{sp:-3,ml:[146,-173],tot:35.5},
+ 4:{sp:-9.5,ml:[431,-575],tot:53.5},
+ 5:{sp:15.5,ml:[-1260,780],tot:40.5},
+ 6:{sp:3,ml:[-156,131],tot:42.5},
+ 7:{sp:-3,ml:[130,-154],tot:42.5},
  8:{sp:3,ml:[-157,133],tot:44.5},
- 9:{sp:-5.5,ml:[202,-245],tot:45.5},
- 10:{sp:-2.5,ml:[116,-138],tot:43.5},
+ 9:{sp:-5.5,ml:[210,-255],tot:45.5},
+ 10:{sp:-2.5,ml:[116,-137],tot:43.5},
  11:{sp:-3,ml:[145,-172],tot:43.5},
- 12:{sp:-5.5,ml:[215,-261],tot:46.5},
- 13:{sp:-7.5,ml:[296,-372],tot:40.5},
- 14:{sp:2.5,ml:[-143,121],tot:49.5},
- 15:{sp:-6.5,ml:[244,-300],tot:38.5}
+ 12:{sp:-5.5,ml:[220,-267],tot:46.5},
+ 13:{sp:-8.5,ml:[328,-417],tot:39.5},
+ 14:{sp:2.5,ml:[-144,122],tot:50.5},
+ 15:{sp:-6.5,ml:[248,-305],tot:38.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};

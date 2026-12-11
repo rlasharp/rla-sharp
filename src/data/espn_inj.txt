@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-10 19:41Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-11 06:09Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -9,58 +9,59 @@ Carson Beck|QB|Out|Back|Dec 20
 Jeremiyah Love|RB|IR|Ankle|Dec 20
 Bam Knight|RB|Out|Back|Dec 20
 #ATL
-Beaux Collins|WR|Questionable|Concussion|Dec 13
-Kyle Pitts Sr.|TE|Questionable|Foot|Dec 13
+Michael Penix Jr.|QB|IR|Shoulder - AC Joint|Jan 10
+Gervon Dexter Sr.|DT|Questionable|Knee|Dec 13
 Zachariah Branch|WR|Questionable|Hamstring|Dec 13
 Jahan Dotson|WR|Questionable|Hamstring|Dec 13
+Kyle Pitts Sr.|TE|Questionable|Foot|Dec 13
+Cameron Williams|OL|Questionable|Illness|Dec 13
+Matthew Bergeron|G|Questionable|Back|Dec 13
+Beaux Collins|WR|Questionable|Concussion|Dec 13
+Kendal Daniels|LB|Questionable|Achilles|Dec 13
 DeMarcco Hellams|S|Questionable|Foot|Dec 13
-Gervon Dexter Sr.|DT|Questionable|Knee|Dec 13
 LaCale London|DE|Questionable|Hip|Dec 13
 Sydney Brown|S|Questionable|Calf|Dec 13
 Samson Ebukam|DE|IR|Hamstring|Dec 13
 Brian Robinson Jr.|RB|IR|Hamstring|Dec 20
-Michael Penix Jr.|QB|IR|Shoulder|Jan 10
 Billy Bowman Jr.|CB|Questionable|Hamstring|Dec 13
 #BAL
 Rashod Bateman|WR|Questionable|Illness|Dec 13
 Bilhal Kone|CB|IR|Quadriceps|Dec 13
 Nnamdi Madubuike|DT|Questionable|Hamstring|Dec 13
-Jaylinn Hawkins|S|Questionable|Knee|Dec 13
 Trey Hendrickson|LB|Questionable|Elbow|Dec 13
 Tyler Loop|PK|IR|Groin|Dec 13
-Olaivavega Ioane|G|Questionable|Hand|Dec 13
 Lamar Jackson|QB|IR|Thumb|Dec 27
 #BUF
 Greg Rousseau|LB|Questionable|Knee|Dec 13
 Joshua Palmer|WR|IR|Hamstring|Dec 19
 #CAR
-Patrick Jones II|LB|Questionable|Ankle|Dec 13
+Feleipe Franks|TE|Questionable|Wrist|Dec 13
+Ikem Ekwonu|OT|Out|Knee|Dec 13
 Darren Waller|TE|Questionable|Knee|Dec 13
+Tommy Tremble|TE|Questionable|Knee|Dec 13
+Devin Lloyd|LB|Questionable|Ankle|Dec 13
+Patrick Jones II|LB|Questionable|Ankle|Dec 13
 Jaycee Horn|CB|IR|Quadriceps|Dec 20
 Damien Lewis|G|Questionable|Toe|Dec 13
 Robert Hunt|G|Questionable|Knee|Dec 13
-Ikem Ekwonu|OT|Out|Knee|Dec 13
 #CHI
-Josh Blackwell|CB|Out|Ankle|Dec 19
 D'Andre Swift|RB|Questionable|Knee|Dec 13
+Josh Blackwell|CB|Out|Ankle|Dec 19
 Colston Loveland|TE|Out|Knee|Dec 19
 Hayden Large|TE|IR|Abdomen|Dec 13
 #CIN
-Tee Higgins|WR|Questionable|Hamstring|Dec 13
-Joe Burrow|QB|Questionable|Ankle|Dec 13
-Demetrius Knight Jr.|LB|Questionable|Knee|Dec 13
 #CLE
+Mason Graham|DT|Questionable|Shoulder|Dec 13
+KC Concepcion|WR|Questionable|Hamstring|Dec 13
+Denzel Boston|WR|Questionable|Quadriceps|Dec 13
 Harold Fannin Jr.|TE|Questionable|Groin|Dec 13
 Quinshon Judkins|RB|Questionable|Concussion|Dec 13
-Denzel Boston|WR|Questionable|Quadriceps|Dec 13
 Quincy Williams|LB|Questionable|Ankle|Dec 13
-Mason Graham|DT|Questionable|Shoulder|Dec 13
 Malachi Corley|WR|Questionable|Quadriceps|Dec 13
 Tytus Howard|OT|Questionable|Knee|Dec 13
 Jerry Jeudy|WR|Questionable|Hip|Dec 13
 Mike Hall Jr.|DT|Questionable|Ankle|Dec 13
 Elgton Jenkins|C|Questionable|Knee|Dec 13
-KC Concepcion|WR|Questionable|Hamstring|Dec 13
 Carson Schwesinger|LB|IR|Lower Leg|Feb 15
 Derek Barnett|DE|Questionable|Hamstring|Dec 13
 #DAL
@@ -76,93 +77,91 @@ LT Overton|DT|IR|Shoulder|Jan 10
 Eyioma Uwazurike|DE|IR|Shoulder|Dec 13
 Caleb Lohner|TE|IR|Foot|Feb 15
 #DET
-Tyler Lacy|DT|Questionable|Shoulder|Dec 13
-Isiah Pacheco|RB|IR|Back|Dec 13
-Jahmyr Gibbs|RB|Questionable|Ankle|Dec 13
 Derrick Moore|DE|Questionable|Ankle|Dec 13
+Isiah Pacheco|RB|IR|Back|Dec 13
+Joe Bachie|LB|Questionable|Knee|Dec 13
+Jahmyr Gibbs|RB|Questionable|Ankle|Dec 13
+Tyler Lacy|DT|Questionable|Shoulder|Dec 13
 Ennis Rakestraw Jr.|CB|Questionable|Shoulder|Dec 13
 Penei Sewell|OT|Out|Knee - MCL|Jan 10
 Malcolm Rodriguez|LB|IR|Ankle|Jan 3
 Jack Campbell|LB|IR|Neck|Dec 28
 #GB
-Skyy Moore|WR|Questionable|Ribs|Dec 13
-Matthew Golden|WR|Questionable|Ankle|Dec 13
+Aaron Banks|G|Questionable|Elbow|Dec 13
 Christian Watson|WR|Questionable|Ribs|Dec 13
+Josh Jacobs|RB|Questionable|Finger|Dec 13
+Matthew Golden|WR|Questionable|Ankle|Dec 13
+Skyy Moore|WR|Questionable|Ribs|Dec 13
 Lukas Van Ness|DE|Questionable|Toe|Dec 13
 Collin Oliver|DE|IR|Achilles|Dec 13
 Jacob Monk|C|IR|Quadriceps|Dec 13
 Micah Parsons|DE|Questionable|Knee|Dec 13
-Josh Jacobs|RB|Questionable|Finger|Dec 13
-Aaron Banks|G|Questionable|Elbow|Dec 13
 #HOU
-Trent Brown|OT|Doubtful|Finger|Dec 13
-Aireontae Ersery|OT|Doubtful|Groin|Dec 13
 Nikko Remigio|WR|Questionable|Concussion|Dec 13
 Danielle Hunter|DE|Questionable|Hamstring|Dec 13
 Tank Dell|WR|Questionable|Shoulder|Dec 13
 Kayshon Boutte|WR|Questionable|Hip|Dec 13
+Kayden McDonald|DT|Questionable|Knee|Dec 13
+Trent Brown|OT|Doubtful|Finger|Dec 13
+Aireontae Ersery|OT|Doubtful|Groin|Dec 13
 David Montgomery|RB|IR|Foot|Feb 15
 Jake Hansen|LB|Questionable|Back|Dec 13
 Jake Hummel|LB|IR|Abdomen|Jan 4
 #IND
 Seth McGowan|RB|Questionable|Hamstring|Dec 13
-Micheal Clemons|DE|IR|Toe|Dec 13
+Drew Ogletree|TE|Questionable|Knee|Dec 13
 Will Mallory|TE|Questionable|Hamstring|Dec 13
+Micheal Clemons|DE|IR|Toe|Dec 13
 Arden Key|DE|Questionable|Ankle|Dec 13
 Alec Pierce|WR|IR|Heel|Jan 3
 Caden Curry|LB|IR|Wrist|Feb 15
 #JAX
+Quintin Morris|TE|Questionable|Ankle|Dec 14
+Antonio Johnson|S|Questionable|Shoulder|Dec 14
+Jakobi Meyers|WR|Questionable|Ankle|Dec 14
 Bhayshul Tuten|RB|Questionable|Ankle|Dec 14
-Brenton Strange|TE|Questionable|Concussion|Dec 14
 Parker Washington|WR|Questionable|Shoulder - AC Joint|Dec 14
 Matt Dickerson|DE|IR|Neck|Jan 11
-Kaevon Merriweather|S|Questionable|Foot|Dec 14
-Wyatt Milum|G|Questionable|Concussion|Dec 14
 Cole Van Lanen|OT|Questionable|Knee|Dec 14
-Caleb Ransaw|S|Questionable|Concussion|Dec 14
-Jalen McLeod|LB|Questionable|Concussion|Dec 14
 #KC
 L'Jarius Sneed|CB|IR|Knee|Dec 13
-Jaylon Moore|OT|Questionable|Ankle|Dec 13
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 13
-Joshua Ezeudu|G|Questionable|Foot|Dec 13
 Tyquan Thornton|WR|IR|Ankle|Jan 17
 #LV
-Brock Bowers|TE|Questionable|Ankle|Dec 13
+JJ Pegues|DT|Questionable|Elbow|Dec 13
 Maxx Crosby|DE|Questionable|Back|Dec 13
+Brock Bowers|TE|Questionable|Ankle|Dec 13
 Darrell Luter Jr.|CB|Questionable|Knee|Dec 13
 Jackson Powers-Johnson|G|IR|Achilles|Feb 15
-Jermod McCoy|CB|Questionable|Knee|Dec 13
 Tim Keenan III|DT|IR|Knee|Jan 3
 #LAC
-Theo Wease Jr.|WR|Questionable|Groin|Dec 13
 Derius Davis|WR|Questionable|Concussion|Dec 13
+Kimani Vidal|RB|Doubtful|Knee - MCL|Dec 13
+Tre' Harris|WR|Questionable|Back|Dec 13
+David Njoku|TE|Questionable|Shoulder|Dec 13
+Teair Tart|DT|Questionable|Illness|Dec 13
+Theo Wease Jr.|WR|Questionable|Groin|Dec 13
 Daiyan Henley|LB|Questionable|Knee|Dec 13
 Travis Burke|OT|Questionable|Shoulder|Dec 13
-Tre' Harris|WR|Questionable|Back|Dec 13
-Kimani Vidal|RB|Doubtful|Knee - MCL|Dec 13
-David Njoku|TE|Questionable|Shoulder|Dec 13
 Logan Taylor|G|Questionable|Concussion|Dec 13
 Bud Dupree|LB|Questionable|Illness|Dec 13
 Brenen Thompson|WR|IR|Hamstring|Jan 3
 #LAR
-Kam Curl|S|Questionable|Toe|Dec 13
-Tutu Atwell|WR|Questionable|Illness|Dec 13
-Kyren Williams|RB|Questionable|Toe|Dec 13
 Myles Garrett|DE|Questionable|Hamstring|Dec 13
+Kyren Williams|RB|Questionable|Toe|Dec 13
+Omar Speights|LB|Questionable|Knee - MCL|Dec 13
+Emmanuel Forbes Jr.|CB|Questionable|Achilles|Dec 13
 Ethan Evans|P|IR|Kneecap|Jan 10
-Omar Speights|LB|Doubtful|Knee - MCL|Dec 13
-Coleman Shelton|C|Questionable|Hamstring|Dec 13
 Davante Adams|WR|IR|Hamstring|Dec 20
 #MIA
+Jared Wayne|WR|Questionable|Quadriceps|Dec 13
+Malik Willis|QB|IR|Groin|Dec 13
 Ollie Gordon II|RB|Questionable|Ankle|Dec 13
 Trey Moore|LB|IR|Ankle|Dec 20
 JuJu Brents|CB|Questionable|Neck|Dec 13
-Malik Willis|QB|IR|Groin|Dec 13
 Jackson Woodard|LB|Questionable|Shoulder|Dec 13
 Dante Trader Jr.|S|Questionable|Groin|Dec 13
 Zayne Anderson|S|Questionable|Neck|Dec 13
-Jared Wayne|WR|Questionable|Quadriceps|Dec 13
 Bradley Pinion|P|IR|Groin|Jan 10
 Rodney McGraw|DE|IR|Ankle|Jan 10
 Seydou Traore|TE|IR|Calf|Jan 10
@@ -170,31 +169,38 @@ Chris Johnson|CB|IR|Shoulder|Feb 15
 Willie Gay Jr.|LB|Questionable|Neck|Dec 13
 Austin Jackson|OT|Questionable|Elbow|Dec 13
 #MIN
-Isaiah Rodgers|CB|Out|Thigh|Dec 20
-Blake Cashman|LB|Questionable|Back|Dec 10
+Gavin Bartholomew|TE|Questionable|Knee|Dec 20
+Carson Wentz|QB|Out|Coach's Decision|Dec 20
 Myles Price|WR|Out|Groin|Dec 20
+Isaiah Rodgers|CB|Out|Thigh|Dec 20
+Jakobe Thomas|S|Out|Coach's Decision|Dec 20
 Andrew Van Ginkel|LB|Out|Shoulder|Feb 15
+Max Brosmer|QB|Out|Coach's Decision|Dec 20
 #NE
+Marcus Jones|CB|Questionable|Chest|Dec 21
+Caleb Lomu|OT|Questionable|Knee|Dec 21
+TreVeyon Henderson|RB|IR|Illness|Dec 21
+Kyle Williams|WR|Out|Coach's Decision|Dec 21
 Drake Maye|QB|Out|Lower Leg|Jan 3
+Marcus Bryant|OT|Out|Coach's Decision|Dec 21
+Channing Canada|CB|Out|Coach's Decision|Dec 21
+Dametrious Crownover|OT|Out|Coach's Decision|Dec 21
+Eric Gregory|DT|Out|Coach's Decision|Dec 21
 #NO
-Charlie Smyth|PK|Questionable|Hip|Dec 13
-David Edwards|G|Questionable|Shoulder|Dec 13
-Quincy Riley|CB|Questionable|Back|Dec 13
 Martin Emerson Jr.|CB|Questionable|Shin|Dec 13
+Barion Brown|WR|Out|Knee|Dec 20
 CJ Donaldson|RB|Questionable|Knee|Dec 13
-Barion Brown|WR|Doubtful|Knee|Dec 13
+Charlie Smyth|PK|Questionable|Hip|Dec 13
 Tyler Shough|QB|Out|Shoulder - AC Joint|Dec 27
 #NYG
 Jermaine Eluemunor|OT|Questionable|Ankle|Dec 13
-Malik Nabers|WR|Questionable|Heel|Dec 13
-Cam Skattebo|RB|Questionable|Calf|Dec 13
-Abdul Carter|LB|Questionable|Neck|Dec 13
-Tyrone Tracy Jr.|RB|IR|Hamstring|Dec 13
-Tavierre Thomas|S|Questionable|Hamstring|Dec 13
-Francis Mauigoa|OT|Questionable|Neck|Dec 13
 Colton Hood|CB|Questionable|Concussion|Dec 13
+Tyrone Tracy Jr.|RB|IR|Hamstring|Dec 13
+Tyler Nubin|S|Questionable|Foot|Dec 13
+Cam Skattebo|RB|Questionable|Calf|Dec 13
+Malik Nabers|WR|Questionable|Heel|Dec 13
+Abdul Carter|LB|Questionable|Neck|Dec 13
 Korie Black|CB|IR|Groin|Dec 13
-Jaxson Dart|QB|IR|Knee - Meniscus|Jan 17
 #NYJ
 Jamien Sherwood|LB|Questionable|Toe|Dec 13
 Malachi Moore|S|Questionable|Knee|Dec 13
@@ -202,6 +208,9 @@ Harrison Phillips|DT|Questionable|Ankle|Dec 13
 Blake Freeland|OL|Questionable|Back|Dec 13
 Anez Cooper|G|IR|Shoulder|Dec 13
 #PHI
+Marcus Epps|S|Questionable|Foot|Dec 13
+DeVonta Smith|WR|Questionable|Undisclosed|Dec 13
+Landon Dickerson|G|Questionable|Knee|Dec 13
 Dallas Goedert|TE|Questionable|Shoulder|Dec 13
 Byron Young|DT|Questionable|Knee|Dec 13
 Quinyon Mitchell|CB|Questionable|Quadriceps|Dec 13
@@ -210,62 +219,58 @@ Riq Woolen|CB|Questionable|Quadriceps|Dec 13
 Jeremiah Trotter Jr.|LB|Questionable|Concussion|Dec 13
 Tank Bigsby|RB|IR|Abdomen|Dec 13
 Kenny Moore II|CB|Questionable|Foot|Dec 13
-Jalyx Hunt|LB|Questionable|Shoulder|Dec 13
 Drew Kendall|C|Questionable|Heel|Dec 13
-Jordan Mailata|OT|Questionable|Ankle|Dec 13
 Kelee Ringo|CB|Questionable|Hamstring|Dec 13
-Elijah Moore|WR|Questionable|Illness|Dec 13
-DeVonta Smith|WR|Questionable|Undisclosed|Dec 13
 Jonathan Jones|CB|Questionable|Ankle|Dec 13
-Marcus Epps|S|Questionable|Foot|Dec 13
 Jalen Hurts|QB|IR|Calf|Feb 15
 #PIT
+Donte Kent|CB|Out|Knee - ACL|Dec 14
+Robert Tonyan|TE|Questionable|Illness|Dec 14
+Darnell Washington|TE|Questionable|Knee|Dec 14
+Rico Dowdle|RB|Questionable|Concussion|Dec 14
 Jack Sawyer|LB|Questionable|Knee|Dec 14
 Brandin Echols|CB|Questionable|Quadriceps|Dec 14
-Rico Dowdle|RB|Questionable|Concussion|Dec 14
 DeShon Elliott|S|IR|Knee|Feb 15
 #SF
+Deebo Samuel Sr.|WR|Questionable|Shoulder|Dec 13
+Mike Evans|WR|Questionable|Achilles|Dec 13
 De'Zhaun Stribling|WR|IR|Ankle|Dec 27
 Upton Stout|CB|Questionable|Shoulder|Dec 13
 Siran Neal|S|Questionable|Knee|Dec 13
 C.J. West|DT|IR|Knee - MCL|Jan 10
 Mac Jones|QB|Questionable|Ankle|Dec 13
-Mike Evans|WR|Questionable|Achilles|Dec 13
-Deebo Samuel Sr.|WR|Questionable|Shoulder|Dec 13
 Malik Mustapha|S|IR|Forearm|Jan 10
 Dominick Puni|G|Questionable|Knee|Dec 13
 #SEA
+Jarran Reed|DT|Questionable|Toe|Dec 13
+Emanuel Wilson|RB|Questionable|Shoulder|Dec 13
 Ernest Jones IV|LB|Questionable|Knee|Dec 13
 Irv Charles|WR|Questionable|Knee|Dec 13
 Anthony Bradford|G|IR|Knee|Feb 15
-Emanuel Wilson|RB|Questionable|Shoulder|Dec 13
 Nehemiah Pritchett|CB|Questionable|Hamstring|Dec 13
 Quenton Nelson|G|Questionable|Knee|Dec 13
-Patrick O'Connell|LB|Questionable|Toe|Dec 13
 Jadarian Price|RB|IR|Knee - ACL|Feb 15
 Abraham Lucas|OT|Questionable|Ankle|Dec 13
 Drew Lock|QB|IR|Elbow|Feb 15
 #TB
+Justin Skule|OT|Questionable|Calf|Dec 13
 Chris Godwin Jr.|WR|Questionable|Shoulder|Dec 13
-Calijah Kancey|DT|Questionable|Ankle|Dec 13
 Cody Mauch|G|Questionable|Knee|Dec 13
 Antoine Winfield Jr.|S|Questionable|Ankle|Dec 13
 Kenny Gainwell|RB|IR|Shoulder|Jan 3
 #TEN
+Cor'Dale Flott|CB|Questionable|Illness|Dec 13
 John Franklin-Myers|DE|Questionable|Back|Dec 13
 Chandler Zavala|G|Questionable|Hamstring|Dec 13
 Dan Moore Jr.|OT|Questionable|Biceps|Dec 13
-Terrell Burgess|S|Questionable|Knee|Dec 13
 Truman Jones|DE|Questionable|Hamstring|Dec 13
 Chimere Dike|WR|IR|Shoulder|Feb 15
 Jackson Slater|G|IR|Foot|Dec 13
 #WAS
-Jayden Daniels|QB|Questionable|Ankle|Dec 13
 Amik Robertson|CB|Questionable|Ankle|Dec 13
-Frankie Luvu|LB|Questionable|Illness|Dec 13
 Luke McCaffrey|WR|Questionable|Neck|Dec 13
-Lucas Patrick|G|Questionable|Back|Dec 13
+Charles Omenihu|DE|Questionable|Calf|Dec 13
+Frankie Luvu|LB|Questionable|Illness|Dec 13
 Jordan Magee|LB|Questionable|Ankle|Dec 13
-Sam Cosmi|G|Questionable|Knee|Dec 13
 Laremy Tunsil|OT|IR|Triceps|Jan 16
 Antonio Williams|WR|Out|Knee - Meniscus|Dec 20
