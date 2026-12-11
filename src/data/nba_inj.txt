@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 21:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 21:54Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -52,8 +52,11 @@ Jerami Grant|F|Out|calf strain|Dec 12
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
+#Miami Heat
+Pelle Larsson|G|Day-To-Day|ankle|Dec 12
 #Milwaukee Bucks
 Gary Trent Jr.|G|Day-To-Day|groin|Dec 12
+Kyle Kuzma|F|Out|groin|Dec 14
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Joan Beringer|F|Day-To-Day|knee soreness|Dec 12
