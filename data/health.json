@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-11T13:48:55+00:00",
+  "at": "2026-12-11T14:18:27+00:00",
   "ok": true,
-  "summary": " lock (window 360 min).\nNBA data: teams 30, results 355 (through 2026-12-10), players 492, slate 1, lines 1, props 119, inj teams 28, prev-season players 26, play log 48, adv 442, qtr games 0, h2h 2\nnfl-update: 14 lines refreshed, 0 new finals (weeks [13, 14])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 14 \u00b7 2 indoors, 12 with a forecast\nnflrefs: 194 games (0 new), 21 referees, 0 of this week's crews posted\n242 players, 32 teams\nnfl-inj: 242 players\nnfl-qtr: 194 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 4 games today, 13 tomorrow, 32 teams, 717 skaters, 69 goalies, 257 props, 501 finals, 42 requests\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 185 upcoming matches (72 with odds, 185 with estimates, 168 with weather, 10 with referee), 42450 player props, 6059 players\nUFC: 251 fighters, 2411 past fights, 208 requests\ncfb: 218 players with logs, 7 focus games, 527 requests\ncbb: 2851 players with logs, 155 focus games, 549 requests\nFutures: nba: 15 futures markets, 337 prices nhl: 1 futures markets, 78 prices nfl: 22 futures markets, 280 prices \ntrack: nba 2026-12-11: snapshot 2 props, 1 games; soc 2026-12-11: locked 3 plays; ufc UFC 335: Oliveira vs. Lopes: locked 5 picks \u00b7 graded: NHL plays 22-20, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-11T13:46:31Z)\n"
+  "summary": "NBA finals from ESPN: 52 games kept (0 new), 1114 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 1 games, 0 confirmed / 10 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 355 games cached\nNBA refs: 1 crews posted today\nliveprops: 124 feed lines merged (0 skipped from other days), 124 total, unmatched names: []\nFirst tip is 643 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 355 (through 2026-12-10), players 492, slate 1, lines 1, props 124, inj teams 28, prev-season players 26, play log 48, adv 442, qtr games 0, h2h 2\ntrack: nba 2026-12-11: snapshot 0 props, 1 games \u00b7 graded: NHL plays 22-20, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-11T14:17:53Z)\n"
  },
  "site": {
   "at": "2026-12-11T13:48:55+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-11T13:48:55+00:00",
+  "at": "2026-12-11T14:18:27+00:00",
   "ok": true,
   "issue": "",
   "gen": "Fri Dec 11 8:44 AM ET",
-  "odds_at": "2026-12-11T08:00:40+00:00",
+  "odds_at": "2026-12-11T13:51:08+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-14T16:21:00+00:00",
-   "what": "nhl",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-14T17:02:51+00:00",
    "what": "nhl",
@@ -6401,6 +6391,16 @@
   {
    "at": "2026-12-11T13:48:55+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-11T14:18:27+00:00",
+   "what": "nba",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
