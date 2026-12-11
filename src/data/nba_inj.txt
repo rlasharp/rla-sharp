@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 21:54Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 22:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -69,8 +69,9 @@ Karlo Matkovic|F|Out|achilles soreness|Dec 13
 Bennedict Mathurin|G|Out|foot|Dec 13
 Julian Reese|F|Day-To-Day|knee|Dec 11
 #New York Knicks
+Miles McBride|G|Out|groin|Dec 14
+Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 14
 OG Anunoby|F|Day-To-Day|hamstring|Dec 12
-Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 12
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 13
 Jalen Williams|G|Out|leg fracture|Mar 2
