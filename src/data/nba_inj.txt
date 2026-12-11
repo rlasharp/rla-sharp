@@ -1,9 +1,9 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 18:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 21:13Z
 #Atlanta Hawks
+Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
-Mouhamed Gueye|F|Out|foot fracture|Dec 19
 Henri Veesaar|C|Out|knee|Jul 1
 #Brooklyn Nets
 Grant Nelson|F|Day-To-Day|ankle sprain|Dec 13
@@ -14,8 +14,8 @@ Kon Knueppel|G|Out|hamstring strain|Dec 18
 #Chicago Bulls
 Caleb Wilson|F|Out|hand|Dec 21
 #Cleveland Cavaliers
-Meleek Thomas|G|Day-To-Day|illness|Dec 12
 Craig Porter Jr.|G|Day-To-Day|illness|Dec 12
+Meleek Thomas|G|Day-To-Day|illness|Dec 12
 Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 #Dallas Mavericks
@@ -25,13 +25,14 @@ Sergio de Larrea|F|Out|knee strain|Dec 14
 #Denver Nuggets
 Spencer Jones|F|Out|thumb sprain|Dec 17
 #Detroit Pistons
+Jalen Duren|C|Out|ankle sprain|Dec 13
 Paul Reed|F|Day-To-Day|ankle sprain|Dec 13
 Javonte Green|G|Day-To-Day|groin strain|Dec 13
 Cade Cunningham|G|Out|knee|Dec 27
-Jalen Duren|C|Out|ankle sprain|Dec 16
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
 De'Anthony Melton|G|Day-To-Day|back spasms|Dec 12
+Charles Bassey|C|Day-To-Day|quadriceps|Dec 12
 Draymond Green|F|Day-To-Day|neck not specified|Dec 12
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
@@ -67,7 +68,6 @@ Julian Reese|F|Day-To-Day|knee|Dec 11
 #New York Knicks
 OG Anunoby|F|Day-To-Day|hamstring|Dec 12
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 12
-Dalton Knecht|F|Day-To-Day|knee|Dec 11
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 13
 Jalen Williams|G|Out|leg fracture|Mar 2
@@ -95,10 +95,10 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
+Dylan Harper|G|Day-To-Day|ankle|Dec 11
 Victor Wembanyama|F|Day-To-Day|knee|Dec 11
 Luke Kornet|C|Out|personal|Dec 13
 Tobias Harris|F|Out|calf strain|Dec 13
-Dylan Harper|G|Day-To-Day|ankle|Dec 11
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 Jayden Quaintance|F|Out|knee surgery|Dec 13
 #Toronto Raptors
