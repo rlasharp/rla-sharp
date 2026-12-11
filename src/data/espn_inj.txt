@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-11 06:09Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-11 13:42Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20

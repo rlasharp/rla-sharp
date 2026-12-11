@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 06:09Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-11 13:42Z
 #Atlanta Hawks
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
 Asa Newell|F|Out|toe|Mar 17
@@ -65,7 +65,7 @@ Karlo Matkovic|F|Out|achilles soreness|Dec 13
 Bennedict Mathurin|G|Out|foot|Dec 13
 Julian Reese|F|Day-To-Day|knee|Dec 11
 #New York Knicks
-OG Anunoby|F|Out|hamstring|Dec 12
+OG Anunoby|F|Day-To-Day|hamstring|Dec 12
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 12
 Dalton Knecht|F|Day-To-Day|knee|Dec 11
 #Oklahoma City Thunder
