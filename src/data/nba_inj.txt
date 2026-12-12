@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 15:05Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 17:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -78,7 +78,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Alex Morales|G|Day-To-Day|thumb sprain|Dec 12
+Alex Morales|G|Day-To-Day|thumb sprain|Dec 13
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 Noah Penda|F|Out|hamstring strain|Dec 14
 Jonathan Isaac|F|Out|knee not specified|Dec 14
