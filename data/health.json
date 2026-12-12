@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-12T06:23:37+00:00",
+  "at": "2026-12-12T11:17:19+00:00",
   "ok": true,
-  "summary": "tal, unmatched names: []\nFirst tip is 945 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 356 (through 2026-12-11), players 492, slate 8, lines 8, props 476, inj teams 29, prev-season players 225, play log 48, adv 442, qtr games 0, h2h 2/4/4/2/4/3/4/2\nnfl-update: 14 lines refreshed, 0 new finals (weeks [13, 14])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 14 \u00b7 2 indoors, 12 with a forecast\nnflrefs: 194 games (0 new), 21 referees, 0 of this week's crews posted\n188 players, 32 teams\nnfl-inj: 188 players\nnfl-qtr: 194 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 736 players, 5 ESPN requests this run\nNHL data: 13 games today, 4 tomorrow, 32 teams, 716 skaters, 68 goalies, 818 props, 505 finals, 54 requests\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 183 upcoming matches (71 with odds, 183 with estimates, 179 with weather, 10 with referee), 39551 player props, 6061 players\nUFC: 251 fighters, 2411 past fights, 450 requests\ncfb: 320 players with logs, 10 focus games, 535 requests\ncbb: 2790 players with logs, 154 focus games, 554 requests\nFutures: nba: 15 futures markets, 337 prices nhl: 11 futures markets, 304 prices nfl: 22 futures markets, 280 prices \ntrack: nba 2026-12-12: snapshot 1 props, 8 games \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T06:21:14Z)\n"
+  "summary": "socmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 183 upcoming matches (71 with odds, 183 with estimates, 179 with weather, 10 with referee), 39561 player props, 6061 players\ntrack: nba 2026-12-12: snapshot 1 props, 8 games; soc 2026-12-12: locked 3 plays \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T11:16:45Z)\n"
  },
  "site": {
   "at": "2026-12-12T06:23:37+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-12T06:23:37+00:00",
+  "at": "2026-12-12T11:17:19+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sat Dec 12 1:17 AM ET",
-  "odds_at": "2026-12-12T03:13:16+00:00",
+  "odds_at": "2026-12-12T08:09:29+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-14T23:53:50+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "liveprops: 665 feed lines merged (0 skipped from other days), 660 total, unmatched names: []"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-15T00:03:22+00:00",
    "what": "cfb,cbb",
@@ -6385,6 +6373,16 @@
   {
    "at": "2026-12-12T06:23:37+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-12T11:17:19+00:00",
+   "what": "soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
