@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 02:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -91,7 +91,7 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 Luke Kennard|G|Day-To-Day|back|Dec 12
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Jrue Holiday|G|Day-To-Day|shoulder soreness|Dec 12
+Jrue Holiday|G|Out|shoulder strain|Dec 15
 Damian Lillard|G|Out|calf soreness|Dec 12
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
