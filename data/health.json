@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-12T18:15:23+00:00",
+  "at": "2026-12-12T19:16:40+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 161 upcoming matches (48 with odds, 161 with estimates, 159 with weather, 7 with referee), 18951 player props, 6070 players\ntrack: nba 2026-12-12: snapshot 6 props, 8 games \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T18:14:48Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 736 players, 0 ESPN requests this run\nNHL data: 13 games today, 4 tomorrow, 32 teams, 717 skaters, 69 goalies, 1091 props, 505 finals, 51 requests\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 161 upcoming matches (47 with odds, 161 with estimates, 159 with weather, 7 with referee), 18426 player props, 6070 players\ntrack: nba 2026-12-12: snapshot 6 props, 8 games \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T19:16:07Z)\n"
  },
  "site": {
   "at": "2026-12-12T15:13:09+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-12T18:15:23+00:00",
+  "at": "2026-12-12T19:16:40+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 12 12:15 PM ET",
+  "gen": "Sat Dec 12 2:15 PM ET",
   "odds_at": "2026-12-12T14:43:02+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-15T04:30:50+00:00",
-   "what": "all",
-   "ok": false,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "SITE CHECK FAILED \u2014 live site left unchanged"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-15T04:47:41+00:00",
    "what": "all",
@@ -6380,6 +6368,16 @@
   {
    "at": "2026-12-12T18:15:23+00:00",
    "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-12T19:16:40+00:00",
+   "what": "nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
