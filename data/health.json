@@ -1,36 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-12T13:18:16+00:00",
+  "at": "2026-12-12T13:47:18+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 45 games kept (0 new), 974 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 8 games, 0 confirmed / 80 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 356 games cached\nNBA refs: 0 crews posted today\nliveprops: 818 feed lines merged (0 skipped from other days), 783 total, unmatched names: []\nFirst tip is 526 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 356 (through 2026-12-11), players 492, slate 8, lines 8, props 783, inj teams 29, prev-season players 225, play log 48, adv 442, qtr games 0, h2h 2/4/4/2/4/3/4/2\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 183 upcoming matches (71 with odds, 183 with estimates, 179 with weather, 10 with referee), 39561 player props, 6061 players\ntrack: nba 2026-12-12: snapshot 2 props, 8 games; soc 2026-12-12: parlay locked (4 legs @ 6.26) \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T13:17:43Z)\n"
+  "summary": "tal, unmatched names: []\nFirst tip is 499 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 356 (through 2026-12-11), players 492, slate 8, lines 8, props 783, inj teams 29, prev-season players 225, play log 48, adv 442, qtr games 0, h2h 2/4/4/2/4/3/4/2\nnfl-update: 14 lines refreshed, 0 new finals (weeks [13, 14])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 14 \u00b7 2 indoors, 12 with a forecast\nnflrefs: 194 games (0 new), 21 referees, 0 of this week's crews posted\n188 players, 32 teams\nnfl-inj: 188 players\nnfl-qtr: 194 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 736 players, 0 ESPN requests this run\nNHL data: 13 games today, 4 tomorrow, 32 teams, 716 skaters, 68 goalies, 847 props, 505 finals, 51 requests\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 183 upcoming matches (71 with odds, 183 with estimates, 179 with weather, 10 with referee), 39561 player props, 6061 players\nUFC: 251 fighters, 2411 past fights, 208 requests\ncfb: 320 players with logs, 10 focus games, 534 requests\ncbb: 2790 players with logs, 154 focus games, 550 requests\nFutures: nba: 15 futures markets, 337 prices nhl: 11 futures markets, 304 prices nfl: 22 futures markets, 280 prices \ntrack: nba 2026-12-12: snapshot 2 props, 8 games \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T13:45:00Z)\n"
  },
  "site": {
-  "at": "2026-12-12T06:23:37+00:00",
+  "at": "2026-12-12T13:47:18+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-12T13:18:16+00:00",
+  "at": "2026-12-12T13:47:18+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 12 1:17 AM ET",
+  "gen": "Sat Dec 12 8:42 AM ET",
   "odds_at": "2026-12-12T08:09:29+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-15T01:13:02+00:00",
-   "what": "cfb,cbb",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "CFB data FAILED \u2014 kept old:     BX[r[6]] = {\"d\": r[0], \"h\": [hm, sh], \"a\": [aw, sa], \"n\": r[7], \"t\": b.get(\"_t\") or {}, \"p\": {k: [x[1:] for x in v] for k, v in ",
-    "CBB data FAILED \u2014 kept old:     BX[r[6]] = {\"d\": r[0], \"h\": [hm, sh], \"a\": [aw, sa], \"n\": r[7], \"t\": b.get(\"_t\") or {}, \"p\": {k: [x[1:] for x in v] for k, v in "
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-15T01:29:10+00:00",
    "what": "cfb,cbb",
@@ -6383,6 +6370,16 @@
   {
    "at": "2026-12-12T13:18:16+00:00",
    "what": "nba,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-12T13:47:18+00:00",
+   "what": "all",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
