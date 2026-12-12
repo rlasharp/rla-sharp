@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 20:38Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 21:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -12,6 +12,8 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Dec 18
 #Chicago Bulls
+Leonard Miller|F|Day-To-Day|illness|Dec 13
+Norman Powell|G|Out|hamstring|Dec 14
 Caleb Wilson|F|Out|hand|Dec 21
 #Cleveland Cavaliers
 Craig Porter Jr.|G|Day-To-Day|illness|Dec 12
