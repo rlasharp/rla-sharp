@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 06:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 13:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -99,7 +99,7 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Zach LaVine|G|Out|knee soreness|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-De'Aaron Fox|G|Out|hamstring|Dec 13
+De'Aaron Fox|G|Day-To-Day|hamstring|Dec 13
 Luke Kornet|C|Out|personal|Dec 13
 Tobias Harris|F|Out|calf strain|Dec 13
 Keldon Johnson|F|Out|hamstring strain|Jan 1
