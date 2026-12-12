@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-12T14:42:43+00:00",
+  "at": "2026-12-12T15:13:09+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 180 upcoming matches (67 with odds, 180 with estimates, 177 with weather, 10 with referee), 45030 player props, 6061 players\ntrack: nba 2026-12-12: snapshot 2 props, 8 games \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T14:42:09Z)\n"
+  "summary": "with spreads\nNFL targets/spreads/rest refreshed\nteams 32, QBs 44, weeks 1-14\nNFL pass rush vs O-line refreshed\nteams 32, through week 14, share players 405, upcoming 96\nNFL standings / schedule / shares (nflverse) refreshed\nNFL usage (snaps / targets / carries) refreshed\nnflweekly: through Week 14, 32 QB1s, 79 matchups with history\nNFL defense vs position / recent players / QB1 / head to head refreshed\nnfllogs: 4397 player-games, through Week 14\nNFL player game logs (nflverse) refreshed\nNFL box scores / red zone / pace (nflverse) refreshed\nnflx2: 440 RZ players, 62 QBs, 32 teams PROE, 96 division games, 38 kickers\nNFL red zone / QB runs / PROE / division / kickers refreshed\nnhllines: 32/32 teams\nNHL PP time: 736 players, 0 ESPN requests this run\nNHL data: 13 games today, 4 tomorrow, 32 teams, 716 skaters, 68 goalies, 1091 props, 505 finals, 51 requests\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 179 upcoming matches (67 with odds, 179 with estimates, 176 with weather, 10 with referee), 26559 player props, 6061 players\nUFC: 251 fighters, 2411 past fights, 208 requests\ncfb: 320 players with logs, 10 focus games, 534 requests\ncbb: 2790 players with logs, 154 focus games, 550 requests\nFutures: nba: 15 futures markets, 337 prices nhl: 1 futures markets, 85 prices nfl: 22 futures markets, 280 prices \ntrack: nba 2026-12-12: snapshot 6 props, 8 games \u00b7 graded: NHL plays 22-21, best props NBA 108-122 NFL 54-88 NHL 95-88\nSite check OK \u2014 published (2026-12-12T15:10:57Z)\n"
  },
  "site": {
-  "at": "2026-12-12T13:47:18+00:00",
+  "at": "2026-12-12T15:13:09+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-12T14:42:43+00:00",
+  "at": "2026-12-12T15:13:09+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 12 8:42 AM ET",
-  "odds_at": "2026-12-12T13:47:39+00:00",
+  "gen": "Sat Dec 12 10:07 AM ET",
+  "odds_at": "2026-12-12T14:43:02+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-15T01:59:47+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-15T02:13:37+00:00",
    "what": "nhl",
@@ -6380,6 +6370,16 @@
   {
    "at": "2026-12-12T14:42:43+00:00",
    "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-12T15:13:09+00:00",
+   "what": "all",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
