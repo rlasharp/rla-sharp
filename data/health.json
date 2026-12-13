@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-13T19:15:45+00:00",
+  "at": "2026-12-13T19:55:02+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 42 games kept (0 new), 922 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 6 games, 0 confirmed / 60 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 364 games cached\nNBA refs: 6 crews posted today\nliveprops: 807 feed lines merged (0 skipped from other days), 780 total, unmatched names: ['Tobias Harris']\nNo plays qualify yet for 2026-12-13 \u2014 not locking.\nNBA data: teams 30, results 364 (through 2026-12-12), players 493, slate 6, lines 6, props 780, inj teams 30, prev-season players 168, play log 48, adv 442, qtr games 0, h2h 4/2/4/2/3/3\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 130 upcoming matches (11 with odds, 130 with estimates, 127 with weather, 2 with referee), 7571 player props, 6076 players\ntrack: nba 2026-12-13: snapshot 1 props, 6 games \u00b7 graded: NHL plays 23-21, best props NBA 111-124 NFL 54-88 NHL 96-88\nSite check OK \u2014 published (2026-12-13T19:15:12Z)\n"
+  "summary": "NBA finals from ESPN: 42 games kept (0 new), 922 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 6 games, 10 confirmed / 50 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 364 games cached\nNBA refs: 6 crews posted today\nliveprops: 807 feed lines merged (0 skipped from other days), 780 total, unmatched names: ['Tobias Harris']\nNo plays qualify yet for 2026-12-13 \u2014 not locking.\nNBA data: teams 30, results 364 (through 2026-12-12), players 493, slate 6, lines 6, props 780, inj teams 30, prev-season players 168, play log 48, adv 442, qtr games 0, h2h 4/2/4/2/3/3\nnfl-update: 5 lines refreshed, 0 new finals (weeks [13, 14])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 14 \u00b7 2 indoors, 12 with a forecast\nnflrefs: 194 games (0 new), 21 referees, 12 of this week's crews posted\n236 players, 32 teams\nnfl-inj: 236 players\nnfl-qtr: 194 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 140 upcoming matches (11 with odds, 140 with estimates, 126 with weather, 2 with referee), 7571 player props, 6076 players\ntrack: nba 2026-12-13: snapshot 1 props, 6 games \u00b7 graded: NHL plays 23-21, best props NBA 111-124 NFL 54-88 NHL 96-88\nSite check OK \u2014 published (2026-12-13T19:54:28Z)\n"
  },
  "site": {
   "at": "2026-12-13T13:47:11+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-13T19:15:45+00:00",
+  "at": "2026-12-13T19:55:02+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sun Dec 13 12:14 PM ET",
@@ -18,16 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-16T02:39:33+00:00",
-   "what": "nba",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-16T03:51:15+00:00",
    "what": "all",
@@ -6350,6 +6340,16 @@
   {
    "at": "2026-12-13T19:15:45+00:00",
    "what": "nba,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-13T19:55:02+00:00",
+   "what": "nba,nfl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
