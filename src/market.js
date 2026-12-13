@@ -4,21 +4,21 @@
          (WIN DAILY odds comparison — Week 9 page not posted yet on Nov 2; added when available). US books — availability varies; in Quebec the
          only provincially regulated sportsbook is Loto-Québec's Mise-o-jeu.
    PROP_MOVE: player-prop line moves where both the opening and current number were published. */
-const MARKET_ASOF="Sun Dec 13, 12 AM ET";
+const MARKET_ASOF="Sun Dec 13, 1 AM ET";
 const MOVE={
  1:{open:{sp:-4.5,tot:49.5},now:{sp:4.5,tot:40.5,ml:[-246,203]}},
  2:{open:{sp:4.5,tot:48.5},now:{sp:2.5,tot:48.5,ml:[-144,121]}},
- 3:{open:{sp:-3.5,tot:41.5},now:{sp:-3,tot:36.5,ml:[144,-170]}},
+ 3:{open:{sp:-3.5,tot:41.5},now:{sp:-3,tot:36.5,ml:[143,-169]}},
  4:{open:{sp:1.5,tot:52.5},now:{sp:-9.5,tot:53.5,ml:[432,-577]}},
  5:{open:{sp:3,tot:42.5},now:{sp:16.5,tot:39.5,ml:[-1760,950]}},
- 6:{open:{sp:6.5,tot:47.5},now:{sp:3,tot:42.5,ml:[-158,134]}},
+ 6:{open:{sp:6.5,tot:47.5},now:{sp:3,tot:43.5,ml:[-159,134]}},
  7:{open:{sp:4.5,tot:50.5},now:{sp:-3,tot:42.5,ml:[127,-150]}},
  8:{open:{sp:-5.5,tot:44.5},now:{sp:3,tot:45.5,ml:[-155,131]}},
  9:{open:{sp:-9.5,tot:41.5},now:{sp:-5.5,tot:45.5,ml:[212,-257]}},
  10:{open:{sp:-1.5,tot:43.5},now:{sp:-2.5,tot:43.5,ml:[112,-132]}},
  11:{open:{sp:-8.5,tot:46.5},now:{sp:-3,tot:43.5,ml:[149,-177]}},
  12:{open:{sp:-13.5,tot:45.5},now:{sp:-5.5,tot:46.5,ml:[206,-250]}},
- 13:{open:{sp:-1.5,tot:46.5},now:{sp:-9.5,tot:39.5,ml:[361,-466]}},
+ 13:{open:{sp:-1.5,tot:46.5},now:{sp:-9.5,tot:39.5,ml:[361,-467]}},
  14:{open:{sp:-3.5,tot:48.5},now:{sp:2.5,tot:50.5,ml:[-145,122]}},
  15:{open:{sp:3,tot:48.5},now:{sp:-6.5,tot:37.5,ml:[246,-302]}}};
 // [awayLine,price,book],[homeLine,price,book] · ml [price,book] x2 · tot [line,price,book] over/under

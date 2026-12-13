@@ -1,7 +1,7 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2026-12-13
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-13T05:10:33+00:00 + covers.com/FanDuel pulls.
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-13T06:21:48+00:00 + covers.com/FanDuel pulls.
 Aaron Nesmith|3pm|1.5|-148|113|DraftKings|-140|Fanatics|118|FanDuel
 Aaron Nesmith|ast|1.5|-193|145|DraftKings
 Aaron Nesmith|pa|14.5|-107|-123|DraftKings|105|Unibet||
