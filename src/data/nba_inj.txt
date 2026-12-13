@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 02:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 03:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -9,8 +9,6 @@ Henri Veesaar|C|Out|knee|Jul 1
 Paul George|F|Day-To-Day|rest|Dec 13
 Neemias Queta|C|Day-To-Day|rest|Dec 13
 #Brooklyn Nets
-Jordan Poole|G|Day-To-Day|not injury related|Dec 13
-Trey Murphy III|F|Day-To-Day|undisclosed|Dec 13
 Grant Nelson|F|Out|ankle sprain|Dec 14
 Moritz Wagner|C|Out|knee soreness|Dec 18
 Nolan Traore|G|Out|hamstring strain|Jan 27
@@ -81,6 +79,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
+Franz Wagner|F|Out|ankle sprain|Dec 14
 Alex Morales|G|Out|thumb sprain|Dec 14
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 Noah Penda|F|Out|hamstring strain|Dec 14
