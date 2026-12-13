@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-12 23:45Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 00:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -37,7 +37,7 @@ Jalen Duren|C|Out|ankle sprain|Dec 13
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-De'Anthony Melton|G|Day-To-Day|back spasms|Dec 12
+De'Anthony Melton|G|Day-To-Day|undisclosed|
 Draymond Green|F|Out|shoulder not specified|Dec 14
 Charles Bassey|C|Day-To-Day|quadriceps|Dec 12
 Moses Moody|G|Out|knee surgery|Jan 15
@@ -65,7 +65,7 @@ Gary Trent Jr.|G|Out|groin soreness|Dec 14
 Kyle Kuzma|F|Out|groin|Dec 14
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 12
+Terrence Shannon Jr.|G|Out|wrist bruise|Dec 14
 Joan Beringer|F|Day-To-Day|knee soreness|Dec 12
 Jaylen Clark|G|Out|hamstring strain|Dec 12
 LaMelo Ball|G|Out|ankle sprain|Dec 14
@@ -77,9 +77,7 @@ Bennedict Mathurin|G|Out|foot|Dec 13
 #New York Knicks
 Miles McBride|G|Out|groin|Dec 14
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 14
-OG Anunoby|F|Day-To-Day|hamstring|Dec 12
 #Oklahoma City Thunder
-Jaylin Williams|F|Out|back spasms|Dec 13
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
@@ -111,7 +109,7 @@ Dylan Harper|G|Day-To-Day|ankle soreness|Dec 13
 Victor Wembanyama|F|Day-To-Day|hip bruise|Dec 13
 Tobias Harris|F|Out|calf strain|Dec 13
 Keldon Johnson|F|Out|hamstring strain|Jan 1
-Jayden Quaintance|F|Out|knee surgery|Dec 13
+Jayden Quaintance|F|Out|knee surgery|Dec 15
 #Toronto Raptors
 Collin Murray-Boyles|F|Day-To-Day|lower leg bruise|Dec 13
 Kawhi Leonard|F|Out|knee inflammation|Dec 22
@@ -122,7 +120,6 @@ Jusuf Nurkic|C|Day-To-Day|illness|Dec 12
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 16
 #Washington Wizards
-Deandre Ayton|C|Day-To-Day|achilles|Dec 12
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 14
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
