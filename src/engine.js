@@ -18,13 +18,13 @@ const TEAM_IDS = Object.keys(TEAMS);
 // Week 14 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
 const SLATE = [
  {id:1,away:"MIN",home:"NE",final:[10,9],when:"Thu Dec 10 · 8:15 PM",wp:null,tv:"TNF"},
- {id:2,away:"KC",home:"CIN",when:"Sun Dec 13 · 1:00 PM",wp:null},
- {id:3,away:"ATL",home:"CLE",when:"Sun Dec 13 · 1:00 PM",wp:null},
- {id:4,away:"TEN",home:"DET",when:"Sun Dec 13 · 1:00 PM",wp:null},
+ {id:2,away:"KC",home:"CIN",final:[20,30],when:"Sun Dec 13 · 1:00 PM",wp:null},
+ {id:3,away:"ATL",home:"CLE",final:[13,27],when:"Sun Dec 13 · 1:00 PM",wp:null},
+ {id:4,away:"TEN",home:"DET",final:[24,31],when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:5,away:"CHI",home:"MIA",when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:6,away:"DEN",home:"NYJ",when:"Sun Dec 13 · 1:00 PM",wp:null},
- {id:7,away:"IND",home:"PHI",when:"Sun Dec 13 · 1:00 PM",wp:null},
- {id:8,away:"HOU",home:"WAS",when:"Sun Dec 13 · 1:00 PM",wp:null},
+ {id:7,away:"IND",home:"PHI",final:[27,0],when:"Sun Dec 13 · 1:00 PM",wp:null},
+ {id:8,away:"HOU",home:"WAS",final:[19,22],when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:9,away:"NO",home:"CAR",when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:10,away:"TB",home:"BAL",when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:11,away:"LAC",home:"LV",when:"Sun Dec 13 · 4:05 PM",wp:null},
@@ -46,9 +46,9 @@ const LINES = {
  9:{sp:-5.5,ml:[207,-251],tot:45.5},
  10:{sp:-2.5,ml:[115,-135],tot:43.5},
  11:{sp:-3,ml:[141,-168],tot:43.5},
- 12:{sp:-4.5,ml:[190,-229],tot:46.5},
- 13:{sp:-9.5,ml:[354,-456],tot:39.5},
- 14:{sp:2.5,ml:[-150,127],tot:51.5},
+ 12:{sp:-4.5,ml:[200,-241],tot:46.5},
+ 13:{sp:-9.5,ml:[363,-468],tot:39.5},
+ 14:{sp:2.5,ml:[-150,126],tot:51.5},
  15:{sp:-6.5,ml:[233,-284],tot:37.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
