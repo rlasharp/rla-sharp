@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 22:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 23:13Z
 #Atlanta Hawks
 Jalen Johnson|F|Day-To-Day|ankle not specified|Dec 14
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -38,7 +38,8 @@ Jalen Duren|C|Out|ankle sprain|Dec 14
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-Draymond Green|F|Out|shoulder not specified|Dec 14
+Gary Payton II|G|Day-To-Day|knee inflammation|Dec 14
+Draymond Green|F|Day-To-Day|shoulder not specified|Dec 14
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
@@ -59,7 +60,7 @@ Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
-Pelle Larsson|G|Out|ankle|Dec 14
+Pelle Larsson|G|Day-To-Day|ankle|Dec 14
 #Milwaukee Bucks
 Gary Trent Jr.|G|Out|groin soreness|Dec 14
 Kyle Kuzma|F|Out|groin|Dec 14
@@ -90,8 +91,9 @@ Noah Penda|F|Out|hamstring strain|Dec 14
 Jonathan Isaac|F|Out|knee not specified|Dec 14
 Paolo Banchero|F|Out|ankle sprain|Dec 14
 #Philadelphia 76ers
-Dean Wade|F|Out|hamstring|Dec 14
+Dominick Barlow|F|Day-To-Day|knee sprain|Dec 14
 Jaylen Brown|G|Out|hamstring|Dec 17
+Dean Wade|F|Out|hamstring|Dec 17
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Luke Kennard|G|Out|back|Dec 14
