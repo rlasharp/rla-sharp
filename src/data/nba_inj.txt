@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 16:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 17:14Z
 #Atlanta Hawks
 Jalen Johnson|F|Day-To-Day|ankle not specified|Dec 14
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -24,6 +24,7 @@ Caleb Wilson|F|Out|hand|Dec 21
 Norchad Omier|C|Out|foot surgery|Jan 13
 Nae'Qwan Tomlin|F|Out|back|Dec 15
 #Dallas Mavericks
+Jett Howard|G|Day-To-Day|knee|Dec 14
 Kyrie Irving|G|Day-To-Day|thumb not specified|Dec 14
 Dereck Lively II|C|Out|foot surgery|Dec 22
 Tarik Biberovic|F|Out|heel inflammation|Dec 19
@@ -42,6 +43,7 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Indiana Pacers
+Johnny Furphy|G|Out|knee|Dec 16
 Tyrese Haliburton|G|Day-To-Day|calf soreness|Dec 13
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
