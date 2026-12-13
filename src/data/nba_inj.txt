@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 19:52Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 20:14Z
 #Atlanta Hawks
 Jalen Johnson|F|Day-To-Day|ankle not specified|Dec 14
 Mouhamed Gueye|F|Out|foot fracture|Jan 7

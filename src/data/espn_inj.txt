@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-13 19:52Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-13 20:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -33,7 +33,7 @@ Bilhal Kone|CB|IR|Quadriceps|Dec 20
 Greg Rousseau|LB|Out|Knee|Dec 19
 Joshua Palmer|WR|IR|Hamstring|Dec 19
 #CAR
-Devin Lloyd|LB|Questionable|Groin|Dec 13
+Devin Lloyd|LB|Questionable|Groin|Dec 20
 Haynes King|QB|Out|Coach's Decision|Dec 20
 Darren Waller|TE|Out|Knee|Dec 20
 Patrick Jones II|LB|Out|Ankle|Dec 20
@@ -42,6 +42,8 @@ Sam Hecht|C|Out|Coach's Decision|Dec 20
 Ikem Ekwonu|OT|Out|Knee|Dec 20
 Jaycee Horn|CB|IR|Quadriceps|Dec 20
 #CHI
+Devin Bush|LB|Questionable|Knee|Dec 19
+Cam Lewis|CB|Questionable|Ankle|Dec 19
 Stephen Carlson|TE|Doubtful|Knee|Dec 13
 Case Keenum|QB|Out|Coach's Decision|Dec 19
 D'Andre Swift|RB|Out|Knee|Dec 19
@@ -76,7 +78,6 @@ Otito Ogbonnia|DT|Questionable|Ankle|Dec 20
 T.J. Bass|G|IR|Knee|Jan 16
 LT Overton|DT|IR|Shoulder|Jan 10
 #DEN
-Justin Strnad|LB|Questionable|Shoulder|Dec 13
 Sam Ehlinger|QB|Out|Coach's Decision|Dec 20
 Tyler Onyedim|DT|Out|Coach's Decision|Dec 20
 Kage Casey|OT|Out|Coach's Decision|Dec 20
@@ -84,12 +85,13 @@ Dallen Bentley|TE|Out|Coach's Decision|Dec 20
 Taylor Rapp|S|Out|Personal|Dec 20
 Caleb Lohner|TE|IR|Foot|Feb 15
 #DET
-Blake Miller|OT|Questionable|Knee|Dec 13
+Blake Miller|OT|Questionable|Knee|Dec 20
 Seth McLaughlin|C|Out|Back|Dec 20
 Ennis Rakestraw Jr.|CB|Out|Shoulder|Dec 20
 DeAndre Carter|WR|Out|Abdomen|Dec 20
 Tyler Lacy|DT|Out|Shoulder|Dec 20
 Keith Abney II|CB|Out|Coach's Decision|Dec 20
+Sione Vaki|RB|Questionable|Undisclosed|Dec 13
 Jahmyr Gibbs|RB|Out|Ankle|Dec 20
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
@@ -102,6 +104,7 @@ Aaron Banks|G|Questionable|Elbow|Dec 13
 Collin Oliver|DE|IR|Calf|Dec 20
 Skyy Moore|WR|Out|Ribs|Dec 20
 #HOU
+Marlin Klein|TE|Questionable|Concussion|Dec 13
 Wyatt Teller|G|Out|Coach's Decision|Dec 20
 Brevin Jordan|TE|Out|Coach's Decision|Dec 20
 Aireontae Ersery|OT|Out|Groin|Dec 20
@@ -111,7 +114,7 @@ Trent Brown|OT|Out|Finger|Dec 20
 Josh Kelly|WR|Out|Coach's Decision|Dec 20
 David Montgomery|RB|IR|Foot|Feb 15
 #IND
-Sauce Gardner|CB|Questionable|Neck|Dec 13
+Sauce Gardner|CB|Questionable|Neck|Dec 20
 Shane Buechele|QB|Out|Coach's Decision|Dec 20
 Arden Key|DE|Out|Ankle|Dec 20
 Easton Kilty|G|Out|Coach's Decision|Dec 20
@@ -136,25 +139,27 @@ Bryson Eason|DT|Out|Coach's Decision|Dec 21
 L'Jarius Sneed|CB|IR|Knee|Dec 21
 Tyquan Thornton|WR|IR|Ankle|Jan 17
 #LV
-Carter Runyon|TE|Out|Coach's Decision|
-Dont'e Thornton Jr.|WR|Out|Coach's Decision|
-Dalton Johnson|S|Out|Coach's Decision|
+Carter Runyon|TE|Out|Coach's Decision|Dec 20
+Dont'e Thornton Jr.|WR|Out|Coach's Decision|Dec 20
+Dalton Johnson|S|Out|Coach's Decision|Dec 20
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 20
 JJ Pegues|DT|Out|Elbow|Dec 20
-Malik Benson|WR|Out|Coach's Decision|
-Thomas Booker IV|DT|Out|Coach's Decision|
+Malik Benson|WR|Out|Coach's Decision|Dec 20
+Thomas Booker IV|DT|Out|Coach's Decision|Dec 20
 Jackson Powers-Johnson|G|IR|Achilles|Feb 15
 #LAC
-Tre' Harris|WR|Questionable|Back|Dec 17
-Daiyan Henley|LB|Out|Knee|Dec 17
+Jake Browning|QB|Out|Coach's Decision|Dec 17
+Tre' Harris|WR|Out|Back|Dec 17
 Kimani Vidal|RB|Out|Knee - MCL|Dec 17
-Travis Burke|OT|Questionable|Undisclosed|
+Jaleel McLaughlin|RB|Out|Coach's Decision|Dec 17
+Bud Dupree|LB|Out|Coach's Decision|Dec 17
+Alex Harkey|G|Out|Coach's Decision|Dec 17
+Daiyan Henley|LB|Out|Knee|Dec 17
 Brenen Thompson|WR|IR|Hamstring|Jan 3
 #LAR
 Davante Adams|WR|IR|Hamstring|Dec 20
-Myles Garrett|DE|Questionable|Hamstring|Dec 13
 Omar Speights|LB|Out|Knee - MCL|Dec 20
-Josh Wallace|CB|Doubtful|Hamstring|Dec 13
+Josh Wallace|CB|Doubtful|Hamstring|Dec 20
 Ethan Evans|P|IR|Kneecap|Jan 10
 #MIA
 Chukwuebuka Godrick|OT|Questionable|Elbow|Dec 20
@@ -197,9 +202,13 @@ Christian Braswell|CB|Out|Coach's Decision|Dec 20
 Barion Brown|WR|Out|Knee|Dec 20
 CJ Donaldson|RB|IR|Knee|Jan 10
 #NYG
-Tyrone Tracy Jr.|RB|Questionable|Hamstring|Dec 13
+CJ Okoye|DT|Out|Coach's Decision|
+Aaron Stinnie|G|Out|Coach's Decision|
+Tavierre Thomas|S|Out|Coach's Decision|
+Theo Johnson|TE|Out|Coach's Decision|
+J.C. Davis|OT|Out|Coach's Decision|
+Chauncey Golston|DE|IR|Neck|Feb 15
 Jaxson Dart|QB|IR|Knee - Meniscus|Feb 15
-Korie Black|CB|IR|Groin|Dec 20
 #NYJ
 Jelani Woods|TE|Out|Coach's Decision|Dec 20
 Trevin Wallace|LB|Out|Coach's Decision|Dec 20
@@ -209,7 +218,8 @@ Jack Heflin|DT|Out|Coach's Decision|Dec 20
 Jarvis Brownlee Jr.|CB|Out|Coach's Decision|Dec 20
 Anez Cooper|G|IR|Shoulder|Dec 20
 #PHI
-Michael Carter II|CB|Questionable|Ribs|Dec 13
+Jalen Carter|DT|Questionable|Neck|Dec 13
+Michael Carter II|CB|Questionable|Ribs|Dec 19
 Jalyx Hunt|LB|Questionable|Hand|Dec 13
 Riq Woolen|CB|Out|Quadriceps|Dec 19
 Jeremiah Trotter Jr.|LB|Out|Concussion|Dec 19
@@ -226,18 +236,19 @@ Mason McCormick|G|IR|Ankle|Jan 3
 DeShon Elliott|S|IR|Knee|Feb 15
 #SF
 Deebo Samuel Sr.|WR|Questionable|Shoulder|Dec 13
-Mike Evans|WR|Questionable|Achilles|Dec 13
+Mike Evans|WR|Questionable|Undisclosed|
 Dominick Puni|G|Questionable|Knee|Dec 13
 Upton Stout|CB|Questionable|Shoulder|Dec 13
 De'Zhaun Stribling|WR|IR|Ankle|Dec 27
 C.J. West|DT|IR|Knee - MCL|Jan 10
 Malik Mustapha|S|IR|Forearm|Jan 10
 #SEA
-Quenton Nelson|G|Questionable|Knee|Dec 13
-Abraham Lucas|OT|Out|Ankle|Dec 19
 Nehemiah Pritchett|CB|Out|Hamstring|Dec 19
-Jarran Reed|DT|Doubtful|Toe|Dec 13
-Michael Dickson|P|Questionable|Personal|Dec 13
+Jarran Reed|DT|Out|Toe|Dec 13
+Abraham Lucas|OT|Out|Ankle|Dec 19
+Chase Lundt|OT|Out|Coach's Decision|
+Nick Mullens|QB|Out|Coach's Decision|
+Deven Eastern|DT|Out|Coach's Decision|
 Anthony Bradford|G|IR|Knee|Feb 15
 Jadarian Price|RB|IR|Knee - ACL|Feb 15
 #TB
