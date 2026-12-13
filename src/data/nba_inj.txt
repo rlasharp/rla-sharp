@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 01:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-13 01:54Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Luguentz Dort|G|Out|shoulder sprain|Dec 17
@@ -63,9 +63,9 @@ Gary Trent Jr.|G|Out|groin soreness|Dec 14
 Kyle Kuzma|F|Out|groin|Dec 14
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Joan Beringer|F|Out|knee soreness|Dec 14
 Jaylen Clark|G|Out|hamstring strain|Dec 14
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 14
-Joan Beringer|F|Day-To-Day|knee soreness|Dec 12
 LaMelo Ball|G|Out|ankle sprain|Dec 14
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
@@ -91,7 +91,7 @@ Dean Wade|F|Out|hamstring|Dec 14
 Jaylen Brown|G|Out|hamstring|Dec 14
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Luke Kennard|G|Day-To-Day|back|Dec 12
+Luke Kennard|G|Out|back|Dec 14
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Jrue Holiday|G|Out|shoulder strain|Dec 15
@@ -99,7 +99,7 @@ Damian Lillard|G|Out|calf soreness|Dec 12
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Zach LaVine|G|Out|undisclosed|
+Keegan Murray|F|Day-To-Day|ankle|Dec 13
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 De'Aaron Fox|G|Out|hamstring|Dec 15
@@ -113,8 +113,6 @@ Collin Murray-Boyles|F|Day-To-Day|lower leg bruise|Dec 13
 Kawhi Leonard|F|Out|knee inflammation|Dec 22
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
-Svi Mykhailiuk|G|Out|calf strain|Dec 12
-Jusuf Nurkic|C|Day-To-Day|illness|Dec 12
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 16
 #Washington Wizards
