@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-14 05:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-14 10:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -34,7 +34,7 @@ Tyler Loop|PK|IR|Groin|Dec 20
 Lamar Jackson|QB|IR|Thumb|Dec 27
 Bilhal Kone|CB|IR|Quadriceps|Dec 20
 #BUF
-Dee Alford|CB|Out|Arm|Dec 19
+Dee Alford|CB|Questionable|Arm|Dec 19
 Greg Rousseau|LB|Out|Knee|Dec 19
 Landon Jackson|DE|Out|Coach's Decision|Dec 19
 Jalon Kilgore|S|Out|Coach's Decision|Dec 19
@@ -106,9 +106,9 @@ Keith Abney II|CB|Out|Coach's Decision|Dec 20
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
+Tucker Kraft|TE|Questionable|Knee|Dec 20
 Brandon Cisse|CB|Questionable|Ankle|Dec 20
 Karl Brooks|DT|Questionable|Knee|Dec 20
-Tucker Kraft|TE|Out|Knee|Dec 20
 Aaron Banks|G|Out|Elbow|Dec 20
 MarShawn Lloyd|RB|Out|Coach's Decision|Dec 20
 Skyy Moore|WR|Out|Ribs|Dec 20
@@ -158,7 +158,7 @@ L'Jarius Sneed|CB|IR|Knee|Dec 21
 Tyquan Thornton|WR|IR|Ankle|Jan 17
 #LV
 Jack Bech|WR|Questionable|Concussion|Dec 20
-Spencer Burford|G|Questionable|Head|Dec 13
+Spencer Burford|G|Questionable|Head|Dec 20
 Carter Runyon|TE|Out|Coach's Decision|Dec 20
 Dont'e Thornton Jr.|WR|Out|Coach's Decision|Dec 20
 Dalton Johnson|S|Out|Coach's Decision|Dec 20
@@ -197,7 +197,6 @@ Jared Wayne|WR|Out|Quadriceps|Dec 20
 Marcellas Dial Jr.|CB|Out|Coach's Decision|Dec 20
 Christian Haynes|G|Out|Coach's Decision|Dec 20
 Malik Willis|QB|IR|Groin|Dec 20
-Trey Moore|LB|IR|Ankle|Dec 20
 #MIN
 Josh Oliver|TE|IR|Biceps|Jan 17
 Gavin Bartholomew|TE|Out|Knee - MCL|Dec 27
@@ -228,7 +227,7 @@ Christian Braswell|CB|Out|Coach's Decision|Dec 20
 Barion Brown|WR|Out|Knee|Dec 20
 CJ Donaldson|RB|IR|Knee|Jan 10
 #NYG
-Darnell Mooney|WR|Questionable|Knee|Dec 13
+Darnell Mooney|WR|Questionable|Knee|Dec 20
 Theo Johnson|TE|Out|Coach's Decision|Dec 20
 CJ Okoye|DT|Out|Coach's Decision|Dec 20
 Aaron Stinnie|G|Out|Coach's Decision|Dec 20

@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-14 05:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-14 10:14Z
 #Atlanta Hawks
 Luguentz Dort|G|Out|shoulder sprain|Dec 14
 Jalen Johnson|F|Out|ankle sprain|Dec 17
