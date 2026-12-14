@@ -1,6 +1,6 @@
 /* ---------- Injuries: ESPN NFL injury report (espn.com/nfl/injuries + ESPN team injury pages) ----------
    Every player ESPN lists, incl. injured reserve / PUP / NFI. Regenerate with tools/injgen.py data/espn_inj.txt "<date>". */
-const INJ_ASOF="Sun Dec 13";
+const INJ_ASOF="Mon Dec 14";
 const INJ={
   ARI:[["Eku Leota", "LB", "Out", "Ribs", "Dec 20"], ["Max Melton", "CB", "Out", "Foot", "Dec 20"], ["Cody Simon", "LB", "Out", "Shoulder", "Dec 20"], ["Jon Gaines II", "G", "Out", "Ankle", "Dec 20"], ["Carson Beck", "QB", "Out", "Back", "Dec 20"], ["Jeremiyah Love", "RB", "IR", "Ankle", "Dec 20"], ["Bam Knight", "RB", "Out", "Back", "Dec 20"]],
   ATL:[["Cameron Williams", "OL", "Out", "Illness", "Dec 20"], ["Jack Strand", "QB", "Out", "Coach's Decision", "Dec 20"], ["LaCale London", "DE", "Out", "Hip", "Dec 20"], ["Robert Longerbeam", "CB", "Out", "Coach's Decision", "Dec 20"], ["Beaux Collins", "WR", "Out", "Concussion", "Dec 20"], ["Jamal Hill", "LB", "Out", "Coach's Decision", "Dec 20"], ["Billy Bowman Jr.", "CB", "Out", "Hamstring", "Dec 20"], ["Michael Penix Jr.", "QB", "IR", "Shoulder - AC Joint", "Jan 10"], ["Brian Robinson Jr.", "RB", "IR", "Hamstring", "Dec 20"]],
