@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-14 01:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-14 04:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -34,6 +34,7 @@ Tyler Loop|PK|IR|Groin|Dec 20
 Lamar Jackson|QB|IR|Thumb|Dec 27
 Bilhal Kone|CB|IR|Quadriceps|Dec 20
 #BUF
+Dee Alford|CB|Out|Arm|Dec 19
 Greg Rousseau|LB|Out|Knee|Dec 19
 Landon Jackson|DE|Out|Coach's Decision|Dec 19
 Jalon Kilgore|S|Out|Coach's Decision|Dec 19
@@ -105,6 +106,9 @@ Keith Abney II|CB|Out|Coach's Decision|Dec 20
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
+Brandon Cisse|CB|Questionable|Ankle|Dec 20
+Karl Brooks|DT|Questionable|Knee|Dec 20
+Tucker Kraft|TE|Out|Knee|Dec 20
 Aaron Banks|G|Out|Elbow|Dec 20
 MarShawn Lloyd|RB|Out|Coach's Decision|Dec 20
 Skyy Moore|WR|Out|Ribs|Dec 20
