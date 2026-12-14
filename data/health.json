@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-14T01:14:52+00:00",
+  "at": "2026-12-14T01:39:47+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 45 games kept (1 new), 985 player lines\nnbaespn: 3 game(s) filled from ESPN box scores (hoopR doesn't have them yet): DET@IND, TOR@OKC, BOS@BKN\nNBA injuries refreshed\nnbalineups: 6 games, 50 confirmed / 10 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 0 summaries checked, 366 games cached\nNBA refs: 6 crews posted today\nliveprops: 807 feed lines merged (0 skipped from other days), 780 total, unmatched names: ['Tobias Harris']\nFirst game of 2026-12-13 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 367 (through 2026-12-13), players 494, slate 6, lines 6, props 780, inj teams 30, prev-season players 169, play log 48, adv 442, qtr games 0, h2h 4/2/4/2/3/3\nnfl-update: 2 lines refreshed, 2 new finals (weeks [13, 14])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 14 \u00b7 2 indoors, 2 with a forecast\nnflrefs: 206 games (2 new), 21 referees, 1 of this week's crews posted\n275 players, 32 teams\nnfl-inj: 275 players\nnfl-qtr: 206 games with quarter scores\nnflbox: 2 new ESPN box scores, 12 waiting for nflverse\ntrack: no new snapshots \u00b7 graded: NHL plays 23-21, best props NBA 112-124 NFL 54-88 NHL 96-88\nSite check OK \u2014 published (2026-12-14T01:14:18Z)\n"
+  "summary": "NBA finals from ESPN: 46 games kept (1 new), 1004 player lines\nnbaespn: 4 game(s) filled from ESPN box scores (hoopR doesn't have them yet): HOU@CHI, DET@IND, TOR@OKC, BOS@BKN\nNBA injuries refreshed\nnbalineups: 6 games, 60 confirmed / 0 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 1 summaries checked, 367 games cached\nNBA refs: 6 crews posted today\nliveprops: 807 feed lines merged (0 skipped from other days), 780 total, unmatched names: ['Tobias Harris']\nFirst game of 2026-12-13 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 368 (through 2026-12-13), players 494, slate 6, lines 6, props 780, inj teams 30, prev-season players 169, play log 48, adv 442, qtr games 0, h2h 4/2/4/2/3/3\ntrack: no new snapshots \u00b7 graded: NHL plays 23-21, best props NBA 112-124 NFL 54-88 NHL 96-88\nSite check OK \u2014 published (2026-12-14T01:39:14Z)\n"
  },
  "site": {
   "at": "2026-12-13T22:18:11+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-14T01:14:52+00:00",
+  "at": "2026-12-14T01:39:47+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sun Dec 13 7:14 PM ET",
@@ -18,16 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-16T19:43:15+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-16T20:59:24+00:00",
    "what": "all",
@@ -6350,6 +6340,16 @@
   {
    "at": "2026-12-14T01:14:52+00:00",
    "what": "nba,nfl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-14T01:39:47+00:00",
+   "what": "nba",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
