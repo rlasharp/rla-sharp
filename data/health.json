@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-14T19:17:56+00:00",
+  "at": "2026-12-14T20:16:41+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 136 upcoming matches (5 with odds, 136 with estimates, 121 with weather, 1 with referee), 3926 player props, 6077 players\ntrack: nba 2026-12-14: snapshot 8 props, 11 games \u00b7 graded: NHL plays 23-22, best props NBA 112-124 NFL 56-91 NHL 96-88\nSite check OK \u2014 published (2026-12-14T19:17:24Z)\n"
+  "summary": "socmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 140 upcoming matches (4 with odds, 140 with estimates, 132 with weather, 1 with referee), 3016 player props, 6077 players\ntrack: nba 2026-12-14: snapshot 8 props, 11 games \u00b7 graded: NHL plays 23-22, best props NBA 112-124 NFL 56-91 NHL 96-88\nSite check OK \u2014 published (2026-12-14T20:16:07Z)\n"
  },
  "site": {
   "at": "2026-12-14T10:18:54+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-14T19:17:56+00:00",
+  "at": "2026-12-14T20:16:41+00:00",
   "ok": true,
   "issue": "",
   "gen": "Mon Dec 14 1:15 PM ET",
@@ -18,18 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-17T03:54:08+00:00",
-   "what": "nba,nhl",
-   "ok": false,
-   "site_ok": false,
-   "site_issue": "live page fails the site check: CHECK FAILED: @390 allpicks: Maximum call stack size exceeded @1200 allpicks: Maximum call stack size exceeded ",
-   "fails": [
-    "SITE CHECK FAILED \u2014 live site left unchanged"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-17T04:51:25+00:00",
    "what": "all",
@@ -6337,6 +6325,16 @@
   },
   {
    "at": "2026-12-14T19:17:56+00:00",
+   "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-14T20:16:41+00:00",
    "what": "soc",
    "ok": true,
    "site_ok": true,
