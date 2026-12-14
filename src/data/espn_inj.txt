@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-13 23:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-14 00:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -35,6 +35,10 @@ Lamar Jackson|QB|IR|Thumb|Dec 27
 Bilhal Kone|CB|IR|Quadriceps|Dec 20
 #BUF
 Greg Rousseau|LB|Out|Knee|Dec 19
+Landon Jackson|DE|Out|Coach's Decision|Dec 19
+Jalon Kilgore|S|Out|Coach's Decision|Dec 19
+Skyler Bell|WR|Out|Coach's Decision|Dec 19
+Jude Bowry|OT|Out|Coach's Decision|Dec 19
 Joshua Palmer|WR|IR|Hamstring|Dec 19
 #CAR
 Devin Lloyd|LB|Questionable|Groin|Dec 20
@@ -72,7 +76,6 @@ Toriano Pride Jr.|CB|Out|Coach's Decision|Dec 20
 Justin Jefferson|LB|Out|Coach's Decision|Dec 20
 Dillon Bell|WR|Out|Coach's Decision|Dec 20
 Parker Brailsford|C|Out|Coach's Decision|Dec 20
-Carson Schwesinger|LB|IR|Lower Leg|Feb 15
 #DAL
 Javonte Williams|RB|Questionable|Ankle|Dec 20
 CeeDee Lamb|WR|Questionable|Ankle|Dec 20
@@ -102,13 +105,14 @@ Keith Abney II|CB|Out|Coach's Decision|Dec 20
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
-Josh Jacobs|RB|Questionable|Finger|Dec 13
-Jacob Monk|C|Questionable|Quadriceps|Dec 13
-Jonathan Ford|DT|Questionable|Calf|Dec 13
-Sean Rhyan|G|Questionable|Ankle|Dec 13
-Aaron Banks|G|Questionable|Elbow|Dec 13
-Collin Oliver|DE|IR|Calf|Dec 20
 Skyy Moore|WR|Out|Ribs|Dec 20
+Benjamin St-Juste|CB|Out|Coach's Decision|Dec 20
+Donovan Jennings|G|Out|Coach's Decision|Dec 20
+MarShawn Lloyd|RB|Out|Coach's Decision|Dec 20
+Jager Burton|C|Out|Coach's Decision|Dec 20
+Anthony Campbell|DT|Out|Coach's Decision|Dec 20
+Aaron Banks|G|Out|Elbow|Dec 20
+Collin Oliver|DE|IR|Calf|Dec 20
 #HOU
 Blake Fisher|OT|Questionable|Hamstring|Dec 20
 Ed Ingram|G|Questionable|Ankle|Dec 20
@@ -149,6 +153,7 @@ Bryson Eason|DT|Out|Coach's Decision|Dec 21
 L'Jarius Sneed|CB|IR|Knee|Dec 21
 Tyquan Thornton|WR|IR|Ankle|Jan 17
 #LV
+Spencer Burford|G|Questionable|Head|Dec 13
 Carter Runyon|TE|Out|Coach's Decision|Dec 20
 Dont'e Thornton Jr.|WR|Out|Coach's Decision|Dec 20
 Dalton Johnson|S|Out|Coach's Decision|Dec 20
@@ -260,6 +265,7 @@ De'Zhaun Stribling|WR|IR|Ankle|Dec 27
 C.J. West|DT|IR|Knee - MCL|Jan 10
 Malik Mustapha|S|IR|Forearm|Jan 10
 #SEA
+Ty Okada|S|Questionable|Knee|Dec 19
 Irv Charles|WR|Questionable|Concussion|Dec 19
 Nick Mullens|QB|Out|Coach's Decision|Dec 19
 Jarran Reed|DT|Out|Toe|Dec 19
