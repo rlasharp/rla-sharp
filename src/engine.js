@@ -28,8 +28,8 @@ const SLATE = [
  {id:9,away:"NO",home:"CAR",final:[35,52],when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:10,away:"TB",home:"BAL",final:[33,32],when:"Sun Dec 13 · 1:00 PM",wp:null},
  {id:11,away:"LAC",home:"LV",final:[41,18],when:"Sun Dec 13 · 4:05 PM",wp:null},
- {id:12,away:"LAR",home:"SF",when:"Sun Dec 13 · 4:25 PM",wp:null},
- {id:13,away:"NYG",home:"SEA",when:"Sun Dec 13 · 4:25 PM",wp:null},
+ {id:12,away:"LAR",home:"SF",final:[12,27],when:"Sun Dec 13 · 4:25 PM",wp:null},
+ {id:13,away:"NYG",home:"SEA",final:[10,38],when:"Sun Dec 13 · 4:25 PM",wp:null},
  {id:14,away:"BUF",home:"GB",when:"Sun Dec 13 · 8:20 PM",wp:null,tv:"SNF"},
  {id:15,away:"PIT",home:"JAX",when:"Mon Dec 14 · 8:15 PM",wp:null,tv:"MNF"}
 ];
@@ -48,8 +48,8 @@ const LINES = {
  11:{sp:-3,ml:[141,-168],tot:43.5},
  12:{sp:-4.5,ml:[200,-241],tot:46.5},
  13:{sp:-9.5,ml:[363,-468],tot:39.5},
- 14:{sp:2.5,ml:[-152,128],tot:51.5},
- 15:{sp:-6.5,ml:[232,-284],tot:37.5}
+ 14:{sp:2.5,ml:[-151,128],tot:51.5},
+ 15:{sp:-6.5,ml:[233,-285],tot:37.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};

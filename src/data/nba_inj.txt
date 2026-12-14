@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-14 00:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-14 01:14Z
 #Atlanta Hawks
 Luguentz Dort|G|Out|shoulder sprain|Dec 14
 Jalen Johnson|F|Out|ankle sprain|Dec 17
@@ -54,7 +54,7 @@ Yanic Konan Niederhauser|C|Out|toe soreness|Dec 13
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Luka Doncic|G|Day-To-Day|calf bruise|Dec 14
+Luka Doncic|G|Out|calf bruise|Dec 16
 #Memphis Grizzlies
 Ty Jerome|G|Out|hamstring strain|Jan 3
 Cameron Boozer|F|Out|ankle sprain|Dec 21
@@ -67,15 +67,15 @@ Gary Trent Jr.|G|Day-To-Day|groin soreness|Dec 14
 Kyle Kuzma|F|Day-To-Day|groin soreness|Dec 14
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-LaMelo Ball|G|Out|ankle sprain|Dec 14
-Jaylen Clark|G|Out|hamstring strain|Dec 14
 Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 14
 Joan Beringer|F|Day-To-Day|knee soreness|Dec 14
+LaMelo Ball|G|Out|ankle sprain|Dec 14
+Jaylen Clark|G|Out|hamstring strain|Dec 14
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
-Karlo Matkovic|F|Out|achilles soreness|Dec 13
-Bennedict Mathurin|G|Out|foot|Dec 13
+Karlo Matkovic|F|Out|achilles soreness|Dec 14
+Bennedict Mathurin|G|Out|foot|Dec 14
 #New York Knicks
 Miles McBride|G|Out|groin|Dec 14
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 14
@@ -97,7 +97,8 @@ Jaylen Brown|G|Out|hamstring|Dec 17
 Dean Wade|F|Out|hamstring|Dec 17
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Luke Kennard|G|Out|back|Dec 14
+Luke Kennard|G|Out|back|Dec 16
+Khaman Maluach|C|Day-To-Day|ankle sprain|Dec 14
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Damian Lillard|G|Out|calf soreness|Dec 15
@@ -114,7 +115,6 @@ Keldon Johnson|F|Out|hamstring strain|Jan 1
 Jayden Quaintance|F|Out|knee surgery|Dec 15
 #Toronto Raptors
 Collin Murray-Boyles|F|Out|lower leg bruise|Dec 14
-Kawhi Leonard|F|Out|knee inflammation|Dec 22
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
 Jaren Jackson Jr.|F|Out|knee not specified|Dec 23
