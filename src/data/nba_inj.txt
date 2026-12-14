@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-14 01:39Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-14 03:14Z
 #Atlanta Hawks
 Luguentz Dort|G|Out|shoulder sprain|Dec 14
 Jalen Johnson|F|Out|ankle sprain|Dec 17
@@ -46,7 +46,6 @@ Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Indiana Pacers
 Tyrese Haliburton|G|Out|calf soreness|Dec 16
-Johnny Furphy|G|Out|knee|Dec 16
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
@@ -77,6 +76,7 @@ Anthony Edwards|G|Out|knee surgery|Dec 21
 Bennedict Mathurin|G|Out|foot|Dec 14
 Karlo Matkovic|F|Out|achilles soreness|Dec 14
 #New York Knicks
+Jalen Brunson|G|Day-To-Day|wrist soreness|Dec 14
 Miles McBride|G|Out|groin|Dec 14
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 14
 #Oklahoma City Thunder
