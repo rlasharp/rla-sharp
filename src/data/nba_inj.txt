@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 03:14Z
 #Atlanta Hawks
 Jalen Johnson|F|Out|ankle sprain|Dec 26
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -10,7 +10,7 @@ Mitchell Robinson|C|Out|rest|Dec 16
 Payton Pritchard|G|Out|personal|Dec 16
 Jayson Tatum|F|Out|rest|Dec 16
 #Brooklyn Nets
-Trey Murphy III|F|Out|knee|Dec 16
+Trey Murphy III|F|Day-To-Day|knee|Dec 16
 Moritz Wagner|C|Out|knee soreness|Dec 18
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -108,10 +108,11 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
-Collin Murray-Boyles|F|Out|lower leg bruise|Dec 16
-RJ Barrett|F|Out|hamstring|Dec 16
+Collin Murray-Boyles|F|Day-To-Day|lower leg bruise|Dec 16
+RJ Barrett|F|Day-To-Day|hamstring|Dec 16
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
+Darryn Peterson|G|Day-To-Day|thigh not specified|Dec 16
 Josh Green|G|Out|ankle sprain|Dec 16
 #Washington Wizards
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 16
