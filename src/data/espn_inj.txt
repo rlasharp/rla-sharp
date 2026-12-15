@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-15 04:37Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-15 06:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Eku Leota|LB|Out|Ribs|Dec 20
@@ -99,6 +99,7 @@ Ashton Dulin|WR|Questionable|Toe|Dec 20
 Micheal Clemons|DE|IR|Toe|Dec 20
 Alec Pierce|WR|IR|Heel|Jan 3
 #JAX
+Trevor Lawrence|QB|Questionable|Concussion|Dec 20
 Chris Rodriguez Jr.|RB|Out|Coach's Decision|Dec 20
 CJ Williams|WR|Out|Coach's Decision|Dec 20
 Albert Regis|DT|Out|Coach's Decision|Dec 20
