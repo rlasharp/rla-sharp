@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-15T04:43:29+00:00",
+  "at": "2026-12-15T05:14:45+00:00",
   "ok": true,
-  "summary": "\nNBA data: teams 30, results 380 (through 2026-12-14), players 498, slate 11, lines 11, props 1410, inj teams 30, prev-season players 314, play log 48, adv 445, qtr games 0, h2h 4/4/4/3/4/2/3/2/2/4/4\nnfl-update: 0 lines refreshed, 1 new finals (weeks [13, 14])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: Week 14 -> Week 15: 16 games, 16 with lines; 0 plays archived\nnfl-update: 16 lines refreshed, 0 new finals (weeks [14, 15])\nnflwx: Week 15 \u00b7 4 indoors, 12 with a forecast\nnflrefs: 208 games (1 new), 21 referees, 0 of this week's crews posted\n196 players, 32 teams\nnfl-inj: 196 players\nnfl-qtr: 208 games with quarter scores\nnflbox: 1 new ESPN box scores, 14 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 736 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 718 skaters, 69 goalies, 637 props, 525 finals, 43 requests\nsocmgr: 5 new headlines, 22 clubs with manager news\nsoccer: 139 upcoming matches (18 with odds, 139 with estimates, 131 with weather, 10 with referee), 1628 player props, 6077 players\nUFC: 102 fighters, 973 past fights, 66 requests\ncfb: 0 players with logs, 11 focus games, 537 requests\ncbb: 1992 players with logs, 98 focus games, 525 requests\nFutures: nba: 10 futures markets, 111 prices nhl: 1 futures markets, 78 prices nfl: 21 futures markets, 245 prices \ntrack: nfl: Plays of the Week 15 locked (2) \u00b7 graded: NHL plays 23-23, best props NBA 113-127 NFL 58-92 NHL 96-88\nSite check OK \u2014 published (2026-12-15T04:41:19Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 733 players, 5 ESPN requests this run\nNHL data: 11 games today, 4 tomorrow, 32 teams, 694 skaters, 69 goalies, 184 props, 526 finals, 52 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 23-23, best props NBA 113-127 NFL 58-92 NHL 96-88\nSite check OK \u2014 published (2026-12-15T05:14:11Z)\n"
  },
  "site": {
   "at": "2026-12-15T04:43:29+00:00",
@@ -10,37 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-15T04:43:29+00:00",
+  "at": "2026-12-15T05:14:45+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Mon Dec 14 11:39 PM ET",
+  "gen": "Tue Dec 15 12:14 AM ET",
   "odds_at": "2026-12-14T20:43:06+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-17T13:55:28+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "r 403: Forbidden) \u2014 kept old",
-    "nhllines: PIT failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SEA failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SJS failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: STL failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TBL failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TOR failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: UTA failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VAN failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VGK failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WPG failed (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WSH failed (HTTP Error 403: Forbidden) \u2014 kept old"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-17T15:39:13+00:00",
    "what": "all",
@@ -6323,6 +6300,16 @@
   {
    "at": "2026-12-15T04:43:29+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-15T05:14:45+00:00",
+   "what": "nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
