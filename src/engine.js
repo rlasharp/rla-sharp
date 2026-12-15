@@ -38,7 +38,7 @@ const SLATE = [
 const LINES = {
  1:{sp:11.5,ml:[-680,494],tot:49.5},
  2:{sp:11.5,ml:[-620,460],tot:39.5},
- 3:{sp:-2.5,ml:[125,-148],tot:56.5},
+ 3:{sp:-2.5,ml:[124,-147],tot:56.5},
  4:{sp:-13.5,ml:[650,-980],tot:43.5},
  5:{sp:-1.5,ml:[-107,-111],tot:47.5},
  6:{sp:-2.5,ml:[121,-143],tot:39.5},
@@ -51,7 +51,7 @@ const LINES = {
  13:{sp:6.5,ml:[-306,249],tot:45.5},
  14:{sp:-3.5,ml:[181,-217],tot:51.5},
  15:{sp:-3.5,ml:[166,-199],tot:45.5},
- 16:{sp:-10.5,ml:[462,-630],tot:38.5}
+ 16:{sp:-10.5,ml:[461,-630],tot:38.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};
