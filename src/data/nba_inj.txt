@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 17:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 18:13Z
 #Atlanta Hawks
 Jalen Johnson|F|Out|ankle sprain|Dec 26
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -19,6 +19,7 @@ Kon Knueppel|G|Out|hamstring strain|Dec 18
 Leonard Miller|F|Out|illness|Dec 16
 Caleb Wilson|F|Out|hand|Dec 21
 #Cleveland Cavaliers
+Evan Mobley|C|Day-To-Day|illness|Dec 15
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
 P.J. Washington|F|Day-To-Day|hand not specified|Dec 16
@@ -119,7 +120,7 @@ Collin Murray-Boyles|F|Day-To-Day|lower leg bruise|Dec 16
 RJ Barrett|F|Day-To-Day|rest|Dec 16
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
-Darryn Peterson|G|Day-To-Day|thigh not specified|Dec 16
+Darryn Peterson|G|Out|groin strain|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 16
 #Washington Wizards
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 16
