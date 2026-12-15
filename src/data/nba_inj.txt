@@ -1,7 +1,6 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 00:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 01:13Z
 #Atlanta Hawks
 Jalen Johnson|F|Out|ankle sprain|Dec 26
-Luguentz Dort|G|Out|shoulder sprain|Dec 14
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 Asa Newell|F|Out|toe|Mar 17
 CJ McCollum|G|Out|calf strain|Dec 19
@@ -36,13 +35,12 @@ Paul Reed|F|Out|ankle sprain|Dec 16
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-Draymond Green|F|Day-To-Day|shoulder not specified|Dec 14
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
+Alperen Sengun|C|Out|illness|Dec 16
 Fred VanVleet|G|Out|knee|Dec 16
-Alperen Sengun|C|Day-To-Day|illness|Dec 14
 #Indiana Pacers
 Tyrese Haliburton|G|Day-To-Day|calf soreness|Dec 16
 Quenton Jackson|G|Out|foot fracture|Mar 2
@@ -66,8 +64,6 @@ Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Jaylen Clark|G|Out|hamstring strain|Dec 16
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 16
-LaMelo Ball|G|Out|ankle sprain|Dec 14
-Joan Beringer|F|Day-To-Day|knee soreness|Dec 14
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
@@ -93,13 +89,12 @@ Jaylen Brown|G|Out|hamstring|Dec 17
 Dean Wade|F|Out|hamstring|Dec 17
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Koa Peat|F|Day-To-Day|ankle soreness|Dec 14
 Luke Kennard|G|Out|back|Dec 16
-Khaman Maluach|C|Day-To-Day|ankle sprain|Dec 14
+Koa Peat|F|Out|ankle soreness|Dec 16
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Damian Lillard|G|Out|calf soreness|Dec 15
-Jrue Holiday|G|Out|shoulder strain|Dec 15
+Jrue Holiday|G|Out|shoulder strain|Dec 17
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
@@ -112,11 +107,12 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
+Allen Graves|F|Day-To-Day|head|Dec 14
 Collin Murray-Boyles|F|Out|lower leg bruise|Dec 16
 RJ Barrett|F|Out|hamstring|Dec 16
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
-Jaren Jackson Jr.|F|Out|knee not specified|Dec 14
+Jaren Jackson Jr.|F|Out|undisclosed|
 Josh Green|G|Out|ankle sprain|Dec 16
 #Washington Wizards
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 16
