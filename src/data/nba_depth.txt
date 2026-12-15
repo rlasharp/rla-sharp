@@ -4,7 +4,7 @@ PG|Kingston Flemings|Aaron Wiggins|Nickeil Alexander-Walker|Dyson Daniels|RayJ D
 SG|Nickeil Alexander-Walker|Corey Kispert|Dyson Daniels|Aaron Wiggins|Luguentz Dort
 SF|Dyson Daniels|Luguentz Dort|Aaron Wiggins|Corey Kispert|Nickeil Alexander-Walker
 PF|Jalen Johnson|Zuby Ejiofor|Luguentz Dort|Aaron Wiggins|Corey Kispert
-C|Onyeka Okongwu|Jock Landale|Zuby Ejiofor|Dorian Finney-Smith|Rafael Castro
+C|Onyeka Okongwu|Zuby Ejiofor|Jock Landale|Dorian Finney-Smith|Rafael Castro
 #BOS
 PG|Derrick White|Payton Pritchard|Mike Conley|Devin Carter
 SG|Jordan Walsh|Hugo Gonzalez|Payton Pritchard|Baylor Scheierman|Derrick White
@@ -16,67 +16,67 @@ PG|Mikel Brown Jr.|Egor Demin|Keon Ellis|Terance Mann|Ben Saraf
 SG|Michael Porter Jr.|Keon Ellis|Mikel Brown Jr.|Egor Demin|Terance Mann
 SF|Danny Wolf|Michael Porter Jr.|Noah Clowney|Keon Ellis|Terance Mann
 PF|Julius Randle|Noah Clowney|Danny Wolf|Terance Mann|Josh Minott
-C|Day'Ron Sharpe|Moritz Wagner|Danny Wolf|Josh Minott|Chaney Johnson
+C|Day'Ron Sharpe|Moritz Wagner|Danny Wolf|Grant Nelson|Josh Minott
 #CHA
 PG|Coby White|Dennis Schroder|Christian Anderson|Kylan Boswell
-SG|Brandon Miller|Grayson Allen|Sion James|Coby White|Dennis Schroder
-SF|Sion James|Grant Williams|Brandon Miller|Royce O'Neale|Grayson Allen
-PF|Naz Reid|Royce O'Neale|Grant Williams|Sion James|Tidjane Salaun
+SG|Grayson Allen|Sion James|Brandon Miller|Coby White|Dennis Schroder
+SF|Brandon Miller|Grant Williams|Sion James|Royce O'Neale|Grayson Allen
+PF|Naz Reid|Tidjane Salaun|Grant Williams|Sion James|Royce O'Neale
 C|Moussa Diabate|Ryan Kalkbrenner|Naz Reid|Hannes Steinbach|PJ Hall
 #CHI
 PG|Josh Giddey|Tre Jones|Jaylin Sellers
-SG|Norman Powell|Buddy Hield|Isaac Okoro|Tre Jones|Jordan Hawkins
-SF|Isaac Okoro|Patrick Williams|Norman Powell|Leonard Miller|Buddy Hield
+SG|Norman Powell|Buddy Hield|Jordan Hawkins|Isaac Okoro|Tre Jones
+SF|Isaac Okoro|Patrick Williams|Norman Powell|Buddy Hield|Noa Essengue
 PF|Matas Buzelis|Noa Essengue|Patrick Williams|Jalen Smith|Zach Collins
-C|Jalen Smith|Nic Claxton|Zach Collins|Tobe Awaka|Leonard Miller
+C|Jalen Smith|Nic Claxton|Zach Collins|Leonard Miller|Tobe Awaka
 #CLE
 PG|James Harden|Tyrese Proctor|Meleek Thomas|Craig Porter Jr.
-SG|Donovan Mitchell|Sam Merrill|Meleek Thomas|Tyrese Proctor|Jaylon Tyson
+SG|Donovan Mitchell|Sam Merrill|Jaylon Tyson|Meleek Thomas|Tyrese Proctor
 SF|Peyton Watson|Meleek Thomas|Jaylon Tyson|Mario Hezonja|Nae'Qwan Tomlin
 PF|Evan Mobley|Jaylon Tyson|Mario Hezonja|Peyton Watson|Nae'Qwan Tomlin
 C|Jarrett Allen|Thomas Bryant|Evan Mobley|Khalifa Diop|Ernest Udeh Jr.
 #DAL
 PG|Kyrie Irving|Walter Clayton Jr.|Marcus Sasser|Cooper Flagg|Sergio de Larrea
-SG|Caleb Martin|Max Christie|Marcus Sasser|Kyrie Irving|Walter Clayton Jr.
-SF|Cooper Flagg|Zaccharie Risacher|Naji Marshall|Caleb Martin|Santi Aldama
-PF|P.J. Washington|Naji Marshall|Santi Aldama|Morez Johnson Jr.|Caleb Martin
+SG|Zaccharie Risacher|Max Christie|Caleb Martin|Jett Howard|Sergio de Larrea
+SF|Cooper Flagg|Naji Marshall|Caleb Martin|Zaccharie Risacher|Max Christie
+PF|P.J. Washington|Santi Aldama|Naji Marshall|Morez Johnson Jr.|Caleb Martin
 C|Daniel Gafford|Morez Johnson Jr.|Santi Aldama|P.J. Washington|Moussa Cisse
 #DEN
-PG|Jamal Murray|Tyus Jones|RJ Nembhard Jr.
-SG|Christian Braun|DeMar DeRozan|Julian Strawther|Cameron Johnson|Spencer Jones
-SF|Cameron Johnson|Spencer Jones|DeMar DeRozan|Christian Braun|Julian Strawther
+PG|Jamal Murray|RJ Nembhard Jr.|Tyus Jones
+SG|Christian Braun|Julian Strawther|DeMar DeRozan|Cameron Johnson|Spencer Jones
+SF|Cameron Johnson|DeMar DeRozan|Spencer Jones|Christian Braun|Julian Strawther
 PF|Aaron Gordon|Trevon Brazile|DeMar DeRozan|Cameron Johnson|Spencer Jones
 C|Nikola Jokic|Marvin Bagley III|Trevon Brazile|Aaron Gordon|DaRon Holmes II
 #DET
 PG|Cade Cunningham|Daniss Jenkins|Elijah Harkless|Ebuka Okorie
 SG|Daniss Jenkins|Isaiah Joe|Kevin Huerter|Duncan Robinson|Ronald Holland II
 SF|Duncan Robinson|Kevin Huerter|Ronald Holland II|Isaiah Joe|Ausar Thompson
-PF|Ausar Thompson|Javonte Green|Ronald Holland II|John Collins|Isaac Jones
+PF|Ausar Thompson|Ronald Holland II|Javonte Green|John Collins|Isaac Jones
 C|John Collins|Paul Reed|Tolu Smith|Ugonna Onyenso|Isaac Jones
 #GS
-PG|De'Anthony Melton|LJ Cryer|Brandon Williams|Brandin Podziemski|Gary Payton II
-SG|Brandin Podziemski|Will Richard|Gary Payton II|De'Anthony Melton|Gui Santos
-SF|Yaxel Lendeborg|Gui Santos|Gary Payton II|Will Richard|Georges Niang
-PF|Draymond Green|Georges Niang|Gui Santos|Yaxel Lendeborg|Al Horford
-C|Charles Bassey|Al Horford|Draymond Green|Graham Ike|Kristaps Porzingis
+PG|Stephen Curry|Brandon Williams|De'Anthony Melton|Brandin Podziemski|Will Richard
+SG|Brandin Podziemski|De'Anthony Melton|Gary Payton II|Will Richard|Gui Santos
+SF|Gui Santos|Will Richard|Yaxel Lendeborg|Gary Payton II|Georges Niang
+PF|Yaxel Lendeborg|Georges Niang|Draymond Green|Gui Santos|Al Horford
+C|Draymond Green|Charles Bassey|Al Horford|Graham Ike|Kristaps Porzingis
 #HOU
 PG|Fred VanVleet|Marcus Smart|Amen Thompson|Reed Sheppard|Bogdan Bogdanovic
-SG|Amen Thompson|Reed Sheppard|Marcus Smart|Bogdan Bogdanovic|Tari Eason
-SF|Kevin Durant|Bogdan Bogdanovic|Tari Eason|Jabari Smith Jr.|Jae'Sean Tate
+SG|Amen Thompson|Reed Sheppard|Marcus Smart|Tari Eason|Kevin Durant
+SF|Kevin Durant|Tari Eason|Bogdan Bogdanovic|Jabari Smith Jr.|Jae'Sean Tate
 PF|Jabari Smith Jr.|Tari Eason|Alperen Sengun|Jae'Sean Tate|Isaiah Crawford
 C|Alperen Sengun|Steven Adams|Clint Capela|Jabari Smith Jr.|Oscar Tshiebwe
 #IND
-PG|Tyrese Haliburton|Andrew Nembhard|T.J. McConnell|Braden Smith|Quenton Jackson
-SG|Kelly Oubre Jr.|Quenton Jackson|Braden Smith|Andrew Nembhard|Aaron Nesmith
-SF|Aaron Nesmith|Jarace Walker|Quenton Jackson|Kelly Oubre Jr.|Jalen Slawson
-PF|Pascal Siakam|Obi Toppin|Kelly Oubre Jr.|Larry Nance Jr.|Jarace Walker
+PG|Tyrese Haliburton|T.J. McConnell|Andrew Nembhard|Braden Smith|Quenton Jackson
+SG|Andrew Nembhard|Kelly Oubre Jr.|Aaron Nesmith|Braden Smith|Johnny Furphy
+SF|Aaron Nesmith|Kelly Oubre Jr.|Jarace Walker|Jalen Slawson|Kobe Brown
+PF|Pascal Siakam|Obi Toppin|Kelly Oubre Jr.|Jarace Walker|Larry Nance Jr.
 C|Ivica Zubac|Larry Nance Jr.|Jay Huff|Obi Toppin|Pascal Siakam
 #LAC
 PG|Darius Garland|Kris Dunn|Keaton Wagler|Jalen Pickett|Blake Wesley
 SG|Brandon Ingram|Keaton Wagler|Max Strus|Kris Dunn|Kobe Sanders
 SF|Derrick Jones Jr.|Max Strus|Kobe Sanders|Gradey Dick|Brandon Ingram
-PF|Rui Hachimura|Kobe Sanders|Max Strus|Gradey Dick|Derrick Jones Jr.
-C|Brook Lopez|Yanic Konan Niederhauser|Isaiah Jackson|Baba Miller
+PF|Rui Hachimura|Kobe Sanders|Max Strus|Gradey Dick|Baba Miller
+C|Brook Lopez|Isaiah Jackson|Yanic Konan Niederhauser|Baba Miller
 #LAL
 PG|Luka Doncic|Collin Sexton|Austin Reaves|Bronny James
 SG|Austin Reaves|Quentin Grimes|Collin Sexton|Ziaire Williams|Matisse Thybulle
@@ -91,28 +91,28 @@ PF|Kris Murray|Taylor Hendricks|Jerami Grant|Olivier-Maxence Prosper|Isaiah Stew
 C|Zach Edey|Isaiah Stewart|Lawson Lovering|Quinten Post|Taylor Hendricks
 #MIA
 PG|Davion Mitchell|Ryan Conwell|Dru Smith|Tre Donaldson
-SG|Klay Thompson|Simone Fontecchio|Ryan Conwell|Pelle Larsson|Myron Gardner
-SF|Pelle Larsson|Andrew Wiggins|Klay Thompson|Simone Fontecchio|Myron Gardner
+SG|Klay Thompson|Myron Gardner|Simone Fontecchio|Ryan Conwell|Pelle Larsson
+SF|Pelle Larsson|Andrew Wiggins|Klay Thompson|Myron Gardner|Simone Fontecchio
 PF|Giannis Antetokounmpo|Bobby Portis|Nikola Jovic|Andrew Wiggins|Simone Fontecchio
-C|Bam Adebayo|Bobby Portis|Nick Richards|Nikola Jovic|Vladislav Goldin
+C|Bam Adebayo|Bobby Portis|Nikola Jovic|Nick Richards|Vladislav Goldin
 #MIL
-PG|Ryan Rollins|Brayden Burries|Tyler Herro|Kasparas Jakucionis
-SG|Tyler Herro|Brayden Burries|Ryan Rollins|Jaime Jaquez Jr.|Kasparas Jakucionis
-SF|Jaime Jaquez Jr.|Kasparas Jakucionis|Nate Ament|Kyle Kuzma|Caris LeVert
-PF|Kyle Kuzma|Nate Ament|Kel'el Ware|Jaime Jaquez Jr.|Jericho Sims
-C|Myles Turner|Kel'el Ware|Jericho Sims|Ousmane Dieng|Bogoljub Markovic
+PG|Ryan Rollins|Brayden Burries|Tyler Herro|Caris LeVert|Kasparas Jakucionis
+SG|Tyler Herro|AJ Green|Kasparas Jakucionis|Brayden Burries|Ryan Rollins
+SF|Jaime Jaquez Jr.|Nate Ament|Ousmane Dieng|AJ Green|Caris LeVert
+PF|Kyle Kuzma|Ousmane Dieng|Nate Ament|Kel'el Ware|Jaime Jaquez Jr.
+C|Kel'el Ware|Pete Nance|Jericho Sims|Ousmane Dieng|Bogoljub Markovic
 #MIN
-PG|LaMelo Ball|Bones Hyland|Ayo Dosunmu|Isaiah Evans|Zyon Pullin
-SG|Ayo Dosunmu|Terrence Shannon Jr.|Bones Hyland|Isaiah Evans|Cody Williams
-SF|Jonathan Kuminga|Jaden McDaniels|Terrence Shannon Jr.|Ayo Dosunmu|Isaiah Evans
+PG|LaMelo Ball|Terrence Shannon Jr.|Bones Hyland|Zyon Pullin|Ayo Dosunmu
+SG|Ayo Dosunmu|Bones Hyland|Terrence Shannon Jr.|Cody Williams|Zyon Pullin
+SF|Jonathan Kuminga|Jaden McDaniels|Ayo Dosunmu|Terrence Shannon Jr.|Cody Williams
 PF|Jaden McDaniels|Trey Lyles|Jonathan Kuminga|Terrence Shannon Jr.|Cody Williams
 C|Rudy Gobert|Joan Beringer|Trey Lyles|Johni Broome|Rocco Zikarsky
 #NO
-PG|Jeremiah Fears|Jordan Poole|AJ Johnson|Dejounte Murray
-SG|Trey Murphy III|Saddiq Bey|Herbert Jones|Jordan Poole|Jeremiah Fears
+PG|Jeremiah Fears|Jordan Poole|Jalen Green|AJ Johnson
+SG|Trey Murphy III|Jalen Green|Bryce McGowens|Saddiq Bey|Jordan Poole
 SF|Herbert Jones|Saddiq Bey|Trey Murphy III|Bryce McGowens|Jaron Pierre Jr.
-PF|Zion Williamson|Derik Queen|Saddiq Bey|Herbert Jones|Karlo Matkovic
-C|Yves Missi|Karlo Matkovic|Derik Queen|DeAndre Jordan|Zion Williamson
+PF|Zion Williamson|Trendon Watford|Derik Queen|Saddiq Bey|Herbert Jones
+C|Yves Missi|Derik Queen|DeAndre Jordan|Trendon Watford|Zion Williamson
 #NY
 PG|Jalen Brunson|Jose Alvarado|Tyler Kolek|Miles McBride|Jordan Clarkson
 SG|Josh Hart|Miles McBride|Landry Shamet|Jordan Clarkson|Pacome Dadiet
@@ -121,58 +121,58 @@ PF|OG Anunoby|Mohamed Diawara|Landry Shamet|Pacome Dadiet|Karl-Anthony Towns
 C|Karl-Anthony Towns|Andre Drummond|James Wiseman
 #OKC
 PG|Shai Gilgeous-Alexander|Jared McCain|Ajay Mitchell|Bennett Stirtz|Nikola Topic
-SG|Bennett Stirtz|Alex Caruso|Jared McCain|Ajay Mitchell|Josh Dix
-SF|Ajay Mitchell|Kenrich Williams|Alex Caruso|Micah Peavy|Josh Dix
-PF|Aday Mara|Micah Peavy|Kenrich Williams|Jaylin Williams|Alex Caruso
+SG|Jared McCain|Bennett Stirtz|Alex Caruso|Ajay Mitchell|Nique Clifford
+SF|Ajay Mitchell|Kenrich Williams|Alex Caruso|Nique Clifford|Micah Peavy
+PF|Alex Caruso|Aday Mara|Micah Peavy|Kenrich Williams|Jaylin Williams
 C|Isaiah Hartenstein|Aday Mara|Jaylin Williams|Kenrich Williams|Thomas Sorber
 #ORL
-PG|Jalen Suggs|Jevon Carter|Kevin Porter Jr.|Anthony Black|Jase Richardson
-SG|Anthony Black|Kevin Porter Jr.|Desmond Bane|Jamal Cain|Jase Richardson
-SF|Desmond Bane|Tristan da Silva|Franz Wagner|Jamal Cain|Noah Penda
-PF|Franz Wagner|Tristan da Silva|Nikola Vucevic|Jamal Cain|Colin Castleton
-C|Wendell Carter Jr.|Goga Bitadze|Nikola Vucevic|Colin Castleton|Izaiyah Nelson
+PG|Jalen Suggs|Kevin Porter Jr.|Anthony Black|Jevon Carter|Jase Richardson
+SG|Desmond Bane|Anthony Black|Kevin Porter Jr.|Jamal Cain|Jase Richardson
+SF|Franz Wagner|Tristan da Silva|Desmond Bane|Jamal Cain|Noah Penda
+PF|Wendell Carter Jr.|Franz Wagner|Tristan da Silva|Nikola Vucevic|Jamal Cain
+C|Goga Bitadze|Nikola Vucevic|Wendell Carter Jr.|Colin Castleton|Izaiyah Nelson
 #PHI
 PG|Tyrese Maxey|Anfernee Simons|VJ Edgecombe|Kentavious Caldwell-Pope|Labaron Philon Jr.
 SG|VJ Edgecombe|Kentavious Caldwell-Pope|Anfernee Simons|Jaylen Brown|Labaron Philon Jr.
 SF|Jaylen Brown|Jabari Walker|Dean Wade|Kentavious Caldwell-Pope|LeBron James
-PF|LeBron James|Dean Wade|Jabari Walker|Dominick Barlow|Adem Bona
-C|Joel Embiid|Dominick Barlow|Jabari Walker|Adem Bona|Tacko Fall
+PF|LeBron James|Dean Wade|Dominick Barlow|Jabari Walker|Adem Bona
+C|Joel Embiid|Adem Bona|Dominick Barlow|Jabari Walker|Tacko Fall
 #PHX
-PG|Devin Booker|Collin Gillespie|Luke Kennard|Jordan Goodwin|Jamaree Bouyea
-SG|Jalen Green|Luke Kennard|Devin Booker|Jordan Goodwin|Collin Gillespie
-SF|Dillon Brooks|Jordan Goodwin|Luke Kennard|Jalen Green|Ryan Dunn
+PG|Dejounte Murray|Collin Gillespie|Luke Kennard|Jordan Goodwin|Devin Booker
+SG|Devin Booker|Luke Kennard|Jordan Goodwin|Collin Gillespie|Dejounte Murray
+SF|Dillon Brooks|Jordan Goodwin|Luke Kennard|Ryan Dunn|Rasheer Fleming
 PF|Miles Bridges|Ryan Dunn|Dillon Brooks|Jordan Goodwin|Koa Peat
-C|Oso Ighodaro|Khaman Maluach|Duop Reath|Drew Timme|Koa Peat
+C|Khaman Maluach|Oso Ighodaro|Duop Reath|Drew Timme|Koa Peat
 #POR
-PG|Damian Lillard|Jrue Holiday|Scoot Henderson|Deni Avdija|Ja Morant
-SG|Sidy Cissoko|Scoot Henderson|Jrue Holiday|Damian Lillard|Toumani Camara
-SF|Toumani Camara|Jrue Holiday|Sidy Cissoko|Deni Avdija|Jayson Kent
-PF|Deni Avdija|Sidy Cissoko|Jayson Kent|Micah Potter|Robert Williams III
+PG|Damian Lillard|Ja Morant|Jrue Holiday|Scoot Henderson|Deni Avdija
+SG|Sidy Cissoko|Scoot Henderson|Jrue Holiday|Ja Morant|Damian Lillard
+SF|Toumani Camara|Jrue Holiday|Sidy Cissoko|Deni Avdija|Chris Youngblood
+PF|Deni Avdija|Sidy Cissoko|Micah Potter|Jayson Kent|Robert Williams III
 C|Donovan Clingan|Robert Williams III|Branden Carlson|Yang Hansen|Micah Potter
 #SAC
-PG|Darius Acuff Jr.|Malik Monk|Emanuel Sharp|Gabe Vincent|Sean Pedulla
-SG|Zach LaVine|Emanuel Sharp|Darius Acuff Jr.|Malik Monk|Gabe Vincent
-SF|De'Andre Hunter|Leaky Black|Zach LaVine|Keegan Murray|Malik Monk
-PF|Keegan Murray|Precious Achiuwa|De'Andre Hunter|Dylan Cardwell|Domantas Sabonis
-C|Domantas Sabonis|Dylan Cardwell|Precious Achiuwa|Mason Plumlee|Jonathan Mogbo
+PG|Darius Acuff Jr.|Gabe Vincent|Emanuel Sharp|Malik Monk|Sean Pedulla
+SG|De'Andre Hunter|Emanuel Sharp|Darius Acuff Jr.|Gabe Vincent|Malik Monk
+SF|Keegan Murray|Leaky Black|Daeqwon Plowden|De'Andre Hunter|Malik Monk
+PF|Precious Achiuwa|Keegan Murray|De'Andre Hunter|Daeqwon Plowden|Dylan Cardwell
+C|Domantas Sabonis|Maxime Raynaud|Dylan Cardwell|Precious Achiuwa|Jonathan Mogbo
 #SA
-PG|De'Aaron Fox|Jordan McLaughlin|Dylan Harper|Ja'Kobi Gillespie|David Jones Garcia
+PG|De'Aaron Fox|Dylan Harper|Jordan McLaughlin|Ja'Kobi Gillespie|David Jones Garcia
 SG|Stephon Castle|Keldon Johnson|Julian Champagnie|Dylan Harper|Jordan McLaughlin
-SF|Dylan Harper|Harrison Barnes|Julian Champagnie|Keldon Johnson|Devin Vassell
-PF|Devin Vassell|Julian Champagnie|Carter Bryant|Harrison Barnes|Keldon Johnson
+SF|Dylan Harper|Julian Champagnie|Keldon Johnson|Carter Bryant|Devin Vassell
+PF|Devin Vassell|Tobias Harris|Julian Champagnie|Carter Bryant|Keldon Johnson
 C|Victor Wembanyama|Luke Kornet|Tarris Reed Jr.|Jayden Quaintance
 #TOR
 PG|Immanuel Quickley|Jamal Shead|Scottie Barnes|Ja'Kobe Walter|Jaden Bradley
 SG|Ja'Kobe Walter|Alijah Martin|Jamal Shead|Jaden Bradley|Malachi Smith
-SF|Allen Graves|Jamison Battle|Ja'Kobe Walter|Scottie Barnes|Kyle Anderson
-PF|Scottie Barnes|Collin Murray-Boyles|Allen Graves|Jamison Battle|Kyle Anderson
-C|Jakob Poeltl|Trayce Jackson-Davis|Collin Murray-Boyles|Jamison Battle|Nate Bittle
+SF|RJ Barrett|Allen Graves|Jamison Battle|Ja'Kobe Walter|Scottie Barnes
+PF|Scottie Barnes|Jamison Battle|Collin Murray-Boyles|Allen Graves|Kyle Anderson
+C|Jakob Poeltl|Collin Murray-Boyles|Trayce Jackson-Davis|Jamison Battle|Nate Bittle
 #UTAH
-PG|Keyonte George|Isaiah Collier|Darryn Peterson|Cam Thomas|Kobe Bufkin
-SG|Darryn Peterson|Svi Mykhailiuk|Brice Sensabaugh|Ace Bailey|Cam Thomas
-SF|Josh Green|Josh Okogie|Brice Sensabaugh|Ace Bailey|Svi Mykhailiuk
-PF|Ace Bailey|Brice Sensabaugh|Kyle Filipowski|Josh Okogie|Harrison Ingram
-C|Jusuf Nurkic|Jaxson Hayes|Mo Bamba|Kyle Filipowski|Tony Bradley
+PG|Keyonte George|Cam Thomas|Isaiah Collier|Darryn Peterson|Kobe Bufkin
+SG|Darryn Peterson|Svi Mykhailiuk|Brice Sensabaugh|Cam Thomas|Ace Bailey
+SF|Josh Green|Brice Sensabaugh|Svi Mykhailiuk|Josh Okogie|Ace Bailey
+PF|Ace Bailey|Josh Okogie|Brice Sensabaugh|Kyle Filipowski|Harrison Ingram
+C|Jusuf Nurkic|Jaxson Hayes|Kyle Filipowski|Mo Bamba|Jonas Aidoo
 #WSH
 PG|Trae Young|Tre Johnson|Bub Carrington|Tre Mann|Reece Beekman
 SG|Kyshawn George|Bilal Coulibaly|Tre Johnson|Will Riley|Bub Carrington
@@ -184,7 +184,6 @@ C|Alex Sarr|Deandre Ayton|Anthony Davis|Anthony Gill|Felix Okpara
 =Cason Wallace|PG
 =Paolo Banchero|PF
 =Anthony Edwards|SG
-=Trendon Watford|PF
 =Cam Whitmore|SF
 =CJ McCollum|PG
 =Asa Newell|PF
@@ -196,26 +195,28 @@ C|Alex Sarr|Deandre Ayton|Anthony Davis|Anthony Gill|Felix Okpara
 =Taurean Prince|PF
 =Bruce Thornton|PG
 =Ben Sheppard|SG
-=Kobe Brown|C
 =Bradley Beal|SG
-=Jerami Grant|SF
 =Cameron Boozer|PF
 =Tim Hardaway Jr.|SG
-=AJ Green|SG
 =Jaylen Clark|SF
 =Bennedict Mathurin|SG
-=Mohamed Diawara|PF
-=Nique Clifford|SF
 =Alex Morales|SG
 =Jonathan Isaac|PF
-=Rasheer Fleming|SF
 =Vit Krejci|PG
 =Ben Simmons|PG
-=Daeqwon Plowden|SG
-=Tobias Harris|PF
-=RJ Barrett|SF
 =Trey Alexander|PG
 =Lauri Markkanen|PF
 =Jaren Jackson Jr.|C
 =Justin Champagnie|PF
 =Tristan Vukcevic|C
+=Chaney Johnson|C
+=LJ Cryer|PG
+=Myles Turner|C
+=Isaiah Evans|PG
+=Karlo Matkovic|C
+=Josh Dix|SG
+=Jamaree Bouyea|PG
+=Zach LaVine|SG
+=Mason Plumlee|C
+=Harrison Barnes|SF
+=Tony Bradley|C
