@@ -1,7 +1,7 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2026-12-16
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-16T04:43:09+00:00 + covers.com/FanDuel pulls.
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-16T06:27:49+00:00 + covers.com/FanDuel pulls.
 AJ Dybantsa|3pm|1.5|115|-155|Fanatics
 AJ Dybantsa|pts|16.5|-115|-115|Fanatics
 AJ Dybantsa|reb|5.5|-140|105|Fanatics

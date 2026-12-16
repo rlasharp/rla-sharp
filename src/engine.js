@@ -36,13 +36,13 @@ const SLATE = [
 ];
 // REAL lines: DraftKings via ESPN, Mon Dec 14 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]
 const LINES = {
- 1:{sp:10.5,ml:[-640,470],tot:50.5},
+ 1:{sp:10.5,ml:[-640,472],tot:50.5},
  2:{sp:11.5,ml:[-660,479],tot:39.5},
  3:{sp:-3,ml:[134,-158],tot:56.5},
  4:{sp:-13.5,ml:[620,-930],tot:42.5},
  5:{sp:-1.5,ml:[-104,-113],tot:47.5},
  6:{sp:-3,ml:[127,-151],tot:41.5},
- 7:{sp:-2.5,ml:[116,-137],tot:38.5},
+ 7:{sp:-2.5,ml:[114,-135],tot:38.5},
  8:{sp:-6.5,ml:[248,-305],tot:42.5},
  9:{sp:-5.5,ml:[196,-237],tot:41.5},
  10:{sp:3.5,ml:[-196,164],tot:55.5},

@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-16 06:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-16 07:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Cody Simon|LB|Questionable|Shoulder|Dec 20
