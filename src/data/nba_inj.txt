@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 17:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 18:50Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
@@ -6,29 +6,26 @@ Jalen Johnson|F|Out|ankle sprain|Dec 26
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Payton Pritchard|G|Day-To-Day|personal|Dec 16
-Derrick White|G|Day-To-Day|rest|Dec 16
+Derrick White|G|Out|rest|Dec 18
 #Brooklyn Nets
-Day'Ron Sharpe|C|Day-To-Day|knee soreness|Dec 16
 Moritz Wagner|C|Out|knee soreness|Dec 18
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Dec 18
 #Chicago Bulls
-Leonard Miller|F|Out|illness|Dec 16
 Caleb Wilson|F|Out|hand|Dec 21
 #Cleveland Cavaliers
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
-Sergio de Larrea|F|Out|knee strain|Dec 16
-P.J. Washington|F|Day-To-Day|hand not specified|Dec 16
-Kyrie Irving|G|Day-To-Day|thumb not specified|Dec 16
-Jett Howard|G|Day-To-Day|knee|Dec 16
+Jett Howard|G|Out|knee|Dec 17
+Sergio de Larrea|F|Out|knee strain|Dec 17
+P.J. Washington|F|Out|finger sprain|Dec 17
 Dereck Lively II|C|Out|foot surgery|Dec 22
 Tarik Biberovic|F|Out|heel inflammation|Dec 22
 #Denver Nuggets
-Spencer Jones|F|Out|thumb sprain|Dec 17
+Spencer Jones|F|Out|thumb sprain|Dec 21
 #Detroit Pistons
+Isaiah Joe|G|Day-To-Day|illness|Dec 16
 Paul Reed|F|Out|ankle sprain|Dec 18
 Javonte Green|G|Out|groin strain|Dec 18
 Jalen Duren|C|Out|ankle sprain|Dec 16
@@ -62,18 +59,19 @@ Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
-Kasparas Jakucionis|G|Out|not injury related|Dec 18
-Nate Ament|F|Day-To-Day|back spasms|Dec 16
-Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 18
+Nate Ament|F|Out|back spasms|Dec 18
 Kyle Kuzma|F|Day-To-Day|groin soreness|Dec 16
+Kasparas Jakucionis|G|Out|not injury related|Dec 18
+Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 18
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Joan Beringer|F|Out|knee sprain|Dec 25
 Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 16
 Jaylen Clark|G|Out|hamstring strain|Dec 16
-Joan Beringer|F|Day-To-Day|knee sprain|Dec 16
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
+AJ Johnson|G|Day-To-Day|knee soreness|Dec 27
 Karlo Matkovic|F|Out|achilles soreness|Dec 18
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 18
 #New York Knicks
@@ -93,8 +91,8 @@ Paolo Banchero|F|Out|ankle sprain|Dec 23
 Franz Wagner|F|Out|ankle sprain|Dec 23
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
+Labaron Philon Jr.|G|Out|illness|Dec 17
 Jaylen Brown|G|Out|hamstring|Dec 17
-Dean Wade|F|Out|hamstring|Dec 17
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Luke Kennard|G|Out|back|Dec 16
@@ -108,15 +106,16 @@ Jrue Holiday|G|Out|shoulder strain|Dec 17
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Keegan Murray|F|Day-To-Day|ankle|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Luke Kornet|C|Day-To-Day|personal|Dec 16
 Dylan Harper|G|Day-To-Day|ankle soreness|Dec 16
+Victor Wembanyama|F|Day-To-Day|back|Dec 16
+Luke Kornet|C|Day-To-Day|personal|Dec 18
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
+Jamison Battle|F|Day-To-Day|back soreness|Dec 16
 Collin Murray-Boyles|F|Day-To-Day|lower leg bruise|Dec 16
 Kawhi Leonard|F|Out|knee inflammation|Dec 22
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
@@ -124,7 +123,6 @@ Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 Darryn Peterson|G|Out|groin strain|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 23
 #Washington Wizards
-Alex Sarr|C|Day-To-Day|foot|Dec 16
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 26
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
