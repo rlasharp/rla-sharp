@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 18:50Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 22:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
@@ -13,10 +13,11 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Dec 18
 #Chicago Bulls
-Caleb Wilson|F|Out|hand|Dec 21
+Caleb Wilson|F|Out|hand|Jan 2
 #Cleveland Cavaliers
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
+Tobi Lawal|F|Out|ankle sprain|Dec 17
 Jett Howard|G|Out|knee|Dec 17
 Sergio de Larrea|F|Out|knee strain|Dec 17
 P.J. Washington|F|Out|finger sprain|Dec 17
@@ -32,7 +33,7 @@ Jalen Duren|C|Out|ankle sprain|Dec 16
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-Stephen Curry|G|Day-To-Day|elbow inflammation|Dec 16
+Stephen Curry|G|Out|elbow inflammation|Dec 18
 Draymond Green|F|Day-To-Day|shoulder|Dec 16
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
@@ -52,6 +53,7 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 Bronny James|G|Out|illness|Dec 18
 Luka Doncic|G|Day-To-Day|calf bruise|Dec 16
 #Memphis Grizzlies
+Quinten Post|C|Day-To-Day|ankle|Dec 16
 Karim Lopez|F|Out|hamstring strain|Dec 21
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
@@ -65,8 +67,9 @@ Kasparas Jakucionis|G|Out|not injury related|Dec 18
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 18
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Terrence Shannon Jr.|G|Out|wrist bruise|Dec 18
+Bones Hyland|G|Day-To-Day|lower leg|Dec 16
 Joan Beringer|F|Out|knee sprain|Dec 25
-Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 16
 Jaylen Clark|G|Out|hamstring strain|Dec 16
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
@@ -100,17 +103,18 @@ Koa Peat|F|Out|ankle soreness|Dec 18
 Collin Gillespie|G|Out|ankle sprain|Dec 18
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Damian Lillard|G|Out|calf soreness|Jan 2
-Yang Hansen|C|Out|ankle sprain|Dec 17
+Yang Hansen|C|Out|ankle sprain|Dec 19
 Jrue Holiday|G|Out|shoulder strain|Dec 17
+Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
+Luke Kornet|C|Out|personal|Dec 18
+Tobias Harris|F|Out|calf|Dec 18
 Dylan Harper|G|Day-To-Day|ankle soreness|Dec 16
-Victor Wembanyama|F|Day-To-Day|back|Dec 16
-Luke Kornet|C|Day-To-Day|personal|Dec 18
+Victor Wembanyama|F|Day-To-Day|lower body|Dec 16
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
