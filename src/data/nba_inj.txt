@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 03:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 03:30Z
 #Atlanta Hawks
 CJ McCollum|G|Out|calf strain|Dec 26
 Jalen Johnson|F|Out|ankle sprain|Dec 26
