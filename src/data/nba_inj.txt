@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-15 23:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 00:13Z
 #Atlanta Hawks
 CJ McCollum|G|Out|calf strain|Dec 26
 Jalen Johnson|F|Out|ankle sprain|Dec 26
@@ -9,6 +9,7 @@ Henri Veesaar|C|Out|knee|Jul 1
 Payton Pritchard|G|Day-To-Day|personal|Dec 16
 Derrick White|G|Day-To-Day|rest|Dec 16
 #Brooklyn Nets
+Day'Ron Sharpe|C|Day-To-Day|knee soreness|Dec 16
 Moritz Wagner|C|Out|knee soreness|Dec 18
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -40,7 +41,6 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
-Fred VanVleet|G|Day-To-Day|rest|Dec 16
 Alperen Sengun|C|Day-To-Day|illness|Dec 16
 #Indiana Pacers
 Johnny Furphy|G|Out|knee|Dec 17
@@ -52,11 +52,11 @@ Yanic Konan Niederhauser|C|Out|toe soreness|Dec 18
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Bronny James|G|Day-To-Day|illness|Dec 16
+Bronny James|G|Out|illness|Dec 18
 Luka Doncic|G|Day-To-Day|calf bruise|Dec 16
 #Memphis Grizzlies
+Karim Lopez|F|Out|hamstring strain|Dec 21
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 15
-Karim Lopez|F|Day-To-Day|hamstring strain|Dec 16
 Ty Jerome|G|Out|hamstring strain|Jan 3
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
@@ -70,13 +70,13 @@ Kyle Kuzma|F|Day-To-Day|groin soreness|Dec 16
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 16
-Joan Beringer|F|Day-To-Day|knee sprain|Dec 16
 Jaylen Clark|G|Out|hamstring strain|Dec 16
+Joan Beringer|F|Day-To-Day|knee sprain|Dec 16
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
+Karlo Matkovic|F|Out|achilles soreness|Dec 18
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 18
-Karlo Matkovic|F|Out|achilles soreness|Dec 16
 #New York Knicks
 Mohamed Diawara|F|Out|calf strain|Dec 18
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 21
@@ -113,7 +113,7 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Keegan Murray|F|Day-To-Day|ankle|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Dylan Harper|G|Day-To-Day|ankle soreness|Dec 15
+Dylan Harper|G|Out|ankle soreness|Dec 16
 Luke Kornet|C|Out|personal|Dec 16
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
