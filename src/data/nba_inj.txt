@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 13:40Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-16 15:39Z
 #Atlanta Hawks
 CJ McCollum|G|Out|calf strain|Dec 26
 Jalen Johnson|F|Out|ankle sprain|Dec 26
@@ -35,6 +35,7 @@ Jalen Duren|C|Out|ankle sprain|Dec 16
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
+Stephen Curry|G|Day-To-Day|elbow inflammation|Dec 16
 Draymond Green|F|Day-To-Day|shoulder|Dec 16
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
@@ -55,7 +56,7 @@ Bronny James|G|Out|illness|Dec 18
 Luka Doncic|G|Day-To-Day|calf bruise|Dec 16
 #Memphis Grizzlies
 Karim Lopez|F|Out|hamstring strain|Dec 21
-Lawson Lovering|C|Day-To-Day|toe sprain|Dec 15
+Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
@@ -63,6 +64,7 @@ Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
 Nikola Jovic|F|Day-To-Day|elbow soreness|Dec 16
 #Milwaukee Bucks
+Kasparas Jakucionis|G|Out|not injury related|Dec 18
 Nate Ament|F|Day-To-Day|back spasms|Dec 16
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 18
 Kyle Kuzma|F|Day-To-Day|groin soreness|Dec 16
@@ -111,8 +113,8 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Keegan Murray|F|Day-To-Day|ankle|Dec 16
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Dylan Harper|G|Out|ankle soreness|Dec 16
-Luke Kornet|C|Out|personal|Dec 16
+Luke Kornet|C|Day-To-Day|personal|Dec 16
+Dylan Harper|G|Day-To-Day|ankle soreness|Dec 16
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1

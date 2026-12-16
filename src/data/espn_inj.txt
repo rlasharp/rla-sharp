@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-16 13:41Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-16 15:39Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Cody Simon|LB|Questionable|Shoulder|Dec 20
@@ -210,11 +210,11 @@ Nehemiah Pritchett|CB|Questionable|Hamstring|Dec 19
 Anthony Bradford|G|IR|Knee|Feb 15
 Jadarian Price|RB|IR|Knee - ACL|Feb 15
 #TB
+Bucky Irving|RB|Questionable|Ankle|Dec 20
 Antoine Winfield Jr.|S|Questionable|Ankle|Dec 20
 Justin Skule|OT|Questionable|Calf|Dec 20
 Chris Godwin Jr.|WR|Questionable|Shoulder|Dec 20
 Alex Anzalone|LB|Questionable|Undisclosed|Dec 20
-Kenny Gainwell|RB|IR|Shoulder|Jan 3
 #TEN
 Truman Jones|DE|Questionable|Hamstring|Dec 20
 Dorian Mausi|LB|Questionable|Illness|Dec 20
