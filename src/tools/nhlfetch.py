@@ -276,6 +276,18 @@ try:
                         "fo": round((x.get("faceoffWinPct") or 0) * 100, 1) if x.get("faceoffWinPct") is not None else None})
 except Exception as e:
     log("team summary failed", e)
+# NHL stats API down or incomplete: keep each team's last published PP% / PK% / shots / faceoffs instead of leaving holes
+miss = [a for a, t in TEAM.items() if t.get("sf") is None]
+if miss:
+    try:
+        with open(os.path.join(ROOT, "src", "nhl_data.js")) as f: m = re.search(r"NHL_TEAM=", s := f.read())
+        prev = json.JSONDecoder().raw_decode(s, m.end())[0]; kept = 0
+        for a in miss:
+            o = {k: (prev.get(a) or {}).get(k) for k in ("pp", "pk", "sf", "sa", "fo")}
+            if o["sf"] is not None: TEAM[a].update(o); kept += 1
+        log(f"team summary: kept last good numbers for {kept}/{len(miss)} teams")
+    except Exception as e:
+        log("team summary: no previous numbers", e)
 # league ranks (1 = best) for the comparison table
 def rank(key, high_good=True):
     v = [(a, t[key]) for a, t in TEAM.items() if t.get(key) is not None]
