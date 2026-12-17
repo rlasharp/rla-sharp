@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-17 06:34Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-17 14:00Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Bam Knight|RB|Questionable|Back|Dec 20
@@ -120,11 +120,11 @@ Seth McGowan|RB|Questionable|Hamstring|Dec 20
 Alec Pierce|WR|IR|Heel|Jan 3
 Micheal Clemons|DE|IR|Toe|Dec 20
 #JAX
+Parker Washington|WR|Questionable|Shoulder - AC Joint|Dec 20
 Bhayshul Tuten|RB|Questionable|Ankle|Dec 20
 Antonio Johnson|S|Questionable|Shoulder|Dec 20
 Dennis Gardeck|LB|Questionable|Neck|Dec 20
 Trevor Lawrence|QB|Questionable|Concussion|Dec 20
-Parker Washington|WR|Questionable|Shoulder - AC Joint|Dec 20
 Jalen McLeod|LB|Questionable|Concussion|Dec 20
 #KC
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
