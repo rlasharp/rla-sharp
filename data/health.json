@@ -1,19 +1,19 @@
 {
  "auto": {
-  "at": "2026-12-17T19:16:55+00:00",
+  "at": "2026-12-17T19:30:37+00:00",
   "ok": true,
-  "summary": "socmgr: 6 new headlines, 23 clubs with manager news\nsoccer: 167 upcoming matches (70 with odds, 167 with estimates, 151 with weather, 74 with referee), 24847 player props, 6077 players\ntrack: nba 2026-12-17: snapshot 1 props, 3 games; nhl 2026-12-17: locked 1 plays \u00b7 graded: NHL plays 23-25, best props NBA 117-130 NFL 58-93 NHL 99-88\nSite check OK \u2014 published (2026-12-17T19:16:19Z)\n"
+  "summary": "unmatched names: []\nNo plays qualify yet for 2026-12-17 \u2014 not locking.\nNBA data: teams 30, results 396 (through 2026-12-16), players 499, slate 3, lines 3, props 383, inj teams 30, prev-season players 82, play log 48, adv 448, qtr games 396, h2h 2/2/2\nnfl-update: 16 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 12 with a forecast\nnflrefs: 208 games (0 new), 21 referees, 0 of this week's crews posted\n240 players, 32 teams\nnfl-inj: 240 players\nnfl-qtr: 208 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 8 games today, 8 tomorrow, 32 teams, 712 skaters, 69 goalies, 889 props, 542 finals, 50 requests\nsocmgr: 6 new headlines, 23 clubs with manager news\nsoccer: 167 upcoming matches (70 with odds, 167 with estimates, 151 with weather, 74 with referee), 24847 player props, 6077 players\nUFC: 104 fighters, 993 past fights, 76 requests\ncfb: 0 players with logs, 17 focus games, 551 requests\ncbb: 2701 players with logs, 147 focus games, 538 requests\nFutures: nba: 15 futures markets, 343 prices nhl: 1 futures markets, 85 prices nfl: 21 futures markets, 227 prices \ntrack: nba 2026-12-17: snapshot 2 props, 3 games; nhl 2026-12-17: locked 1 plays \u00b7 graded: NHL plays 23-25, best props NBA 117-130 NFL 58-93 NHL 99-88\nSite check OK \u2014 published (2026-12-17T19:28:23Z)\n"
  },
  "site": {
-  "at": "2026-12-17T14:07:22+00:00",
-  "ok": true,
-  "issue": ""
+  "at": "2026-12-17T19:30:37+00:00",
+  "ok": false,
+  "issue": "site is stale: GitHub Pages has not deployed the last update (59 min old)"
  },
  "nhl": {
-  "at": "2026-12-17T19:16:55+00:00",
+  "at": "2026-12-17T19:30:37+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Thu Dec 17 9:02 AM ET",
+  "gen": "Thu Dec 17 2:22 PM ET",
   "odds_at": "2026-12-17T18:19:50+00:00",
   "backfill": "1312/1312"
  },
@@ -6273,11 +6273,11 @@
    "published": true
   },
   {
-   "at": "2026-12-17T19:16:55+00:00",
-   "what": "soc",
+   "at": "2026-12-17T19:30:37+00:00",
+   "what": "all",
    "ok": true,
-   "site_ok": true,
-   "site_issue": "",
+   "site_ok": false,
+   "site_issue": "site is stale: GitHub Pages has not deployed the last update (59 min old)",
    "fails": [],
    "check_failed": false,
    "published": true
