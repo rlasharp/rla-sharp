@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 02:08Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
@@ -40,6 +40,7 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Indiana Pacers
+Tyrese Haliburton|G|Day-To-Day|leg soreness|Dec 17
 Johnny Furphy|G|Out|knee|Dec 17
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
@@ -65,8 +66,8 @@ Kasparas Jakucionis|G|Out|not injury related|Dec 18
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 18
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Bones Hyland|G|Out|lower leg|Dec 18
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 18
-Bones Hyland|G|Day-To-Day|lower leg|Dec 16
 Joan Beringer|F|Out|knee sprain|Dec 25
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
@@ -79,6 +80,7 @@ Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 23
 Mohamed Diawara|F|Out|calf strain|Dec 18
 Miles McBride|G|Out|groin|Dec 18
 #Oklahoma City Thunder
+Alex Caruso|G|Day-To-Day|ankle|Dec 16
 Isaiah Hartenstein|C|Out|back spasms|Dec 18
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
