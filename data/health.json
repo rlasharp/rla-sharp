@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-16T23:22:43+00:00",
+  "at": "2026-12-17T00:16:10+00:00",
   "ok": true,
-  "summary": "total, unmatched names: []\nNo plays qualify yet for 2026-12-16 \u2014 not locking.\nNBA data: teams 30, results 383 (through 2026-12-15), players 498, slate 13, lines 13, props 1697, inj teams 30, prev-season players 369, play log 48, adv 447, qtr games 383, h2h 3/2/2/2/4/3/2/2/2/2/3/2/3\nnfl-update: 16 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 12 with a forecast\nnflrefs: 208 games (0 new), 21 referees, 0 of this week's crews posted\n221 players, 32 teams\nnfl-inj: 221 players\nnfl-qtr: 208 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 4 games today, 8 tomorrow, 32 teams, 688 skaters, 69 goalies, 951 props, 538 finals, 42 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 152 upcoming matches (57 with odds, 152 with estimates, 139 with weather, 58 with referee), 17758 player props, 6077 players\nUFC: 104 fighters, 993 past fights, 67 requests\ncfb: 0 players with logs, 16 focus games, 547 requests\ncbb: 1972 players with logs, 106 focus games, 508 requests\nFutures: nba: 16 futures markets, 348 prices nhl: 1 futures markets, 85 prices nfl: 21 futures markets, 227 prices \ntrack: nba 2026-12-16: snapshot 8 props, 13 games \u00b7 graded: NHL plays 23-24, best props NBA 113-127 NFL 58-93 NHL 97-88\nSite check OK \u2014 published (2026-12-16T23:20:31Z)\n"
+  "summary": "NBA finals from ESPN: 54 games kept (0 new), 1181 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 13 games, 70 confirmed / 60 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 383 games cached\nNBA refs: 13 crews posted today\nliveprops: 1765 feed lines merged (0 skipped from other days), 1697 total, unmatched names: []\nFirst game of 2026-12-16 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 383 (through 2026-12-15), players 498, slate 13, lines 13, props 1697, inj teams 30, prev-season players 369, play log 48, adv 447, qtr games 383, h2h 3/2/2/2/4/3/2/2/2/2/3/2/3\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 4 games today, 8 tomorrow, 32 teams, 688 skaters, 69 goalies, 951 props, 538 finals, 42 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 23-24, best props NBA 113-127 NFL 58-93 NHL 97-88\nSite check OK \u2014 published (2026-12-17T00:15:33Z)\n"
  },
  "site": {
   "at": "2026-12-16T23:22:43+00:00",
@@ -10,36 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-16T23:22:43+00:00",
+  "at": "2026-12-17T00:16:10+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Wed Dec 16 6:17 PM ET",
+  "gen": "Wed Dec 16 7:15 PM ET",
   "odds_at": "2026-12-16T23:00:06+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-18T19:47:03+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "\u2014 kept old",
-    "nhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-18T21:37:35+00:00",
    "what": "all",
@@ -6285,6 +6263,16 @@
   {
    "at": "2026-12-16T23:22:43+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-17T00:16:10+00:00",
+   "what": "nba,nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
