@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 06:34Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 13:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
@@ -19,6 +19,7 @@ Caleb Wilson|F|Out|hand|Jan 2
 #Cleveland Cavaliers
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
+Kyrie Irving|G|Day-To-Day|knee soreness|Dec 17
 P.J. Washington|F|Out|finger sprain|Dec 26
 Tobi Lawal|F|Out|ankle sprain|Dec 17
 Jett Howard|G|Out|knee|Dec 17
