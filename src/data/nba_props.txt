@@ -1,7 +1,7 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2026-12-17
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-17T03:10:26+00:00 + covers.com/FanDuel pulls.
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-17T05:39:07+00:00 + covers.com/FanDuel pulls.
 Aaron Gordon|3pm|0.5|-195|140|Fanatics
 Aaron Gordon|pts|9.5|-125|-105|Fanatics
 Aaron Gordon|reb|5.5|110|-150|Fanatics
