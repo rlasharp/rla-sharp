@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-17T13:57:18+00:00",
-  "ok": false,
-  "summary": " other days), 344 total, unmatched names: []\nFirst tip is 610 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 396 (through 2026-12-16), players 499, slate 3, lines 3, props 344, inj teams 29, prev-season players 82, play log 48, adv 448, qtr games 396, h2h 2/2/2\nnfl-update: 16 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 12 with a forecast\nnflrefs: 208 games (0 new), 21 referees, 0 of this week's crews posted\n239 players, 32 teams\nnfl-inj: 239 players\nnfl-qtr: 208 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 8 games today, 8 tomorrow, 32 teams, 713 skaters, 69 goalies, 676 props, 542 finals, 50 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 155 upcoming matches (62 with odds, 155 with estimates, 140 with weather, 59 with referee), 20868 player props, 6077 players\nUFC: 104 fighters, 993 past fights, 67 requests\ncfb: 0 players with logs, 17 focus games, 551 requests\ncbb: 2701 players with logs, 148 focus games, 538 requests\nFutures: nba: 16 futures markets, 348 prices nhl: 1 futures markets, 78 prices nfl: 21 futures markets, 227 prices \ntrack: nba 2026-12-17: snapshot 2 props, 3 games \u00b7 graded: NHL plays 23-25, best props NBA 117-130 NFL 58-93 NHL 99-88\nSITE CHECK FAILED \u2014 live site left unchanged\n"
+  "at": "2026-12-17T14:07:22+00:00",
+  "ok": true,
+  "summary": "mes: []\nFirst tip is 600 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 396 (through 2026-12-16), players 499, slate 3, lines 3, props 344, inj teams 29, prev-season players 82, play log 48, adv 448, qtr games 396, h2h 2/2/2\nnfl-update: 16 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 12 with a forecast\nnflrefs: 208 games (0 new), 21 referees, 0 of this week's crews posted\n239 players, 32 teams\nnfl-inj: 239 players\nnfl-qtr: 208 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 8 games today, 8 tomorrow, 32 teams, 713 skaters, 69 goalies, 676 props, 542 finals, 50 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 157 upcoming matches (62 with odds, 157 with estimates, 140 with weather, 59 with referee), 20868 player props, 6077 players\nUFC: 104 fighters, 993 past fights, 67 requests\ncfb: 0 players with logs, 17 focus games, 551 requests\ncbb: 2701 players with logs, 148 focus games, 538 requests\nFutures: nba: 16 futures markets, 348 prices nhl: 9 futures markets, 203 prices nfl: 21 futures markets, 227 prices \ntrack: nba 2026-12-17: snapshot 2 props, 3 games; soc 2026-12-17: locked 3 plays \u00b7 graded: NHL plays 23-25, best props NBA 117-130 NFL 58-93 NHL 99-88\nSite check OK \u2014 published (2026-12-17T14:05:10Z)\n"
  },
  "site": {
-  "at": "2026-12-17T13:57:18+00:00",
+  "at": "2026-12-17T14:07:22+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-17T13:57:18+00:00",
+  "at": "2026-12-17T14:07:22+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Thu Dec 17 1:34 AM ET",
+  "gen": "Thu Dec 17 9:02 AM ET",
   "odds_at": "2026-12-17T13:38:39+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-19T03:36:54+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-19T04:26:49+00:00",
    "what": "nba,nhl",
@@ -6281,6 +6271,16 @@
    ],
    "check_failed": true,
    "published": false
+  },
+  {
+   "at": "2026-12-17T14:07:22+00:00",
+   "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
   }
  ]
 }
