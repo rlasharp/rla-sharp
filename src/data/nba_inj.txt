@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 06:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 06:34Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26

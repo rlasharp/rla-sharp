@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-17 06:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-17 06:34Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Bam Knight|RB|Questionable|Back|Dec 20
