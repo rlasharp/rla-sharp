@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 00:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-17 01:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
@@ -6,6 +6,7 @@ Jalen Johnson|F|Out|ankle sprain|Dec 26
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
+Payton Pritchard|G|Out|personal|Dec 18
 Paul George|F|Out|knee|Dec 18
 Derrick White|G|Out|rest|Dec 18
 #Brooklyn Nets
@@ -38,8 +39,6 @@ Stephen Curry|G|Out|elbow inflammation|Dec 18
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
-#Houston Rockets
-Alperen Sengun|C|Day-To-Day|illness|Dec 16
 #Indiana Pacers
 Johnny Furphy|G|Out|knee|Dec 17
 Quenton Jackson|G|Out|foot fracture|Mar 2
@@ -49,8 +48,8 @@ Yanic Konan Niederhauser|C|Out|toe soreness|Dec 18
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
+Cameron Carr|G|Out|illness|Dec 18
 Bronny James|G|Out|illness|Dec 18
-Luka Doncic|G|Day-To-Day|calf bruise|Dec 16
 #Memphis Grizzlies
 Quinten Post|C|Out|ankle|Dec 18
 Karim Lopez|F|Out|hamstring strain|Dec 21
@@ -60,8 +59,8 @@ Cameron Boozer|F|Out|ankle sprain|Dec 21
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
+Kyle Kuzma|F|Out|groin soreness|Dec 18
 Nate Ament|F|Out|back spasms|Dec 18
-Kyle Kuzma|F|Day-To-Day|groin soreness|Dec 16
 Kasparas Jakucionis|G|Out|not injury related|Dec 18
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 18
 Myles Turner|C|Out|knee sprain|Jan 12
@@ -69,7 +68,6 @@ Myles Turner|C|Out|knee sprain|Jan 12
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 18
 Bones Hyland|G|Day-To-Day|lower leg|Dec 16
 Joan Beringer|F|Out|knee sprain|Dec 25
-Jaylen Clark|G|Out|hamstring strain|Dec 16
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
@@ -81,7 +79,7 @@ Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 23
 Mohamed Diawara|F|Out|calf strain|Dec 18
 Miles McBride|G|Out|groin|Dec 18
 #Oklahoma City Thunder
-Isaiah Hartenstein|C|Day-To-Day|back spasms|Dec 16
+Isaiah Hartenstein|C|Out|back spasms|Dec 18
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
