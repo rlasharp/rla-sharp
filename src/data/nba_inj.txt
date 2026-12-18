@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 01:19Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 03:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
@@ -12,7 +12,7 @@ Payton Pritchard|G|Out|personal|Dec 18
 Moritz Wagner|C|Out|knee soreness|Dec 18
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Coby White|G|Out|calf|Dec 18
+Coby White|G|Out|calf|Dec 19
 Kon Knueppel|G|Out|hamstring strain|Dec 21
 #Chicago Bulls
 Noa Essengue|F|Day-To-Day|neck|Dec 18
