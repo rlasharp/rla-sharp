@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-17 23:53Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-18 00:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Wydett Williams Jr.|S|Questionable|Knee|Dec 20
@@ -150,13 +150,15 @@ Jalen Nailor|WR|Questionable|Knee|Dec 20
 Darrell Luter Jr.|CB|Questionable|Hamstring|Dec 20
 Spencer Burford|G|Questionable|Concussion|Dec 20
 #LAC
-Derwin James Jr.|S|Questionable|Hamstring|Dec 17
-Tre' Harris|WR|Questionable|Back|Dec 17
-Daiyan Henley|LB|Out|Knee|Dec 27
+Tre' Harris|WR|Out|Back|Dec 27
 Kimani Vidal|RB|Out|Knee - MCL|Dec 27
+Isas Waxter|CB|Out|Coach's Decision|Dec 27
+Kyu Blu Kelly|CB|Out|Coach's Decision|Dec 27
+Alex Harkey|G|Out|Coach's Decision|Dec 27
+Jake Browning|QB|Out|Coach's Decision|Dec 27
+Daiyan Henley|LB|Out|Knee|Dec 27
 Rashawn Slater|OT|IR|Ankle|Dec 27
 Denzel Perryman|LB|IR|Undisclosed|Feb 15
-Travis Burke|OT|Questionable|Shoulder|Dec 17
 #LAR
 Warren McClendon Jr.|OT|IR|Triceps|Feb 15
 Josh Wallace|CB|Questionable|Hamstring|Dec 20
@@ -240,11 +242,12 @@ Jack Sawyer|LB|Questionable|Knee|Dec 20
 Sean Murphy-Bunting|CB|Questionable|Quadriceps|Dec 20
 Donte Kent|CB|Out|Knee - ACL|Dec 20
 #SF
-Dominick Puni|G|Questionable|Knee|Dec 17
-Dre Greenlaw|LB|Questionable|Neck|Dec 17
+Brandin Cooks|WR|Out|Coach's Decision|Dec 27
+Kurtis Rourke|QB|Out|Coach's Decision|Dec 27
+Khalid Kareem|DE|Out|Coach's Decision|Dec 27
+Jacob Cowing|WR|Out|Coach's Decision|Dec 27
+Enrique Cruz Jr.|OT|Out|Coach's Decision|Dec 27
 Deommodore Lenoir|CB|Out|Knee - MCL|Dec 27
-Deebo Samuel Sr.|WR|Questionable|Shoulder|Dec 17
-Mike Evans|WR|Questionable|Achilles|Dec 17
 De'Zhaun Stribling|WR|IR|Ankle|Dec 27
 #SEA
 Nehemiah Pritchett|CB|Out|Hamstring|Dec 25
