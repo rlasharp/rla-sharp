@@ -7,9 +7,9 @@
 const MARKET_ASOF="Fri Dec 18, 12 AM ET";
 const MOVE={
  1:{open:{sp:-4.5,tot:49.5},now:{sp:9.5,tot:50.5,ml:[-537,407]}},
- 2:{open:{sp:4.5,tot:48.5},now:{sp:11.5,tot:38.5,ml:[-650,473]}},
+ 2:{open:{sp:4.5,tot:48.5},now:{sp:11.5,tot:38.5,ml:[-650,474]}},
  3:{open:{sp:-3.5,tot:41.5},now:{sp:-3,tot:56.5,ml:[135,-160]}},
- 4:{open:{sp:1.5,tot:52.5},now:{sp:-13.5,tot:42.5,ml:[593,-860]}},
+ 4:{open:{sp:1.5,tot:52.5},now:{sp:-13.5,tot:42.5,ml:[600,-880]}},
  5:{open:{sp:3,tot:42.5},now:{sp:1.5,tot:48.5,ml:[-116,-101]}},
  6:{open:{sp:6.5,tot:47.5},now:{sp:-3,tot:41.5,ml:[128,-151]}},
  7:{open:{sp:4.5,tot:50.5},now:{sp:-2.5,tot:39.5,ml:[116,-137]}},
