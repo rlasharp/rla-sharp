@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-18T03:17:30+00:00",
+  "at": "2026-12-18T04:15:11+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 62 games kept (2 new), 1369 player lines\nnbaespn: 2 game(s) filled from ESPN box scores (hoopR doesn't have them yet): POR@IND, DAL@PHI\nNBA injuries refreshed\nnbalineups: 3 games, 30 confirmed / 0 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 12 upcoming games with lines\nNBA refs: 0 summaries checked, 396 games cached\nNBA refs: 2 crews posted today\nlive feed is not from 2026-12-17 - nothing merged\nFirst game of 2026-12-17 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 398 (through 2026-12-17), players 499, slate 3, lines 3, props 415, inj teams 30, prev-season players 82, play log 48, adv 448, qtr games 396, h2h 2/2/2\nnhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 8 games today, 8 tomorrow, 32 teams, 713 skaters, 69 goalies, 506 props, 548 finals, 68 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 23-26, best props NBA 117-131 NFL 58-93 NHL 102-89\nSite check OK \u2014 published (2026-12-18T03:16:56Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 735 players, 0 ESPN requests this run\nNHL data: 8 games today, 8 tomorrow, 32 teams, 714 skaters, 69 goalies, 506 props, 549 finals, 53 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 23-26, best props NBA 117-131 NFL 58-93 NHL 103-90\nSite check OK \u2014 published (2026-12-18T04:14:34Z)\n"
  },
  "site": {
   "at": "2026-12-17T23:59:39+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-18T03:17:30+00:00",
+  "at": "2026-12-18T04:15:11+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Thu Dec 17 10:16 PM ET",
+  "gen": "Thu Dec 17 11:14 PM ET",
   "odds_at": "2026-12-18T02:47:49+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-19T17:42:18+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-19T18:19:50+00:00",
    "what": "nba",
@@ -6275,6 +6265,16 @@
   {
    "at": "2026-12-18T03:17:30+00:00",
    "what": "nba,nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-18T04:15:11+00:00",
+   "what": "nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
