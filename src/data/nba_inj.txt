@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 14:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 17:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Day-To-Day|achilles tendinitis|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -10,7 +10,7 @@ Henri Veesaar|C|Out|knee|Jul 1
 Baylor Scheierman|G|Day-To-Day|rest|Dec 18
 Payton Pritchard|G|Out|personal|Dec 18
 #Brooklyn Nets
-Moritz Wagner|C|Out|knee soreness|Dec 18
+Egor Demin|G|Day-To-Day|illness|Dec 18
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Coby White|G|Out|calf|Dec 19
@@ -88,9 +88,9 @@ Karlo Matkovic|F|Out|achilles soreness|Dec 26
 Bryce McGowens|G|Day-To-Day|illness|Dec 18
 AJ Johnson|G|Day-To-Day|knee soreness|Dec 20
 #New York Knicks
-Mohamed Diawara|F|Day-To-Day|calf strain|Dec 18
+Mohamed Diawara|F|Out|calf strain|Dec 21
+Miles McBride|G|Out|groin|Dec 21
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 23
-Miles McBride|G|Out|groin|Dec 18
 #Oklahoma City Thunder
 Alex Caruso|G|Out|ankle sprain|Dec 20
 Jalen Williams|G|Out|leg fracture|Mar 2
@@ -107,7 +107,7 @@ Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 Jabari Walker|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Luke Kennard|G|Out|back sprain|Dec 20
+Luke Kennard|G|Out|back sprain|Dec 18
 Koa Peat|F|Out|ankle soreness|Dec 20
 Collin Gillespie|G|Out|ankle sprain|Dec 20
 Mark Williams|C|Out|shoulder surgery|Feb 3
