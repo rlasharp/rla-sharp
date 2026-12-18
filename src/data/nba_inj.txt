@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 13:20Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 14:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Day-To-Day|achilles tendinitis|Dec 19
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
