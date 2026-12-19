@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-19T06:21:52+00:00",
+  "at": "2026-12-19T11:15:20+00:00",
   "ok": true,
-  "summary": "ys), 69 total, unmatched names: []\nFirst tip is 1005 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 411 (through 2026-12-18), players 499, slate 4, lines 4, props 69, inj teams 31, prev-season players 112, play log 48, adv 450, qtr games 399, h2h 2/4/2/3\nnfl-update: 15 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 11 with a forecast\nnflrefs: 209 games (0 new), 21 referees, 0 of this week's crews posted\n195 players, 32 teams\nnfl-inj: 195 players\nnfl-qtr: 209 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 741 players, 9 ESPN requests this run\nNHL data: 9 games today, 9 tomorrow, 32 teams, 714 skaters, 69 goalies, 532 props, 558 finals, 54 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 168 upcoming matches (60 with odds, 168 with estimates, 150 with weather, 58 with referee), 24612 player props, 6094 players\nUFC: 110 fighters, 1048 past fights, 72 requests\ncfb: 0 players with logs, 19 focus games, 555 requests\ncbb: 3097 players with logs, 191 focus games, 594 requests\nFutures: nba: 11 futures markets, 156 prices nhl: 1 futures markets, 78 prices nfl: 21 futures markets, 229 prices \ntrack: nba 2026-12-19: snapshot 0 props, 4 games \u00b7 graded: NHL plays 24-26, best props NBA 123-134 NFL 61-100 NHL 105-90\nSite check OK \u2014 published (2026-12-19T06:19:39Z)\n"
+  "summary": "socmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 168 upcoming matches (60 with odds, 168 with estimates, 150 with weather, 58 with referee), 36295 player props, 6094 players\ntrack: nba 2026-12-19: snapshot 0 props, 4 games; nhl 2026-12-19: locked 1 plays; soc 2026-12-19: locked 3 plays \u00b7 graded: NHL plays 24-26, best props NBA 123-134 NFL 61-100 NHL 105-90\nSite check OK \u2014 published (2026-12-19T11:14:46Z)\n"
  },
  "site": {
   "at": "2026-12-19T06:21:52+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-19T06:21:52+00:00",
+  "at": "2026-12-19T11:15:20+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sat Dec 19 1:16 AM ET",
-  "odds_at": "2026-12-19T04:56:50+00:00",
+  "odds_at": "2026-12-19T09:58:34+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-20T15:39:42+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-20T17:00:53+00:00",
    "what": "nba",
@@ -6275,6 +6265,16 @@
   {
    "at": "2026-12-19T06:21:52+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-19T11:15:20+00:00",
+   "what": "soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
