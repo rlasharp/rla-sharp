@@ -48,3 +48,4 @@
 2026-11-27|Isaiah Joe|ra|u|5.5|-130|Unibet|DET|MIL
 2026-11-27|Ayo Dosunmu|ast|u|5.5|-140|DraftKings|MIN|MEM
 2026-12-02|Adem Bona|reb|u|6.5|-130|FanDuel|PHI|DEN
+2026-12-19|Grant Williams|reb|u|4.5|-156|DraftKings|CHA|POR
