@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-19T15:29:33+00:00",
-  "ok": false,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 741 players, 0 ESPN requests this run\nNHL data: 9 games today, 9 tomorrow, 32 teams, 714 skaters, 69 goalies, 737 props, 558 finals, 51 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 161 upcoming matches (53 with odds, 161 with estimates, 150 with weather, 51 with referee), 31395 player props, 6097 players\ntrack: nba 2026-12-19: snapshot 0 props, 4 games \u00b7 graded: NHL plays 24-26, best props NBA 123-134 NFL 61-100 NHL 105-90\nSITE CHECK FAILED \u2014 live site left unchanged\n"
+  "at": "2026-12-19T16:17:32+00:00",
+  "ok": true,
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 741 players, 0 ESPN requests this run\nNHL data: 9 games today, 9 tomorrow, 32 teams, 712 skaters, 69 goalies, 858 props, 558 finals, 51 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 160 upcoming matches (37 with odds, 160 with estimates, 152 with weather, 46 with referee), 22804 player props, 6097 players\ntrack: nba 2026-12-19: snapshot 0 props, 4 games \u00b7 graded: NHL plays 24-26, best props NBA 123-134 NFL 61-100 NHL 105-90\nSite check OK \u2014 published (2026-12-19T16:16:57Z)\n"
  },
  "site": {
   "at": "2026-12-19T12:52:57+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-19T15:29:33+00:00",
+  "at": "2026-12-19T16:17:32+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 19 7:48 AM ET",
-  "odds_at": "2026-12-19T09:58:34+00:00",
+  "gen": "Sat Dec 19 11:15 AM ET",
+  "odds_at": "2026-12-19T15:29:54+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-20T22:49:41+00:00",
-   "what": "nba,soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-20T23:31:43+00:00",
    "what": "all",
@@ -6273,6 +6263,16 @@
    ],
    "check_failed": true,
    "published": false
+  },
+  {
+   "at": "2026-12-19T16:17:32+00:00",
+   "what": "nhl,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
   }
  ]
 }
