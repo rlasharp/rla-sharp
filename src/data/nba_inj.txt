@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-18 23:54Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-19 00:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Dec 20
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -15,7 +15,7 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 Coby White|G|Out|calf|Dec 19
 Kon Knueppel|G|Out|hamstring strain|Dec 21
 #Chicago Bulls
-Noa Essengue|F|Day-To-Day|neck|Dec 18
+Noa Essengue|F|Out|neck|Dec 19
 Caleb Wilson|F|Out|hand|Jan 2
 #Cleveland Cavaliers
 Nae'Qwan Tomlin|F|Out|back|Jan 6
@@ -34,7 +34,7 @@ Spencer Jones|F|Out|thumb sprain|Dec 23
 #Detroit Pistons
 Javonte Green|G|Out|groin strain|Dec 20
 Paul Reed|F|Out|ankle sprain|Dec 20
-Isaiah Joe|G|Day-To-Day|illness|Dec 18
+Isaiah Joe|G|Day-To-Day|undisclosed|
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
@@ -44,7 +44,7 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
-Steven Adams|C|Day-To-Day|back|Dec 20
+Steven Adams|C|Out|back|Dec 20
 #Indiana Pacers
 Tyrese Haliburton|G|Out|leg soreness|Jan 2
 Johnny Furphy|G|Out|knee|Dec 20
@@ -72,7 +72,7 @@ Andrew Wiggins|F|Out|personal|Dec 20
 #Milwaukee Bucks
 Nate Ament|F|Out|back spasms|Dec 20
 Caris LeVert|G|Day-To-Day|knee|Dec 18
-Tyler Herro|G|Day-To-Day|foot soreness|Dec 18
+Tyler Herro|G|Day-To-Day|foot soreness|Dec 20
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 20
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
