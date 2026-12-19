@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-19T22:17:24+00:00",
+  "at": "2026-12-19T22:27:21+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 69 games kept (0 new), 1502 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 4 games, 0 confirmed / 40 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 411 games cached\nNBA refs: 3 crews posted today\nliveprops: 540 feed lines merged (0 skipped from other days), 509 total, unmatched names: []\nNBA data: teams 30, results 411 (through 2026-12-18), players 499, slate 4, lines 4, props 509, inj teams 31, prev-season players 112, play log 49, adv 450, qtr games 411, h2h 2/4/2/3\nnhllines: 32/32 teams\nNHL PP time: 741 players, 0 ESPN requests this run\nNHL data: 9 games today, 9 tomorrow, 32 teams, 712 skaters, 69 goalies, 916 props, 560 finals, 51 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 138 upcoming matches (29 with odds, 138 with estimates, 136 with weather, 31 with referee), 16396 player props, 6102 players\ntrack: nba 2026-12-19: snapshot 2 props, 4 games \u00b7 graded: NHL plays 24-26, best props NBA 123-134 NFL 61-100 NHL 105-90\nSite check OK \u2014 published (2026-12-19T22:16:52Z)\n"
+  "summary": "NBA finals from ESPN: 69 games kept (0 new), 1502 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 4 games, 0 confirmed / 40 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 411 games cached\nNBA refs: 3 crews posted today\nliveprops: 540 feed lines merged (0 skipped from other days), 509 total, unmatched names: []\nNBA data: teams 30, results 411 (through 2026-12-18), players 499, slate 4, lines 4, props 509, inj teams 31, prev-season players 112, play log 49, adv 450, qtr games 411, h2h 2/4/2/3\nnhllines: 32/32 teams\nNHL PP time: 741 players, 0 ESPN requests this run\nNHL data: 9 games today, 9 tomorrow, 32 teams, 712 skaters, 69 goalies, 916 props, 560 finals, 51 requests\ntrack: nba 2026-12-19: snapshot 2 props, 4 games \u00b7 graded: NHL plays 24-26, best props NBA 123-134 NFL 61-100 NHL 105-90\nSite check OK \u2014 published (2026-12-19T22:26:46Z)\n"
  },
  "site": {
   "at": "2026-12-19T18:52:53+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-19T22:17:24+00:00",
+  "at": "2026-12-19T22:27:21+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Dec 19 5:14 PM ET",
+  "gen": "Sat Dec 19 5:26 PM ET",
   "odds_at": "2026-12-19T19:43:42+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-21T03:52:13+00:00",
-   "what": "nba",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-21T05:38:20+00:00",
    "what": "all",
@@ -6275,6 +6265,16 @@
   {
    "at": "2026-12-19T22:17:24+00:00",
    "what": "nba,nhl,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-19T22:27:21+00:00",
+   "what": "nba,nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
