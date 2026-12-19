@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-19T01:12:15+00:00",
+  "at": "2026-12-19T02:15:25+00:00",
   "ok": true,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 737 players, 0 ESPN requests this run\nNHL data: 8 games today, 9 tomorrow, 32 teams, 713 skaters, 69 goalies, 1381 props, 551 finals, 50 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 169 upcoming matches (61 with odds, 169 with estimates, 151 with weather, 57 with referee), 27384 player props, 6094 players\ntrack: no new snapshots \u00b7 graded: NHL plays 23-26, best props NBA 117-132 NFL 61-100 NHL 104-90\nSite check OK \u2014 published (2026-12-19T01:11:41Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 737 players, 0 ESPN requests this run\nNHL data: 8 games today, 9 tomorrow, 32 teams, 713 skaters, 69 goalies, 1381 props, 551 finals, 50 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 23-26, best props NBA 117-132 NFL 61-100 NHL 104-90\nSite check OK \u2014 published (2026-12-19T02:14:52Z)\n"
  },
  "site": {
   "at": "2026-12-19T00:00:31+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-19T01:12:15+00:00",
+  "at": "2026-12-19T02:15:25+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Fri Dec 18 8:09 PM ET",
+  "gen": "Fri Dec 18 9:14 PM ET",
   "odds_at": "2026-12-18T23:51:12+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-20T05:52:32+00:00",
-   "what": "nhl,soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-20T06:18:34+00:00",
    "what": "all",
@@ -6275,6 +6265,16 @@
   {
    "at": "2026-12-19T01:12:15+00:00",
    "what": "nhl,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-19T02:15:25+00:00",
+   "what": "nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
