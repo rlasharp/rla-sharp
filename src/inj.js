@@ -1,6 +1,6 @@
 /* ---------- Injuries: ESPN NFL injury report (espn.com/nfl/injuries + ESPN team injury pages) ----------
    Every player ESPN lists, incl. injured reserve / PUP / NFI. Regenerate with tools/injgen.py data/espn_inj.txt "<date>". */
-const INJ_ASOF="Fri Dec 18";
+const INJ_ASOF="Sat Dec 19";
 const INJ={
   ARI:[["Wydett Williams Jr.", "S", "Questionable", "Knee", "Dec 20"], ["Teagan Quitoriano", "TE", "Questionable", "Hamstring", "Dec 20"], ["Carson Beck", "QB", "Questionable", "Back", "Dec 20"], ["Jeremiyah Love", "RB", "IR", "Ankle", "Dec 20"]],
   ATL:[["Billy Bowman Jr.", "CB", "Out", "Hamstring", "Dec 27"], ["LaCale London", "DE", "Questionable", "Hip", "Dec 20"], ["DeMarcco Hellams", "S", "Questionable", "Foot", "Dec 20"], ["Brian Robinson Jr.", "RB", "IR", "Hamstring", "Dec 20"], ["Josh Woods", "LB", "Questionable", "Back", "Dec 20"]],
