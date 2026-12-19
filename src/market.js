@@ -4,21 +4,21 @@
          (WIN DAILY odds comparison — Week 9 page not posted yet on Nov 2; added when available). US books — availability varies; in Quebec the
          only provincially regulated sportsbook is Loto-Québec's Mise-o-jeu.
    PROP_MOVE: player-prop line moves where both the opening and current number were published. */
-const MARKET_ASOF="Sat Dec 19, 1 AM ET";
+const MARKET_ASOF="Sat Dec 19, 7 AM ET";
 const MOVE={
  1:{open:{sp:-4.5,tot:49.5},now:{sp:9.5,tot:50.5,ml:[-537,407]}},
- 2:{open:{sp:4.5,tot:48.5},now:{sp:11.5,tot:39.5,ml:[-720,518]}},
- 3:{open:{sp:-3.5,tot:41.5},now:{sp:-3,tot:56.5,ml:[145,-173]}},
+ 2:{open:{sp:4.5,tot:48.5},now:{sp:11.5,tot:39.5,ml:[-720,515]}},
+ 3:{open:{sp:-3.5,tot:41.5},now:{sp:-3,tot:55.5,ml:[145,-173]}},
  4:{open:{sp:1.5,tot:52.5},now:{sp:-14,tot:42.5,ml:[650,-980]}},
- 5:{open:{sp:3,tot:42.5},now:{sp:1.5,tot:48.5,ml:[-119,101]}},
+ 5:{open:{sp:3,tot:42.5},now:{sp:1.5,tot:48.5,ml:[-119,100]}},
  6:{open:{sp:6.5,tot:47.5},now:{sp:-3,tot:41.5,ml:[127,-150]}},
  7:{open:{sp:4.5,tot:50.5},now:{sp:-2.5,tot:39.5,ml:[118,-140]}},
- 8:{open:{sp:-5.5,tot:44.5},now:{sp:-6.5,tot:42.5,ml:[245,-302]}},
- 9:{open:{sp:-9.5,tot:41.5},now:{sp:-5.5,tot:41.5,ml:[211,-257]}},
- 10:{open:{sp:-1.5,tot:43.5},now:{sp:3.5,tot:55.5,ml:[-189,158]}},
- 11:{open:{sp:-8.5,tot:46.5},now:{sp:-3.5,tot:40.5,ml:[170,-203]}},
+ 8:{open:{sp:-5.5,tot:44.5},now:{sp:-6.5,tot:42.5,ml:[245,-301]}},
+ 9:{open:{sp:-9.5,tot:41.5},now:{sp:-5.5,tot:41.5,ml:[211,-256]}},
+ 10:{open:{sp:-1.5,tot:43.5},now:{sp:3.5,tot:55.5,ml:[-186,156]}},
+ 11:{open:{sp:-8.5,tot:46.5},now:{sp:-3.5,tot:40.5,ml:[171,-205]}},
  12:{open:{sp:-13.5,tot:45.5},now:{sp:5.5,tot:43.5,ml:[-246,203]}},
- 13:{open:{sp:-1.5,tot:46.5},now:{sp:7,tot:45.5,ml:[-306,248]}},
+ 13:{open:{sp:-1.5,tot:46.5},now:{sp:7,tot:45.5,ml:[-306,249]}},
  14:{open:{sp:-3.5,tot:48.5},now:{sp:-3.5,tot:51.5,ml:[172,-206]}},
  15:{open:{sp:3,tot:48.5},now:{sp:-4.5,tot:44.5,ml:[172,-206]}}};
 // [awayLine,price,book],[homeLine,price,book] · ml [price,book] x2 · tot [line,price,book] over/under
