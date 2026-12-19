@@ -1,6 +1,6 @@
 # AWAY@HOME|open home spread|open total|home spread|spread price|total|over price|under price|away ML|home ML   (ESPN odds feed, DraftKings) — auto
-# asof: Sat Dec 19, 4:13 PM ET
-POR@CHA|4.5|209.5|3.5|-106|213.5|-112|-108|-162|136
-ORL@ATL|-4.5|219.5|-4.5|-105|217.5|-106|-114|145|-172
-CHI@DAL|-6.5|228.5|-6.5|-110|226.5|-114|-106|190|-230
+# asof: Sat Dec 19, 5:13 PM ET
+POR@CHA|4.5|209.5|4.5|-117|213.5|-109|-111|-169|142
+ORL@ATL|-4.5|219.5|-4.5|-105|216.5|-115|-105|145|-172
+CHI@DAL|-6.5|228.5|-6.5|-114|226.5|-114|-106|197|-238
 LAL@DEN|-2.5|231.5|-7.5|-103|231.5|-110|-110|217|-264

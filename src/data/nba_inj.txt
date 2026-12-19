@@ -1,18 +1,16 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-19 21:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-19 22:13Z
 #Atlanta Hawks
-Aaron Wiggins|G|Out|achilles tendinitis|Dec 20
+Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 26
 Jalen Johnson|F|Out|ankle sprain|Dec 26
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Baylor Scheierman|G|Day-To-Day|rest|Dec 20
 Neemias Queta|C|Day-To-Day|knee bruise|Dec 20
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Brandon Miller|F|Day-To-Day|head|Dec 19
 Kon Knueppel|G|Out|hamstring strain|Dec 21
 #Chicago Bulls
 Norman Powell|G|Day-To-Day|illness|Dec 19
@@ -74,7 +72,7 @@ GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
 Andrew Wiggins|F|Day-To-Day|personal|Dec 20
-Davion Mitchell|G|Day-To-Day|hamstring|Dec 20
+Davion Mitchell|G|Day-To-Day|hamstring soreness|Dec 20
 #Milwaukee Bucks
 Tyler Herro|G|Day-To-Day|foot soreness|Dec 20
 Nate Ament|F|Day-To-Day|back spasms|Dec 20
@@ -121,8 +119,6 @@ Dillon Brooks|F|Day-To-Day|knee|Dec 20
 Koa Peat|F|Out|ankle soreness|Dec 20
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Yang Hansen|C|Out|ankle sprain|Dec 19
-Jrue Holiday|G|Out|shoulder strain|Dec 19
 Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
@@ -135,8 +131,9 @@ De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
 Jamison Battle|F|Day-To-Day|back soreness|Dec 20
-Scottie Barnes|F|Day-To-Day|knee|Dec 20
 Jakob Poeltl|C|Day-To-Day|oblique strain|Dec 20
+Jamal Shead|G|Day-To-Day|illness|Dec 20
+Scottie Barnes|F|Out|knee|Dec 22
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 Kevin McCullar Jr.|G|Day-To-Day|hamstring|Dec 20
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
@@ -144,6 +141,7 @@ Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 Darryn Peterson|G|Out|groin strain|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 23
 #Washington Wizards
+Tre Johnson|G|Day-To-Day|knee bruise|Dec 20
 Anthony Davis|F|Day-To-Day|back|Dec 20
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 26
 Justin Champagnie|F|Out|foot not specified|Feb 25
