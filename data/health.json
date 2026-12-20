@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-20T10:47:15+00:00",
+  "at": "2026-12-20T11:17:22+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 137 upcoming matches (29 with odds, 137 with estimates, 135 with weather, 30 with referee), 17298 player props, 6102 players\ntrack: nba 2026-12-20: snapshot 1 props, 10 games \u00b7 graded: NHL plays 25-26, best props NBA 125-134 NFL 63-103 NHL 108-93\nSite check OK \u2014 published (2026-12-20T10:46:40Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 741 players, 0 ESPN requests this run\nNHL data: 9 games today, 5 tomorrow, 32 teams, 712 skaters, 68 goalies, 754 props, 567 finals, 51 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 137 upcoming matches (29 with odds, 137 with estimates, 135 with weather, 30 with referee), 17298 player props, 6102 players\ntrack: nba 2026-12-20: snapshot 1 props, 10 games; soc 2026-12-20: parlay locked (4 legs @ 6.41) \u00b7 graded: NHL plays 25-26, best props NBA 125-134 NFL 63-103 NHL 108-93\nSite check OK \u2014 published (2026-12-20T11:16:49Z)\n"
  },
  "site": {
   "at": "2026-12-20T06:22:22+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-20T10:47:15+00:00",
+  "at": "2026-12-20T11:17:22+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sun Dec 20 1:18 AM ET",
+  "gen": "Sun Dec 20 6:16 AM ET",
   "odds_at": "2026-12-20T10:03:09+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-21T19:33:46+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "UFC data FAILED \u2014 kept old:     if it.get(\"type\") == \"total\" or it.get(\"name\") == \"overall\":        ^^^^^^ AttributeError: 'NoneType' object has no attribute 'g"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-21T19:52:07+00:00",
    "what": "nhl,soc",
@@ -6249,6 +6237,16 @@
   {
    "at": "2026-12-20T10:47:15+00:00",
    "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-20T11:17:22+00:00",
+   "what": "nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
