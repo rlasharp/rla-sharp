@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 00:38Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 01:13Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|IR|Ankle|Dec 27
@@ -11,8 +11,8 @@ LaCale London|DE|Questionable|Hip|Dec 20
 DeMarcco Hellams|S|Questionable|Foot|Dec 20
 Josh Woods|LB|Questionable|Back|Dec 20
 #BAL
-Tyler Loop|PK|Questionable|Groin|Dec 20
 Devontez Walker|WR|IR|Knee|Jan 17
+Tyler Loop|PK|Questionable|Groin|Dec 20
 Keyon Martin|CB|Out|Concussion|Dec 27
 Mike Green|LB|Questionable|Foot|Dec 20
 Nate Wiggins|CB|Out|Concussion|Dec 27
@@ -28,11 +28,11 @@ Jude Bowry|OT|Out|Coach's Decision|Dec 25
 Joshua Palmer|WR|IR|Hamstring|Dec 25
 Dee Alford|CB|IR|Forearm|Feb 15
 #CAR
+Feleipe Franks|TE|IR|Wrist|Jan 16
 Jaycee Horn|CB|IR|Quadriceps|Dec 27
 Damien Lewis|G|Questionable|Ankle|Dec 20
 Ikem Ekwonu|OT|Out|Knee|Dec 27
 Patrick Jones II|LB|Out|Ankle|Dec 27
-Feleipe Franks|TE|IR|Wrist|Jan 16
 Darren Waller|TE|Doubtful|Knee|Dec 20
 Xavier Legette|WR|IR|Knee|Jan 16
 Devin Lloyd|LB|Out|Groin|Dec 27
@@ -174,9 +174,10 @@ Tyler Baron|DE|Out|Knee|Dec 27
 Blake Freeland|OT|IR|Back|Jan 17
 Anez Cooper|G|IR|Shoulder|Dec 27
 #PHI
-DeVonta Smith|WR|Questionable|Back|Dec 19
-Saquon Barkley|RB|Out|Shoulder|Dec 24
-Nolan Smith Jr.|LB|Questionable|Elbow|Dec 19
+Saquon Barkley|RB|Questionable|Shoulder|Dec 24
+Will Shipley|RB|Questionable|Oblique|Dec 24
+Joe Milton III|QB|Questionable|Ankle|Dec 24
+Nolan Smith Jr.|LB|Questionable|Elbow|Dec 24
 Cole Payton|QB|Out|Coach's Decision|Dec 24
 Riq Woolen|CB|Out|Quadriceps|Dec 24
 Kelee Ringo|CB|Out|Hamstring|Dec 24
@@ -184,7 +185,6 @@ Dallas Goedert|TE|Out|Shoulder|Dec 24
 Darius Cooper|WR|Out|Knee|Dec 24
 Ajani Cornelius|OT|Out|Coach's Decision|Dec 24
 Jalyx Hunt|LB|IR|Hand|Feb 15
-Jonathan Greenard|LB|IR|Ankle|Feb 15
 #PIT
 Jack Sawyer|LB|Out|Knee|Dec 27
 Donte Kent|CB|Out|Knee - ACL|Dec 27
@@ -202,7 +202,8 @@ Brandin Cooks|WR|Out|Coach's Decision|Dec 27
 Kurtis Rourke|QB|Out|Coach's Decision|Dec 27
 Khalid Kareem|DE|Out|Coach's Decision|Dec 27
 #SEA
-Tyrice Knight|LB|Questionable|Ankle|Dec 19
+Zach Charbonnet|RB|Questionable|Concussion|Dec 25
+Tyrice Knight|LB|Questionable|Ankle|Dec 25
 Josh Jobe|CB|Questionable|Knee|Dec 25
 Nick Mullens|QB|Out|Coach's Decision|Dec 25
 Nehemiah Pritchett|CB|Out|Hamstring|Dec 25
@@ -211,7 +212,6 @@ Chase Lundt|OT|Out|Coach's Decision|Dec 25
 Ty Okada|S|Out|Knee|Dec 25
 Bobby Hart|OT|Out|Coach's Decision|Dec 25
 Deven Eastern|DT|Out|Coach's Decision|Dec 25
-Zach Charbonnet|RB|Out|Concussion|Dec 25
 #TB
 Bucky Irving|RB|Out|Ankle|Dec 27
 Justin Skule|OT|Out|Calf|Dec 27
