@@ -1,6 +1,8 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 22:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 23:51Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
+Kedon Slovis|QB|Out|Abdomen|Dec 27
+Jayden Williams|OT|Questionable|Knee|Dec 27
 Hjalte Froholdt|C|Questionable|Knee|Dec 27
 Wydett Williams Jr.|S|Out|Knee|Dec 27
 Teagan Quitoriano|TE|Out|Hamstring|Dec 27
@@ -88,6 +90,7 @@ Quinshon Judkins|RB|Out|Concussion|Dec 27
 Mike Hall Jr.|DT|Out|Concussion|Dec 27
 Parker Brailsford|C|Out|Coach's Decision|Dec 27
 #DAL
+Cobie Durant|CB|Questionable|Concussion|Dec 27
 Elijah Klein|G|Out|Coach's Decision|Dec 27
 Camden Brown|WR|Out|Coach's Decision|Dec 27
 Alijah Clark|S|Out|Coach's Decision|Dec 27
@@ -97,7 +100,7 @@ Anthony Smith|WR|Out|Coach's Decision|Dec 27
 T.J. Bass|G|IR|Knee|Jan 16
 LT Overton|DT|IR|Shoulder|Jan 10
 #DEN
-Mike McGlinchey|OT|Questionable|Ankle|Dec 20
+Mike McGlinchey|OT|Questionable|Ankle|Dec 25
 Lil'Jordan Humphrey|WR|Out|Coach's Decision|Dec 25
 Sam Ehlinger|QB|Out|Coach's Decision|Dec 25
 Taylor Rapp|S|Out|Coach's Decision|Dec 25
@@ -254,7 +257,7 @@ Jack Heflin|DT|Out|Coach's Decision|Dec 27
 Tyler Baron|DE|Out|Knee|Dec 27
 Blake Freeland|OT|IR|Back|Jan 17
 #PHI
-Joe Milton III|QB|Questionable|Ankle|Dec 24
+Joe Milton III|QB|Doubtful|Ankle|Dec 24
 Saquon Barkley|RB|Questionable|Shoulder|Dec 24
 Will Shipley|RB|Questionable|Oblique|Dec 24
 Nolan Smith Jr.|LB|Questionable|Elbow|Dec 24
