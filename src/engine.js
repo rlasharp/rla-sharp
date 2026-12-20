@@ -23,11 +23,11 @@ const SLATE = [
  {id:4,away:"MIA",home:"GB",final:[7,28],when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:5,away:"IND",home:"TEN",final:[14,20],when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:6,away:"CLE",home:"NYG",final:[13,21],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:7,away:"BAL",home:"PIT",when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:8,away:"NO",home:"TB",when:"Sun Dec 20 · 1:00 PM",wp:null},
+ {id:7,away:"BAL",home:"PIT",final:[13,13],when:"Sun Dec 20 · 1:00 PM",wp:null},
+ {id:8,away:"NO",home:"TB",final:[32,20],when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:9,away:"ATL",home:"WAS",final:[22,21],when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:10,away:"CIN",home:"CAR",final:[20,45],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:11,away:"JAX",home:"HOU",when:"Sun Dec 20 · 1:00 PM",wp:null},
+ {id:11,away:"JAX",home:"HOU",final:[16,10],when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:12,away:"NYJ",home:"ARI",when:"Sun Dec 20 · 4:05 PM",wp:null},
  {id:13,away:"DEN",home:"LV",when:"Sun Dec 20 · 4:25 PM",wp:null},
  {id:14,away:"DAL",home:"LAR",when:"Sun Dec 20 · 4:25 PM",wp:null},
@@ -50,7 +50,7 @@ const LINES = {
  12:{sp:4.5,ml:[-220,183],tot:43.5},
  13:{sp:6.5,ml:[-281,230],tot:44.5},
  14:{sp:-4.5,ml:[184,-222],tot:51.5},
- 15:{sp:-3.5,ml:[152,-182],tot:45.5},
+ 15:{sp:-3.5,ml:[150,-179],tot:46.5},
  16:{sp:-10.5,ml:[441,-590],tot:36.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).

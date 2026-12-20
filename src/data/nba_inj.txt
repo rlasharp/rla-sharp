@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 21:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 22:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,7 +11,7 @@ Neemias Queta|C|Day-To-Day|knee bruise|Dec 20
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Kon Knueppel|G|Out|hamstring strain|Dec 21
+Kon Knueppel|G|Out|hamstring strain|Dec 23
 #Chicago Bulls
 Noa Essengue|F|Day-To-Day|pelvis bruise|Dec 21
 Jalen Smith|F|Day-To-Day|calf soreness|Dec 21
@@ -42,6 +42,7 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
+Jabari Smith Jr.|F|Out|ankle|Dec 23
 Steven Adams|C|Out|back|Dec 23
 #Indiana Pacers
 Braden Smith|G|Day-To-Day|shoulder strain|Dec 20
@@ -106,8 +107,8 @@ Paolo Banchero|F|Out|ankle sprain|Dec 23
 Franz Wagner|F|Out|ankle sprain|Dec 23
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
+Joel Embiid|C|Out|ankle sprain|Dec 29
 Dominick Barlow|F|Day-To-Day|illness|Dec 21
-Joel Embiid|C|Day-To-Day|ankle|Dec 21
 Jabari Walker|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns

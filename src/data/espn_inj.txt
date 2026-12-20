@@ -1,6 +1,7 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 21:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 22:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
+Hjalte Froholdt|C|Questionable|Knee|Dec 27
 Wydett Williams Jr.|S|Out|Knee|Dec 27
 Teagan Quitoriano|TE|Out|Hamstring|Dec 27
 Josh Johnson|QB|Out|Coach's Decision|Dec 27
@@ -10,7 +11,7 @@ Hayden Conner|G|Out|Coach's Decision|Dec 27
 Joey Aguilar|QB|Out|Coach's Decision|Dec 27
 Jeremiyah Love|RB|IR|Ankle|Dec 27
 #ATL
-Bijan Robinson|RB|Questionable|Knee|Dec 20
+Bijan Robinson|RB|Questionable|Knee|Dec 27
 Drake London|WR|Questionable|Concussion|Dec 27
 Olamide Zaccheaus|WR|Out|Coach's Decision|Dec 27
 Cameron Williams|OT|Out|Coach's Decision|Dec 27
@@ -52,9 +53,9 @@ Feleipe Franks|TE|IR|Wrist|Jan 16
 Jaycee Horn|CB|IR|Quadriceps|Dec 27
 Xavier Legette|WR|IR|Knee|Jan 16
 #CHI
-Elijah Hicks|S|Questionable|Toe|Dec 25
+Elijah Hicks|S|Doubtful|Toe|Dec 25
+Kyler Gordon|CB|Doubtful|Hamstring|Dec 25
 Dillon Thieneman|S|Questionable|Concussion|Dec 25
-Kyler Gordon|CB|Questionable|Hamstring|Dec 25
 Salvon Ahmed|RB|Out|Coach's Decision|Dec 25
 Austin Booker|DE|Out|Oblique|Dec 25
 Case Keenum|QB|Out|Coach's Decision|Dec 25
@@ -67,8 +68,8 @@ Coby Bryant|S|IR|Knee|Dec 25
 Cole Kmet|TE|IR|Knee|Feb 15
 Stephen Carlson|TE|IR|Knee - ACL|Feb 15
 #CIN
+Chase Brown|RB|Questionable|Ankle|Dec 26
 Jordan Battle|S|Questionable|Neck|Dec 26
-Chase Brown|RB|Questionable|Ankle|Dec 20
 Swayze Bozeman|LB|Questionable|Neck|Dec 26
 Mitchell Tinsley|WR|Out|Coach's Decision|Dec 26
 Brian Parker II|OT|Out|Coach's Decision|Dec 26
@@ -96,6 +97,7 @@ Anthony Smith|WR|Out|Coach's Decision|Dec 27
 T.J. Bass|G|IR|Knee|Jan 16
 LT Overton|DT|IR|Shoulder|Jan 10
 #DEN
+Mike McGlinchey|OT|Questionable|Ankle|Dec 20
 Lil'Jordan Humphrey|WR|Out|Coach's Decision|Dec 25
 Sam Ehlinger|QB|Out|Coach's Decision|Dec 25
 Taylor Rapp|S|Out|Coach's Decision|Dec 25
@@ -116,6 +118,7 @@ Blake Miller|OT|Out|Knee|Jan 23
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
+Josh Jacobs|RB|Questionable|Illness|Dec 25
 MarShawn Lloyd|RB|Out|Coach's Decision|Dec 25
 Aaron Banks|G|Out|Elbow|Dec 25
 Tanner Arkin|TE|Out|Coach's Decision|Dec 25
@@ -128,7 +131,6 @@ Warren Brinson|DT|IR|Groin|Dec 25
 Tucker Kraft|TE|IR|Knee - MCL|Feb 15
 Josh Whyle|TE|IR|Concussion|Feb 15
 #HOU
-Derek Stingley Jr.|CB|Questionable|Chest|Dec 24
 Henry To'oTo'o|LB|Questionable|Shoulder|Dec 20
 Dominique Robinson|DE|Questionable|Knee|Dec 24
 Logan Hall|DE|Out|Knee|Dec 24
@@ -171,6 +173,7 @@ Jeffrey Bassa|LB|Questionable|Ankle|Dec 21
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
 #LV
+Trey Zuhn III|C|Questionable|Illness|Dec 20
 JJ Pegues|DT|Out|Elbow|Dec 27
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 27
 Jack Bech|WR|Out|Concussion|Dec 27
@@ -208,6 +211,7 @@ Marcellas Dial Jr.|CB|Out|Coach's Decision|Dec 27
 Ollie Gordon II|RB|Out|Ankle|Dec 27
 Trey Moore|LB|IR|Ankle|Dec 27
 #MIN
+Carson Wentz|QB|Out|Back|Dec 26
 T.J. Hockenson|TE|Questionable|Illness|Dec 20
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 Andrew Van Ginkel|LB|IR|Shoulder|Feb 15
@@ -241,6 +245,7 @@ Korie Black|CB|IR|Groin|Dec 28
 Bryan Hudson|C|IR|Ankle|Feb 15
 Chauncey Golston|DE|IR|Neck|Feb 15
 #NYJ
+Dylan Parham|G|Questionable|Knee|Dec 20
 Tim Patrick|WR|Out|Coach's Decision|Dec 27
 Jelani Woods|TE|Out|Coach's Decision|Dec 27
 Trevin Wallace|LB|Out|Coach's Decision|Dec 27
@@ -248,7 +253,6 @@ Jaden Keller|LB|Out|Coach's Decision|Dec 27
 Jack Heflin|DT|Out|Coach's Decision|Dec 27
 Tyler Baron|DE|Out|Knee|Dec 27
 Blake Freeland|OT|IR|Back|Jan 17
-Anez Cooper|G|IR|Shoulder|Dec 27
 #PHI
 Joe Milton III|QB|Questionable|Ankle|Dec 24
 Saquon Barkley|RB|Questionable|Shoulder|Dec 24
@@ -292,14 +296,15 @@ Bobby Hart|OT|Out|Coach's Decision|Dec 25
 Deven Eastern|DT|Out|Coach's Decision|Dec 25
 Zach Charbonnet|RB|Questionable|Concussion|Dec 25
 #TB
+Kameron Johnson|WR|Questionable|Ankle|Dec 27
 Easton Stick|QB|Out|Coach's Decision|Dec 27
 Antoine Winfield Jr.|S|Out|Ankle|Dec 27
 Elijah Roberts|DE|Out|Coach's Decision|Dec 27
 Justin Skule|OT|Out|Calf|Dec 27
 Bucky Irving|RB|Out|Ankle|Dec 27
 #TEN
-John Franklin-Myers|DE|Questionable|Concussion|Dec 27
 Carnell Tate|WR|Questionable|Ankle|Dec 27
+John Franklin-Myers|DE|Questionable|Concussion|Dec 27
 Chandler Zavala|G|Out|Coach's Decision|Dec 27
 Corey Thornton|CB|Out|Coach's Decision|Dec 27
 Truman Jones|DE|Out|Hamstring|Dec 27
