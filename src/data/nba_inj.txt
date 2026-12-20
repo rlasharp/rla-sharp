@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 00:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 00:38Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -15,8 +15,6 @@ Kon Knueppel|G|Out|hamstring strain|Dec 21
 #Chicago Bulls
 Noa Essengue|F|Out|pelvis bruise|Dec 21
 Jalen Smith|F|Out|calf soreness|Dec 21
-Patrick Williams|F|Day-To-Day|hamstring strain|Dec 19
-Josh Giddey|G|Day-To-Day|shoulder soreness|Dec 19
 Caleb Wilson|F|Out|hand|Jan 2
 #Cleveland Cavaliers
 Nae'Qwan Tomlin|F|Out|back|Jan 6
