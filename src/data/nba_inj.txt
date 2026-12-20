@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 20:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 21:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -50,9 +50,9 @@ Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Yanic Konan Niederhauser|C|Out|toe|Dec 20
-Isaiah Jackson|F|Day-To-Day|head bruise|Dec 20
+Yanic Konan Niederhauser|C|Out|toe|Dec 21
 Brandon Ingram|F|Day-To-Day|head bruise|Dec 20
+Isaiah Jackson|F|Day-To-Day|head bruise|Dec 20
 Aaron Gordon|F|Out|not injury related|Dec 21
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
@@ -62,7 +62,6 @@ Matisse Thybulle|G|Day-To-Day|knee bruise|Dec 21
 Luka Doncic|G|Day-To-Day|calf bruise|Dec 21
 Bronny James|G|Out|illness|Dec 21
 #Memphis Grizzlies
-Olivier-Maxence Prosper|F|Day-To-Day|head|Dec 20
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 Karim Lopez|F|Out|hamstring strain|Dec 21
 Quinten Post|C|Out|ankle sprain|Dec 21
@@ -112,7 +111,6 @@ Joel Embiid|C|Day-To-Day|ankle|Dec 21
 Jabari Walker|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Luke Kennard|G|Out|undisclosed|
 Dillon Brooks|F|Out|knee soreness|Dec 21
 Koa Peat|F|Out|ankle soreness|Dec 21
 Collin Gillespie|G|Out|ankle sprain|Dec 21
