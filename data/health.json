@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-20T06:22:22+00:00",
+  "at": "2026-12-20T10:16:39+00:00",
   "ok": true,
-  "summary": "unmatched names: []\nFirst tip is 824 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 415 (through 2026-12-19), players 499, slate 10, lines 10, props 702, inj teams 31, prev-season players 281, play log 49, adv 450, qtr games 411, h2h 4/2/3/2/2/2/4/4/2/2\nnfl-update: 13 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 9 with a forecast\nnflrefs: 211 games (0 new), 21 referees, 0 of this week's crews posted\n204 players, 32 teams\nnfl-inj: 204 players\nnfl-qtr: 211 games with quarter scores\nnflbox: 0 new ESPN box scores, 3 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 741 players, 10 ESPN requests this run\nNHL data: 9 games today, 5 tomorrow, 32 teams, 712 skaters, 68 goalies, 643 props, 567 finals, 54 requests\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 137 upcoming matches (29 with odds, 137 with estimates, 135 with weather, 30 with referee), 11618 player props, 6102 players\nUFC: 112 fighters, 1068 past fights, 73 requests\ncfb: 0 players with logs, 16 focus games, 547 requests\ncbb: 3322 players with logs, 188 focus games, 596 requests\nFutures: nba: 9 futures markets, 104 prices nhl: 9 futures markets, 203 prices nfl: 18 futures markets, 200 prices \ntrack: nba 2026-12-20: snapshot 1 props, 10 games \u00b7 graded: NHL plays 25-26, best props NBA 125-134 NFL 63-103 NHL 108-93\nSite check OK \u2014 published (2026-12-20T06:20:12Z)\n"
+  "summary": "socmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 137 upcoming matches (29 with odds, 137 with estimates, 135 with weather, 30 with referee), 17298 player props, 6102 players\ntrack: nba 2026-12-20: snapshot 1 props, 10 games; nhl 2026-12-20: locked 1 plays \u00b7 graded: NHL plays 25-26, best props NBA 125-134 NFL 63-103 NHL 108-93\nSite check OK \u2014 published (2026-12-20T10:16:03Z)\n"
  },
  "site": {
   "at": "2026-12-20T06:22:22+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-20T06:22:22+00:00",
+  "at": "2026-12-20T10:16:39+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sun Dec 20 1:18 AM ET",
-  "odds_at": "2026-12-20T04:52:16+00:00",
+  "odds_at": "2026-12-20T10:03:09+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-21T17:32:13+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "UFC data FAILED \u2014 kept old:     if it.get(\"type\") == \"total\" or it.get(\"name\") == \"overall\":        ^^^^^^ AttributeError: 'NoneType' object has no attribute 'g"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-21T17:50:04+00:00",
    "what": "nba,nhl,soc",
@@ -6251,6 +6239,16 @@
   {
    "at": "2026-12-20T06:22:22+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-20T10:16:39+00:00",
+   "what": "soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
