@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 17:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 18:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -69,12 +69,9 @@ Lawson Lovering|C|Day-To-Day|toe sprain|Dec 21
 Ty Jerome|G|Out|hamstring strain|Jan 3
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
-#Miami Heat
-Andrew Wiggins|F|Day-To-Day|personal|Dec 20
-Davion Mitchell|G|Day-To-Day|hamstring soreness|Dec 20
 #Milwaukee Bucks
-Nate Ament|F|Day-To-Day|back spasms|Dec 20
-Caris LeVert|G|Day-To-Day|knee|Dec 20
+Nate Ament|F|Day-To-Day|back spasms|Dec 21
+Caris LeVert|G|Day-To-Day|knee|Dec 21
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 21
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
@@ -109,6 +106,8 @@ Paolo Banchero|F|Out|ankle sprain|Dec 23
 Franz Wagner|F|Out|ankle sprain|Dec 23
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
+Dominick Barlow|F|Day-To-Day|illness|Dec 21
+Joel Embiid|C|Day-To-Day|ankle|Dec 21
 Jabari Walker|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
