@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 05:38Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 06:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|IR|Ankle|Dec 27
@@ -39,6 +39,7 @@ Darren Waller|TE|Doubtful|Knee|Dec 20
 Xavier Legette|WR|IR|Knee|Jan 16
 Devin Lloyd|LB|Out|Groin|Dec 27
 #CHI
+Ozzy Trapilo|OT|IR|Foot|Feb 15
 Elijah Hicks|S|Questionable|Toe|Dec 25
 Dillon Thieneman|S|Questionable|Concussion|Dec 25
 Kyler Gordon|CB|Out|Hamstring|Dec 25
@@ -49,7 +50,6 @@ Jordan van den Berg|DT|Out|Coach's Decision|Dec 25
 Cam Lewis|CB|Out|Ankle|Dec 25
 Colston Loveland|TE|Out|Knee - MCL|Dec 25
 Clark Phillips III|CB|Out|Knee|Dec 25
-Ozzy Trapilo|OT|IR|Foot|Feb 15
 Coby Bryant|S|IR|Knee|Dec 25
 Cole Kmet|TE|IR|Knee|Feb 15
 Stephen Carlson|TE|IR|Knee - ACL|Feb 15
