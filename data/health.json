@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-20T13:17:18+00:00",
+  "at": "2026-12-20T14:12:21+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 73 games kept (0 new), 1581 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 0 confirmed / 100 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 415 games cached\nNBA refs: 0 crews posted today\nliveprops: 965 feed lines merged (0 skipped from other days), 926 total, unmatched names: []\nFirst tip is 406 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 415 (through 2026-12-19), players 499, slate 10, lines 10, props 926, inj teams 31, prev-season players 281, play log 49, adv 450, qtr games 415, h2h 4/2/3/2/2/2/4/4/2/2\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 136 upcoming matches (28 with odds, 136 with estimates, 134 with weather, 29 with referee), 17001 player props, 6103 players\ntrack: nba 2026-12-20: snapshot 2 props, 10 games \u00b7 graded: NHL plays 25-26, best props NBA 125-134 NFL 63-103 NHL 108-93\nSite check OK \u2014 published (2026-12-20T13:16:43Z)\n"
+  "summary": "NBA finals from ESPN: 73 games kept (0 new), 1581 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 0 confirmed / 100 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 415 games cached\nNBA refs: 1 crews posted today\nliveprops: 993 feed lines merged (0 skipped from other days), 950 total, unmatched names: []\nLocked 2 plays for 2026-12-20: Carter Bryant U13.5 pra; Devin Vassell U7.5 ra\nNBA data: teams 30, results 415 (through 2026-12-19), players 499, slate 10, lines 10, props 950, inj teams 31, prev-season players 281, play log 51, adv 450, qtr games 415, h2h 4/2/3/2/2/2/4/4/2/2\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 135 upcoming matches (24 with odds, 135 with estimates, 133 with weather, 28 with referee), 14322 player props, 6103 players\ntrack: nba 2026-12-20: snapshot 1 props, 10 games \u00b7 graded: NHL plays 25-26, best props NBA 125-134 NFL 63-103 NHL 108-93\nSite check OK \u2014 published (2026-12-20T14:11:46Z)\n"
  },
  "site": {
   "at": "2026-12-20T12:57:33+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-20T13:17:18+00:00",
+  "at": "2026-12-20T14:12:21+00:00",
   "ok": true,
   "issue": "",
   "gen": "Sun Dec 20 7:54 AM ET",
-  "odds_at": "2026-12-20T10:03:09+00:00",
+  "odds_at": "2026-12-20T13:38:18+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-21T21:33:05+00:00",
-   "what": "nhl,soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-21T22:27:59+00:00",
    "what": "nhl,soc",
@@ -6244,6 +6234,16 @@
   },
   {
    "at": "2026-12-20T13:17:18+00:00",
+   "what": "nba,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-20T14:12:21+00:00",
    "what": "nba,soc",
    "ok": true,
    "site_ok": true,
