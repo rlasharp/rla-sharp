@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 03:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -102,6 +102,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
+Goga Bitadze|C|Out|shoulder|Dec 21
 Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 23
