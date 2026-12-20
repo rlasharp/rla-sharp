@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 19:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 20:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -62,6 +62,7 @@ Matisse Thybulle|G|Day-To-Day|knee bruise|Dec 21
 Luka Doncic|G|Day-To-Day|calf bruise|Dec 21
 Bronny James|G|Out|illness|Dec 21
 #Memphis Grizzlies
+Olivier-Maxence Prosper|F|Day-To-Day|head|Dec 20
 Cameron Boozer|F|Out|ankle sprain|Dec 21
 Karim Lopez|F|Out|hamstring strain|Dec 21
 Quinten Post|C|Out|ankle sprain|Dec 21
@@ -99,7 +100,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Goga Bitadze|C|Day-To-Day|shoulder|Dec 21
+Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 23
@@ -111,10 +112,10 @@ Joel Embiid|C|Day-To-Day|ankle|Dec 21
 Jabari Walker|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Luke Kennard|G|Out|back sprain|Dec 20
+Luke Kennard|G|Out|undisclosed|
+Dillon Brooks|F|Out|knee soreness|Dec 21
 Koa Peat|F|Out|ankle soreness|Dec 21
 Collin Gillespie|G|Out|ankle sprain|Dec 21
-Dillon Brooks|F|Day-To-Day|knee soreness|Dec 20
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Damian Lillard|G|Out|calf soreness|Jan 2
@@ -129,19 +130,15 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
-Jamison Battle|F|Day-To-Day|undisclosed|
-Jakob Poeltl|C|Day-To-Day|oblique strain|Dec 22
-Jamal Shead|G|Day-To-Day|illness|Dec 20
+Jakob Poeltl|C|Out|oblique strain|Dec 22
 Scottie Barnes|F|Out|knee|Dec 28
 Kawhi Leonard|F|Out|knee surgery|Feb 26
-Kevin McCullar Jr.|G|Day-To-Day|hamstring|Dec 20
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
 Darryn Peterson|G|Out|groin strain|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 23
 #Washington Wizards
-Tre Johnson|G|Day-To-Day|knee bruise|Dec 20
-Anthony Davis|F|Day-To-Day|back|Dec 20
+Tre Johnson|G|Out|knee bruise|Dec 22
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 26
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
