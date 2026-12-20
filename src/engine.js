@@ -19,7 +19,7 @@ const TEAM_IDS = Object.keys(TEAMS);
 const SLATE = [
  {id:1,away:"SF",home:"LAC",final:[31,21],when:"Thu Dec 17 · 8:15 PM",wp:null,tv:"TNF"},
  {id:2,away:"SEA",home:"PHI",final:[25,17],when:"Sat Dec 19 · 5:00 PM",wp:null},
- {id:3,away:"CHI",home:"BUF",when:"Sat Dec 19 · 8:20 PM",wp:null},
+ {id:3,away:"CHI",home:"BUF",final:[28,34],when:"Sat Dec 19 · 8:20 PM",wp:null},
  {id:4,away:"MIA",home:"GB",when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:5,away:"IND",home:"TEN",when:"Sun Dec 20 · 1:00 PM",wp:null},
  {id:6,away:"CLE",home:"NYG",when:"Sun Dec 20 · 1:00 PM",wp:null},
@@ -39,19 +39,19 @@ const LINES = {
  1:{sp:9.5,ml:[-537,407],tot:50.5},
  2:{sp:11.5,ml:[-760,540],tot:40.5},
  3:{sp:-3,ml:[149,-178],tot:56.5},
- 4:{sp:-13.5,ml:[620,-910],tot:43.5},
- 5:{sp:1.5,ml:[-117,-101],tot:47.5},
- 6:{sp:-2.5,ml:[123,-146],tot:41.5},
- 7:{sp:-2.5,ml:[119,-141],tot:40.5},
- 8:{sp:-7,ml:[260,-321],tot:42.5},
+ 4:{sp:-13.5,ml:[630,-930],tot:43.5},
+ 5:{sp:1.5,ml:[-107,-111],tot:47.5},
+ 6:{sp:-2.5,ml:[124,-146],tot:41.5},
+ 7:{sp:-2.5,ml:[120,-141],tot:40.5},
+ 8:{sp:-7,ml:[260,-322],tot:42.5},
  9:{sp:-5.5,ml:[208,-252],tot:41.5},
- 10:{sp:3.5,ml:[-177,149],tot:55.5},
- 11:{sp:-4.5,ml:[176,-211],tot:40.5},
- 12:{sp:4.5,ml:[-221,184],tot:42.5},
- 13:{sp:7,ml:[-296,241],tot:45.5},
- 14:{sp:-3.5,ml:[175,-210],tot:51.5},
- 15:{sp:-4.5,ml:[168,-201],tot:44.5},
- 16:{sp:-10.5,ml:[444,-597],tot:37.5}
+ 10:{sp:3,ml:[-171,144],tot:55.5},
+ 11:{sp:-4.5,ml:[175,-210],tot:40.5},
+ 12:{sp:4.5,ml:[-217,181],tot:43.5},
+ 13:{sp:7,ml:[-299,243],tot:45.5},
+ 14:{sp:-3.5,ml:[182,-218],tot:51.5},
+ 15:{sp:-4.5,ml:[171,-205],tot:44.5},
+ 16:{sp:-10.5,ml:[445,-597],tot:37.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};
