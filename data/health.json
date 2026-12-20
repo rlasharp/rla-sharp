@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-20T19:16:04+00:00",
+  "at": "2026-12-20T20:16:59+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 73 games kept (0 new), 1581 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 0 confirmed / 100 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 415 games cached\nNBA refs: 11 crews posted today\nliveprops: 1277 feed lines merged (0 skipped from other days), 1214 total, unmatched names: []\nNBA data: teams 30, results 415 (through 2026-12-19), players 499, slate 10, lines 10, props 1214, inj teams 30, prev-season players 281, play log 51, adv 450, qtr games 415, h2h 4/2/3/2/2/2/4/4/2/2\nsocmgr: 5 new headlines, 23 clubs with manager news\nsoccer: 122 upcoming matches (11 with odds, 122 with estimates, 118 with weather, 12 with referee), 4418 player props, 6109 players\ntrack: nba 2026-12-20: snapshot 1 props, 10 games \u00b7 graded: NHL plays 25-27, best props NBA 125-134 NFL 63-103 NHL 109-93\nSite check OK \u2014 published (2026-12-20T19:15:31Z)\n"
+  "summary": "ox scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 20 confirmed / 80 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 415 games cached\nNBA refs: 11 crews posted today\nliveprops: 1296 feed lines merged (0 skipped from other days), 1260 total, unmatched names: []\nNBA data: teams 30, results 415 (through 2026-12-19), players 499, slate 10, lines 10, props 1260, inj teams 30, prev-season players 281, play log 51, adv 450, qtr games 415, h2h 4/2/3/2/2/2/4/4/2/2\nnfl-update: 5 lines refreshed, 0 new finals (weeks [14, 15])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 15 \u00b7 4 indoors, 9 with a forecast\nnflrefs: 211 games (0 new), 21 referees, 11 of this week's crews posted\n276 players, 32 teams\nnfl-inj: 276 players\nnfl-qtr: 211 games with quarter scores\nnflbox: 0 new ESPN box scores, 3 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 741 players, 0 ESPN requests this run\nNHL data: 9 games today, 5 tomorrow, 32 teams, 712 skaters, 68 goalies, 734 props, 568 finals, 51 requests\nsocmgr: 6 new headlines, 24 clubs with manager news\nsoccer: 125 upcoming matches (7 with odds, 125 with estimates, 117 with weather, 11 with referee), 2273 player props, 6111 players\ntrack: no new snapshots \u00b7 graded: NHL plays 25-27, best props NBA 125-134 NFL 63-103 NHL 109-93\nSite check OK \u2014 published (2026-12-20T20:16:26Z)\n"
  },
  "site": {
   "at": "2026-12-20T18:55:21+00:00",
@@ -10,27 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-20T19:16:04+00:00",
+  "at": "2026-12-20T20:16:59+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sun Dec 20 1:51 PM ET",
-  "odds_at": "2026-12-20T17:40:40+00:00",
+  "gen": "Sun Dec 20 3:15 PM ET",
+  "odds_at": "2026-12-20T19:56:28+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-22T03:33:05+00:00",
-   "what": "all",
-   "ok": false,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "UFC data FAILED \u2014 kept old:     if it.get(\"type\") == \"total\" or it.get(\"name\") == \"overall\":        ^^^^^^ AttributeError: 'NoneType' object has no attribute 'g",
-    "SITE CHECK FAILED \u2014 live site left unchanged"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-22T03:54:48+00:00",
    "what": "nba,nhl",
@@ -6228,6 +6215,16 @@
   {
    "at": "2026-12-20T19:16:04+00:00",
    "what": "nba,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-20T20:16:59+00:00",
+   "what": "nba,nfl,nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
