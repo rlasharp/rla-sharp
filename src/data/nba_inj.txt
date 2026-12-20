@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 22:38Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 23:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -13,9 +13,9 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Dec 23
 #Chicago Bulls
+Noa Essengue|F|Day-To-Day|pelvis bruise|Dec 21
 Nic Claxton|C|Day-To-Day|groin soreness|Dec 21
 Jalen Smith|F|Out|calf strain|Dec 23
-Noa Essengue|F|Day-To-Day|pelvis bruise|Dec 21
 Caleb Wilson|F|Out|hand|Jan 2
 #Cleveland Cavaliers
 Nae'Qwan Tomlin|F|Out|back|Jan 6
@@ -79,19 +79,21 @@ Nate Ament|F|Out|back spasms|Dec 21
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 21
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 21
+Bones Hyland|G|Day-To-Day|ankle sprain|Dec 21
+Anthony Edwards|G|Out|knee surgery|Dec 28
+Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Joan Beringer|F|Out|knee sprain|Dec 25
-Anthony Edwards|G|Out|knee surgery|Dec 21
 #New Orleans Pelicans
 Trendon Watford|F|Out|ankle sprain|Dec 21
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
 AJ Johnson|G|Day-To-Day|knee soreness|Dec 20
 #New York Knicks
-Landry Shamet|G|Day-To-Day|calf|Dec 21
+Miles McBride|G|Out|groin|Dec 23
+Landry Shamet|G|Out|calf|Dec 23
+Jalen Brunson|G|Out|wrist soreness|Dec 23
 Mohamed Diawara|F|Out|calf strain|Dec 25
-Miles McBride|G|Out|groin|Dec 21
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 23
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|back spasms|Dec 22
