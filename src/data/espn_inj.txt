@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-19 23:29Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 00:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|IR|Ankle|Dec 27
@@ -19,8 +19,12 @@ Nate Wiggins|CB|Out|Concussion|Dec 27
 Trey Hendrickson|LB|IR|Elbow|Feb 15
 Lamar Jackson|QB|IR|Thumb|Dec 27
 #BUF
-Greg Rousseau|LB|Questionable|Knee|Dec 19
+T.J. Sanders|DT|Out|Coach's Decision|Dec 25
 Keleki Latu|TE|Out|Thumb|Dec 25
+Jalon Kilgore|S|Out|Coach's Decision|Dec 25
+Skyler Bell|WR|Out|Coach's Decision|Dec 25
+Jude Bowry|OT|Out|Coach's Decision|Dec 25
+Greg Rousseau|LB|Out|Knee|Dec 25
 Joshua Palmer|WR|IR|Hamstring|Dec 25
 Dee Alford|CB|IR|Forearm|Feb 15
 #CAR
@@ -33,16 +37,18 @@ Darren Waller|TE|Doubtful|Knee|Dec 20
 Xavier Legette|WR|IR|Knee|Jan 16
 Devin Lloyd|LB|Out|Groin|Dec 27
 #CHI
+Case Keenum|QB|Out|Coach's Decision|Dec 25
+Jordan van den Berg|DT|Out|Coach's Decision|Dec 25
+Cam Lewis|CB|Out|Ankle|Dec 25
+Colston Loveland|TE|Out|Knee - MCL|Dec 25
+Clark Phillips III|CB|Out|Knee|Dec 25
+Austin Booker|DE|Out|Oblique|Dec 25
+Salvon Ahmed|RB|Out|Coach's Decision|Dec 25
 Ozzy Trapilo|OT|IR|Foot|Jan 16
 Coby Bryant|S|IR|Knee|Dec 25
-Hayden Large|TE|Questionable|Abdomen|Dec 19
-Cam Lewis|CB|Out|Ankle|Dec 25
-Clark Phillips III|CB|Out|Knee|Dec 25
-Austin Booker|DE|Questionable|Oblique|Dec 19
 Cole Kmet|TE|IR|Knee|Feb 15
 Stephen Carlson|TE|IR|Knee - ACL|Feb 15
 Devin Bush|LB|IR|Knee - ACL|Feb 15
-Colston Loveland|TE|Out|Knee - MCL|Dec 25
 #CIN
 Samaje Perine|RB|Questionable|Hip|Dec 20
 Oren Burks|LB|IR|Groin|Dec 26
@@ -102,12 +108,12 @@ Trevor Lawrence|QB|Out|Concussion|Dec 27
 Kaevon Merriweather|S|Questionable|Foot|Dec 20
 Jalen McLeod|LB|Out|Concussion|Dec 27
 #KC
+L'Jarius Sneed|CB|IR|Knee|Dec 21
 Bryson Eason|DT|Questionable|Illness|Dec 21
 Jaylon Moore|OT|Questionable|Ankle|Dec 21
 Jeffrey Bassa|LB|Questionable|Ankle|Dec 21
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
-L'Jarius Sneed|CB|IR|Knee|Dec 21
 #LV
 Darrell Luter Jr.|CB|Questionable|Hamstring|Dec 20
 Trey Zuhn III|C|Questionable|Illness|Dec 20
@@ -168,6 +174,8 @@ Tyler Baron|DE|Out|Knee|Dec 27
 Blake Freeland|OT|IR|Back|Jan 17
 Anez Cooper|G|IR|Shoulder|Dec 27
 #PHI
+Byron Young|DT|Questionable|Pectoral|Dec 19
+Saquon Barkley|RB|Out|Shoulder|Dec 24
 Nolan Smith Jr.|LB|Questionable|Elbow|Dec 19
 Cole Payton|QB|Out|Coach's Decision|Dec 24
 Riq Woolen|CB|Out|Quadriceps|Dec 24
@@ -194,6 +202,8 @@ Brandin Cooks|WR|Out|Coach's Decision|Dec 27
 Kurtis Rourke|QB|Out|Coach's Decision|Dec 27
 Khalid Kareem|DE|Out|Coach's Decision|Dec 27
 #SEA
+Tyrice Knight|LB|Questionable|Ankle|Dec 19
+Josh Jobe|CB|Questionable|Knee|Dec 25
 Nick Mullens|QB|Out|Coach's Decision|Dec 25
 Nehemiah Pritchett|CB|Out|Hamstring|Dec 25
 DeMarcus Lawrence|LB|Out|Shoulder|Dec 25
@@ -201,7 +211,6 @@ Chase Lundt|OT|Out|Coach's Decision|Dec 25
 Ty Okada|S|Out|Knee|Dec 25
 Bobby Hart|OT|Out|Coach's Decision|Dec 25
 Deven Eastern|DT|Out|Coach's Decision|Dec 25
-Anthony Bradford|G|IR|Knee|Feb 15
 #TB
 Bucky Irving|RB|Out|Ankle|Dec 27
 Justin Skule|OT|Out|Calf|Dec 27
