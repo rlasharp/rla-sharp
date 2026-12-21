@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 18:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 22:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -9,6 +9,10 @@ Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
 Neemias Queta|C|Day-To-Day|knee bruise|Dec 23
 #Brooklyn Nets
+Day'Ron Sharpe|C|Out|hip|Dec 23
+Egor Demin|G|Day-To-Day|hip bruise|Dec 21
+Mikel Brown Jr.|G|Out|rest|Dec 23
+Trey Murphy III|F|Out|rest|Dec 23
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Dec 29
@@ -43,23 +47,25 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 Steven Adams|C|Day-To-Day|back|Dec 23
 Jabari Smith Jr.|F|Day-To-Day|ankle sprain|Dec 23
 #Indiana Pacers
-Braden Smith|G|Day-To-Day|shoulder strain|Dec 21
+Johnny Furphy|G|Day-To-Day|knee|Dec 21
+T.J. McConnell|G|Day-To-Day|hamstring|Dec 21
+Braden Smith|G|Out|illness|Dec 23
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Isaiah Jackson|F|Day-To-Day|illness|Dec 21
-Yanic Konan Niederhauser|C|Out|toe|Dec 21
-Aaron Gordon|F|Out|not injury related|Dec 21
+Isaiah Jackson|F|Out|illness|Dec 23
+Darius Garland|G|Out|rest|Dec 23
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
+Adou Thiero|F|Out|face bruise|Dec 23
 Matisse Thybulle|G|Day-To-Day|knee bruise|Dec 21
-Adou Thiero|F|Day-To-Day|face|Dec 21
 #Memphis Grizzlies
 Cameron Boozer|F|Out|ankle sprain|Dec 21
-Karim Lopez|F|Out|hamstring strain|Dec 21
-Quinten Post|C|Out|ankle sprain|Dec 21
+Karim Lopez|F|Out|hamstring strain|Dec 29
+Quinten Post|C|Out|ankle sprain|Dec 23
+Isaiah Stewart|C|Day-To-Day|knee soreness|Dec 21
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 21
 Ty Jerome|G|Out|hamstring strain|Jan 3
 GG Jackson|F|Out|foot surgery|Jan 18
@@ -67,19 +73,20 @@ Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
 Andrew Wiggins|F|Day-To-Day|back spasms|Dec 21
 #Milwaukee Bucks
-Caris LeVert|G|Day-To-Day|knee|Dec 21
-Tyler Herro|G|Day-To-Day|back spasms|Dec 21
-Nate Ament|F|Out|back spasms|Dec 21
-Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 21
+Caris LeVert|G|Out|knee|Dec 23
+Kyle Kuzma|F|Out|groin|Dec 23
+Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 23
+Tyler Herro|G|Out|back spasms|Dec 23
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Bones Hyland|G|Out|ankle sprain|Dec 23
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 21
-Bones Hyland|G|Day-To-Day|ankle sprain|Dec 21
 Anthony Edwards|G|Out|knee surgery|Dec 28
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Joan Beringer|F|Out|knee sprain|Dec 25
 #New Orleans Pelicans
 Trendon Watford|F|Day-To-Day|ankle sprain|Dec 21
+Michael Porter Jr.|F|Day-To-Day|illness|Dec 21
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
 #New York Knicks
@@ -109,9 +116,9 @@ Joel Embiid|C|Out|ankle sprain|Dec 29
 Dominick Barlow|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Dillon Brooks|F|Day-To-Day|knee soreness|Dec 21
-Koa Peat|F|Out|ankle soreness|Dec 21
+Koa Peat|F|Out|ankle soreness|Dec 23
 Collin Gillespie|G|Out|ankle sprain|Dec 21
+Dillon Brooks|F|Out|knee strain|Dec 23
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Jrue Holiday|G|Day-To-Day|shoulder soreness|Dec 21
@@ -122,16 +129,16 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Keegan Murray|F|Out|ankle|Dec 23
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Victor Wembanyama|F|Out|rest|Dec 21
 Devin Vassell|G|Out|hip|Dec 23
+Victor Wembanyama|F|Out|rest|Dec 23
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
+Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
 Jakob Poeltl|C|Day-To-Day|oblique strain|Dec 22
 Scottie Barnes|F|Out|knee|Dec 28
 Kawhi Leonard|F|Out|knee surgery|Feb 26
-Trayce Jackson-Davis|F|Out|ankle sprain|Dec 22
 #Utah Jazz
 Darryn Peterson|G|Out|groin strain|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 23
