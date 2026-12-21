@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 13:41Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 16:09Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Isaac Seumalo|G|Questionable|Shoulder|Dec 27
@@ -34,7 +34,6 @@ John Jenkins|DT|Out|Coach's Decision|Dec 27
 Emery Jones Jr.|OT|Out|Coach's Decision|Dec 27
 Bilhal Kone|CB|IR|Quadriceps|Dec 27
 Devontez Walker|WR|IR|Knee|Jan 16
-Trey Hendrickson|LB|IR|Elbow|Feb 15
 #BUF
 Landon Jackson|DE|Questionable|Concussion|Dec 25
 Greg Rousseau|LB|Out|Knee|Dec 25
@@ -229,10 +228,10 @@ Carson Wentz|QB|Out|Back|Dec 26
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 Andrew Van Ginkel|LB|IR|Shoulder|Feb 15
 #NE
+Tommy DeVito|QB|Questionable|Chest|Dec 21
 TreVeyon Henderson|RB|IR|Illness|Dec 27
 Caleb Lomu|OT|Out|Knee|Dec 27
 DeMario Douglas|WR|Questionable|Ankle|Dec 21
-Tommy DeVito|QB|Questionable|Chest|Dec 21
 A.J. Brown|WR|IR|Hamstring|Jan 16
 Harold Landry III|LB|Out|Knee|Dec 27
 Drake Maye|QB|Out|Lower Leg|Jan 3
@@ -246,6 +245,7 @@ Tyler Shough|QB|Out|Shoulder - AC Joint|Dec 27
 Barion Brown|WR|Out|Knee|Dec 27
 Martin Emerson Jr.|CB|Out|Shin|Dec 27
 #NYG
+Jon Runyan|G|Questionable|Lower Leg|Dec 28
 Deonte Banks|CB|Questionable|Concussion|Dec 28
 Von Miller|LB|Out|Coach's Decision|Dec 28
 Dominic Zvada|PK|Out|Coach's Decision|Dec 28
