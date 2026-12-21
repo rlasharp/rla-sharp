@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 22:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 22:32Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -143,6 +143,7 @@ Kawhi Leonard|F|Out|knee surgery|Feb 26
 Darryn Peterson|G|Out|groin strain|Dec 23
 Josh Green|G|Out|ankle sprain|Dec 23
 #Washington Wizards
+Will Riley|G|Day-To-Day|toe soreness|Dec 22
 Tre Johnson|G|Day-To-Day|knee bruise|Dec 22
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 26
 Justin Champagnie|F|Out|foot not specified|Feb 25
