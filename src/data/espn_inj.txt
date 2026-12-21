@@ -1,10 +1,10 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 00:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 01:03Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
-Karson Sharar|LB|Questionable|Concussion|Dec 27
 Isaac Seumalo|G|Questionable|Shoulder|Dec 27
+Karson Sharar|LB|Questionable|Concussion|Dec 27
 L.J. Collier|DE|Questionable|Knee|Dec 27
-Kedon Slovis|QB|Out|Abdomen|Dec 27
+Kedon Slovis|QB|Questionable|Abdomen|Dec 27
 Jayden Williams|OT|Questionable|Knee|Dec 27
 Hjalte Froholdt|C|Questionable|Knee|Dec 27
 Wydett Williams Jr.|S|Out|Knee|Dec 27
@@ -181,7 +181,6 @@ Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
 #LV
 Bryce Cabeldue|G|Questionable|Undisclosed|Dec 20
-Maxx Crosby|DE|Questionable|Shoulder|Dec 20
 Trey Zuhn III|C|Questionable|Illness|Dec 20
 JJ Pegues|DT|Out|Elbow|Dec 27
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 27
@@ -220,10 +219,10 @@ Marcellas Dial Jr.|CB|Out|Coach's Decision|Dec 27
 Ollie Gordon II|RB|Out|Ankle|Dec 27
 Trey Moore|LB|IR|Ankle|Dec 27
 #MIN
+Max Brosmer|QB|Out|Coach's Decision|Dec 26
 Josh Ross|LB|Out|Coach's Decision|
 Jakobe Thomas|S|Out|Coach's Decision|
 Jeshaun Jones|WR|Out|Coach's Decision|
-Max Brosmer|QB|Out|Coach's Decision|Dec 26
 Keshawn Banks|DE|Out|Coach's Decision|
 Carson Wentz|QB|Out|Back|Dec 26
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
