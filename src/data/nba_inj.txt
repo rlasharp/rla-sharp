@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 03:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 04:15Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -121,7 +121,6 @@ Shaedon Sharpe|G|Out|knee surgery|Mar 2
 Keegan Murray|F|Out|ankle|Dec 21
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Tobias Harris|F|Out|calf|Dec 21
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1

@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 01:03Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 04:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Isaac Seumalo|G|Questionable|Shoulder|Dec 27
@@ -35,7 +35,6 @@ Emery Jones Jr.|OT|Out|Coach's Decision|Dec 27
 Bilhal Kone|CB|IR|Quadriceps|Dec 27
 Devontez Walker|WR|IR|Knee|Jan 16
 Trey Hendrickson|LB|IR|Elbow|Feb 15
-Lamar Jackson|QB|IR|Thumb|Dec 27
 #BUF
 Landon Jackson|DE|Questionable|Concussion|Dec 25
 Greg Rousseau|LB|Out|Knee|Dec 25
@@ -113,6 +112,8 @@ Jonathon Cooper|LB|Out|Ankle|Dec 25
 Dallen Bentley|TE|Out|Coach's Decision|Dec 25
 Caleb Lohner|TE|IR|Foot|Feb 15
 #DET
+Christian Izien|S|Questionable|Quadriceps|Dec 20
+Amon-Ra St. Brown|WR|Out|Ribs|Dec 28
 Ennis Rakestraw Jr.|CB|Out|Shoulder|Dec 28
 Sione Vaki|RB|Out|Concussion|Dec 28
 Isiah Pacheco|RB|Out|Ankle|Dec 28
@@ -277,6 +278,7 @@ Dallas Goedert|TE|Out|Shoulder|Dec 24
 Darius Cooper|WR|Out|Knee|Dec 24
 Ajani Cornelius|OT|Out|Coach's Decision|Dec 24
 #PIT
+Mason Rudolph|QB|Questionable|Hamstring|Dec 27
 Eli Heidenreich|RB|Out|Coach's Decision|Dec 27
 Kaden Wetjen|WR|Out|Coach's Decision|Dec 27
 Drew Allar|QB|Out|Coach's Decision|Dec 27

@@ -4,7 +4,7 @@
          (WIN DAILY odds comparison — Week 9 page not posted yet on Nov 2; added when available). US books — availability varies; in Quebec the
          only provincially regulated sportsbook is Loto-Québec's Mise-o-jeu.
    PROP_MOVE: player-prop line moves where both the opening and current number were published. */
-const MARKET_ASOF="Sun Dec 20, 8 PM ET";
+const MARKET_ASOF="Sun Dec 20, 11 PM ET";
 const MOVE={
  1:{open:{sp:-4.5,tot:49.5},now:{sp:9.5,tot:50.5,ml:[-537,407]}},
  2:{open:{sp:4.5,tot:48.5},now:{sp:11.5,tot:40.5,ml:[-760,540]}},
