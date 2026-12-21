@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 04:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 05:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Isaac Seumalo|G|Questionable|Shoulder|Dec 27
@@ -112,8 +112,8 @@ Jonathon Cooper|LB|Out|Ankle|Dec 25
 Dallen Bentley|TE|Out|Coach's Decision|Dec 25
 Caleb Lohner|TE|IR|Foot|Feb 15
 #DET
-Christian Izien|S|Questionable|Quadriceps|Dec 20
-Amon-Ra St. Brown|WR|Out|Ribs|Dec 28
+Amon-Ra St. Brown|WR|Questionable|Ribs|Dec 28
+Christian Izien|S|Questionable|Quadriceps|Dec 28
 Ennis Rakestraw Jr.|CB|Out|Shoulder|Dec 28
 Sione Vaki|RB|Out|Concussion|Dec 28
 Isiah Pacheco|RB|Out|Ankle|Dec 28
@@ -139,7 +139,7 @@ Warren Brinson|DT|IR|Groin|Dec 25
 Tucker Kraft|TE|IR|Knee - MCL|Feb 15
 Josh Whyle|TE|IR|Concussion|Feb 15
 #HOU
-Henry To'oTo'o|LB|Questionable|Shoulder|Dec 20
+Henry To'oTo'o|LB|Questionable|Shoulder|Dec 24
 Dominique Robinson|DE|Questionable|Knee|Dec 24
 Logan Hall|DE|Out|Knee|Dec 24
 Jake Hansen|LB|Out|Back|Dec 24
@@ -163,7 +163,7 @@ Will Mallory|TE|IR|Hamstring|Feb 15
 Sauce Gardner|CB|IR|Neck|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
 #JAX
-Cole Van Lanen|OT|Questionable|Ankle|Dec 20
+Cole Van Lanen|OT|Questionable|Ankle|Dec 27
 Daniel Faalele|G|Questionable|Ankle|Dec 27
 LeQuint Allen Jr.|RB|Questionable|Shoulder|Dec 27
 CJ Williams|WR|Out|Coach's Decision|Dec 27
@@ -182,7 +182,7 @@ Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
 #LV
 Bryce Cabeldue|G|Questionable|Undisclosed|Dec 20
-Trey Zuhn III|C|Questionable|Illness|Dec 20
+Trey Zuhn III|C|Questionable|Illness|Dec 27
 JJ Pegues|DT|Out|Elbow|Dec 27
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 27
 Jack Bech|WR|Out|Concussion|Dec 27
@@ -210,9 +210,9 @@ Warren McClendon Jr.|OT|IR|Triceps|Feb 15
 Davante Adams|WR|IR|Hamstring|Dec 25
 Puka Nacua|WR|IR|Knee - MCL|Feb 15
 #MIA
-Jalen Reagor|WR|Questionable|Groin|Dec 20
-Zayne Anderson|S|Questionable|Concussion|Dec 20
-Jonah Savaiinaea|G|Questionable|Ankle|Dec 20
+Jalen Reagor|WR|Questionable|Groin|Dec 27
+Zayne Anderson|S|Questionable|Concussion|Dec 27
+Jonah Savaiinaea|G|Questionable|Ankle|Dec 27
 Brady Cook|QB|Out|Coach's Decision|Dec 27
 Dante Trader Jr.|S|Out|Groin|Dec 27
 Christian Haynes|G|Out|Coach's Decision|Dec 27
@@ -221,10 +221,10 @@ Ollie Gordon II|RB|Out|Ankle|Dec 27
 Trey Moore|LB|IR|Ankle|Dec 27
 #MIN
 Max Brosmer|QB|Out|Coach's Decision|Dec 26
-Josh Ross|LB|Out|Coach's Decision|
-Jakobe Thomas|S|Out|Coach's Decision|
-Jeshaun Jones|WR|Out|Coach's Decision|
-Keshawn Banks|DE|Out|Coach's Decision|
+Josh Ross|LB|Out|Coach's Decision|Dec 26
+Jakobe Thomas|S|Out|Coach's Decision|Dec 26
+Jeshaun Jones|WR|Out|Coach's Decision|Dec 26
+Keshawn Banks|DE|Out|Coach's Decision|Dec 26
 Carson Wentz|QB|Out|Back|Dec 26
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 Andrew Van Ginkel|LB|IR|Shoulder|Feb 15
@@ -258,7 +258,7 @@ Korie Black|CB|IR|Groin|Dec 28
 Bryan Hudson|C|IR|Ankle|Feb 15
 Chauncey Golston|DE|IR|Neck|Feb 15
 #NYJ
-Dylan Parham|G|Questionable|Knee|Dec 20
+Dylan Parham|G|Questionable|Knee|Dec 27
 Tim Patrick|WR|Out|Coach's Decision|Dec 27
 Jelani Woods|TE|Out|Coach's Decision|Dec 27
 Trevin Wallace|LB|Out|Coach's Decision|Dec 27
