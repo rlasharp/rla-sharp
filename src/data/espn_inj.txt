@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 05:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 06:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Isaac Seumalo|G|Questionable|Shoulder|Dec 27
@@ -181,7 +181,7 @@ Jeffrey Bassa|LB|Questionable|Ankle|Dec 21
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
 #LV
-Bryce Cabeldue|G|Questionable|Undisclosed|Dec 20
+Bryce Cabeldue|G|Questionable|Undisclosed|Dec 27
 Trey Zuhn III|C|Questionable|Illness|Dec 27
 JJ Pegues|DT|Out|Elbow|Dec 27
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 27
@@ -228,7 +228,6 @@ Keshawn Banks|DE|Out|Coach's Decision|Dec 26
 Carson Wentz|QB|Out|Back|Dec 26
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 Andrew Van Ginkel|LB|IR|Shoulder|Feb 15
-Josh Oliver|TE|IR|Biceps|Jan 16
 #NE
 TreVeyon Henderson|RB|IR|Illness|Dec 27
 Caleb Lomu|OT|Out|Knee|Dec 27

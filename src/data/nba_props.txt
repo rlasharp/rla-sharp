@@ -1,4 +1,4 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2026-12-21
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-21T02:23:31+00:00 + covers.com/FanDuel pulls.
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-21T05:20:50+00:00 + covers.com/FanDuel pulls.
