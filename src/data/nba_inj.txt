@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-20 23:50Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 00:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -30,8 +30,6 @@ Dereck Lively II|C|Out|foot surgery|Dec 22
 Trevon Brazile|F|Day-To-Day|thumb sprain|Dec 21
 #Detroit Pistons
 Jalen Duren|C|Out|hamstring|Dec 22
-Javonte Green|G|Out|groin strain|Dec 20
-Paul Reed|F|Out|ankle sprain|Dec 20
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
@@ -74,7 +72,7 @@ Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
 Andrew Wiggins|F|Out|back spasms|Dec 21
 #Milwaukee Bucks
-Tyler Herro|G|Day-To-Day|back spasms|Dec 20
+Tyler Herro|G|Out|back spasms|Dec 21
 Caris LeVert|G|Out|knee|Dec 21
 Nate Ament|F|Out|back spasms|Dec 21
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 21

@@ -1,6 +1,9 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-20 23:51Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 00:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
+Karson Sharar|LB|Questionable|Concussion|Dec 27
+Isaac Seumalo|G|Questionable|Shoulder|Dec 27
+L.J. Collier|DE|Questionable|Knee|Dec 27
 Kedon Slovis|QB|Out|Abdomen|Dec 27
 Jayden Williams|OT|Questionable|Knee|Dec 27
 Hjalte Froholdt|C|Questionable|Knee|Dec 27
@@ -100,6 +103,7 @@ Anthony Smith|WR|Out|Coach's Decision|Dec 27
 T.J. Bass|G|IR|Knee|Jan 16
 LT Overton|DT|IR|Shoulder|Jan 10
 #DEN
+Alex Singleton|LB|Questionable|Ankle|Dec 25
 Mike McGlinchey|OT|Questionable|Ankle|Dec 25
 Lil'Jordan Humphrey|WR|Out|Coach's Decision|Dec 25
 Sam Ehlinger|QB|Out|Coach's Decision|Dec 25
@@ -109,15 +113,15 @@ Jonathon Cooper|LB|Out|Ankle|Dec 25
 Dallen Bentley|TE|Out|Coach's Decision|Dec 25
 Caleb Lohner|TE|IR|Foot|Feb 15
 #DET
-DeAndre Carter|WR|Out|Abdomen|Dec 28
-Giovanni Manu|OT|Out|Knee|Dec 28
-Ennis Rakestraw Jr.|CB|Questionable|Shoulder|Dec 20
-Tyler Lacy|DT|Out|Shoulder|Dec 28
-Thomas Harper|S|IR|Ankle|Dec 28
+Ennis Rakestraw Jr.|CB|Out|Shoulder|Dec 28
 Sione Vaki|RB|Out|Concussion|Dec 28
 Isiah Pacheco|RB|Out|Ankle|Dec 28
-Devin Cochran|OT|Out|Knee - Meniscus|Feb 15
+Tyler Lacy|DT|Out|Shoulder|Dec 28
 Blake Miller|OT|Out|Knee|Jan 23
+DeAndre Carter|WR|Out|Abdomen|Dec 28
+Devin Cochran|OT|Out|Knee - Meniscus|Feb 15
+Giovanni Manu|OT|Out|Knee|Dec 28
+Thomas Harper|S|IR|Ankle|Dec 28
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
@@ -176,6 +180,8 @@ Jeffrey Bassa|LB|Questionable|Ankle|Dec 21
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
 #LV
+Bryce Cabeldue|G|Questionable|Undisclosed|Dec 20
+Maxx Crosby|DE|Questionable|Shoulder|Dec 20
 Trey Zuhn III|C|Questionable|Illness|Dec 20
 JJ Pegues|DT|Out|Elbow|Dec 27
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 27
@@ -214,8 +220,12 @@ Marcellas Dial Jr.|CB|Out|Coach's Decision|Dec 27
 Ollie Gordon II|RB|Out|Ankle|Dec 27
 Trey Moore|LB|IR|Ankle|Dec 27
 #MIN
+Josh Ross|LB|Out|Coach's Decision|
+Jakobe Thomas|S|Out|Coach's Decision|
+Jeshaun Jones|WR|Out|Coach's Decision|
+Max Brosmer|QB|Out|Coach's Decision|Dec 26
+Keshawn Banks|DE|Out|Coach's Decision|
 Carson Wentz|QB|Out|Back|Dec 26
-T.J. Hockenson|TE|Questionable|Illness|Dec 20
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 Andrew Van Ginkel|LB|IR|Shoulder|Feb 15
 Josh Oliver|TE|IR|Biceps|Jan 16
