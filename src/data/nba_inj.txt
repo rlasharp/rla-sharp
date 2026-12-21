@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 23:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 23:18Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -32,7 +32,7 @@ P.J. Washington|F|Out|finger sprain|Dec 26
 #Denver Nuggets
 Trevon Brazile|F|Out|thumb sprain|Dec 23
 #Detroit Pistons
-Jalen Duren|C|Day-To-Day|hamstring|Dec 23
+Jalen Duren|C|Out|hamstring|Dec 23
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
