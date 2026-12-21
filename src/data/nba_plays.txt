@@ -51,3 +51,4 @@
 2026-12-19|Grant Williams|reb|u|4.5|-156|DraftKings|CHA|POR
 2026-12-20|Carter Bryant|pra|u|13.5|-132|FanDuel|SA|NO
 2026-12-20|Devin Vassell|ra|u|7.5|-136|FanDuel|SA|NO
+2026-12-21|Nikola Vucevic|pra|u|23.5|-135|Fanatics|ORL|SAC
