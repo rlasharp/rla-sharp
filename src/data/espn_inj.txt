@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 06:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 06:24Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Isaac Seumalo|G|Questionable|Shoulder|Dec 27
