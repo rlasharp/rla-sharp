@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 22:32Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-21 23:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -17,8 +17,6 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
-Noa Essengue|F|Day-To-Day|pelvis bruise|Dec 21
-Nic Claxton|C|Day-To-Day|groin soreness|Dec 21
 Jalen Smith|F|Out|calf strain|Dec 23
 Caleb Wilson|F|Out|hand|Jan 2
 #Cleveland Cavaliers
@@ -34,7 +32,7 @@ P.J. Washington|F|Out|finger sprain|Dec 26
 #Denver Nuggets
 Trevon Brazile|F|Out|thumb sprain|Dec 23
 #Detroit Pistons
-Jalen Duren|C|Day-To-Day|hamstring|Dec 22
+Jalen Duren|C|Day-To-Day|hamstring|Dec 23
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
@@ -70,8 +68,6 @@ Lawson Lovering|C|Day-To-Day|toe sprain|Dec 21
 Ty Jerome|G|Out|hamstring strain|Jan 3
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
-#Miami Heat
-Andrew Wiggins|F|Day-To-Day|back spasms|Dec 21
 #Milwaukee Bucks
 Caris LeVert|G|Out|knee|Dec 23
 Kyle Kuzma|F|Out|groin|Dec 23
@@ -90,14 +86,14 @@ Michael Porter Jr.|F|Day-To-Day|illness|Dec 21
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
 #New York Knicks
+Jalen Brunson|G|Out|wrist soreness|Dec 23
 Miles McBride|G|Out|groin|Dec 23
 Landry Shamet|G|Out|calf|Dec 23
-Jalen Brunson|G|Out|wrist soreness|Dec 23
 Mohamed Diawara|F|Out|calf strain|Dec 25
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 23
 #Oklahoma City Thunder
+Alex Caruso|G|Out|ankle sprain|Dec 23
 Jaylin Williams|F|Day-To-Day|back spasms|Dec 22
-Alex Caruso|G|Day-To-Day|ankle sprain|Dec 22
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
@@ -113,7 +109,6 @@ Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
 Rayan Rupert|G|Out|personal|Dec 23
 Joel Embiid|C|Out|ankle sprain|Dec 29
-Dominick Barlow|F|Day-To-Day|illness|Dec 21
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Koa Peat|F|Out|ankle soreness|Dec 23
@@ -121,7 +116,6 @@ Collin Gillespie|G|Out|ankle sprain|Dec 21
 Dillon Brooks|F|Out|knee strain|Dec 23
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Jrue Holiday|G|Day-To-Day|shoulder soreness|Dec 21
 Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
