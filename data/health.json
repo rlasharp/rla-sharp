@@ -1,19 +1,19 @@
 {
  "auto": {
-  "at": "2026-12-21T06:20:40+00:00",
+  "at": "2026-12-21T06:28:01+00:00",
   "ok": true,
-  "summary": "t old\nnhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: 0/32 teams\nNHL PP time: 742 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 711 skaters, 71 goalies, 276 props, 576 finals, 47 requests\nsocmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 120 upcoming matches (6 with odds, 120 with estimates, 112 with weather, 6 with referee), 2363 player props, 6112 players\nUFC: 112 fighters, 1068 past fights, 71 requests\ncfb: 0 players with logs, 18 focus games, 552 requests\ncbb: 3022 players with logs, 161 focus games, 564 requests\nFutures: nba: 12 futures markets, 167 prices nhl: 1 futures markets, 78 prices nfl: 16 futures markets, 127 prices \ntrack: nba 2026-12-21: snapshot 0 props, 10 games \u00b7 graded: NHL plays 25-27, best props NBA 125-135 NFL 66-109 NHL 110-93\nSite check OK \u2014 published (2026-12-21T06:18:33Z)\n"
+  "summary": "t old\nnhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: 0/32 teams\nNHL PP time: 742 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 711 skaters, 71 goalies, 276 props, 576 finals, 47 requests\nsocmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 120 upcoming matches (6 with odds, 120 with estimates, 112 with weather, 6 with referee), 2363 player props, 6112 players\nUFC: 112 fighters, 1068 past fights, 73 requests\ncfb: 0 players with logs, 18 focus games, 551 requests\ncbb: 3022 players with logs, 161 focus games, 564 requests\nFutures: nba: 12 futures markets, 167 prices nhl: 1 futures markets, 78 prices nfl: 16 futures markets, 127 prices \ntrack: nba 2026-12-21: snapshot 0 props, 10 games \u00b7 graded: NHL plays 25-27, best props NBA 125-135 NFL 66-109 NHL 110-93\nSite check OK \u2014 published (2026-12-21T06:25:53Z)\n"
  },
  "site": {
-  "at": "2026-12-21T06:20:40+00:00",
-  "ok": true,
-  "issue": ""
+  "at": "2026-12-21T06:28:01+00:00",
+  "ok": false,
+  "issue": "site is stale: GitHub Pages has not deployed the last update (62 min old)"
  },
  "nhl": {
-  "at": "2026-12-21T06:20:40+00:00",
+  "at": "2026-12-21T06:28:01+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Mon Dec 21 1:18 AM ET",
+  "gen": "Mon Dec 21 1:25 AM ET",
   "odds_at": "2026-12-21T05:20:50+00:00",
   "backfill": "1312/1312"
  },
@@ -6209,11 +6209,11 @@
    "published": true
   },
   {
-   "at": "2026-12-21T06:20:40+00:00",
+   "at": "2026-12-21T06:28:01+00:00",
    "what": "all",
    "ok": true,
-   "site_ok": true,
-   "site_issue": "",
+   "site_ok": false,
+   "site_issue": "site is stale: GitHub Pages has not deployed the last update (62 min old)",
    "fails": [
     "nhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old",
     "nhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old",
