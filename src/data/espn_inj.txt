@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-22 06:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-22 07:01Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 L.J. Collier|DE|Out|Knee|Feb 15
