@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-21 23:18Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-22 00:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Kedon Slovis|QB|Questionable|Abdomen|Dec 27
@@ -116,12 +116,13 @@ Cole Van Lanen|OT|Out|Ankle|Jan 16
 Daniel Faalele|G|Questionable|Ankle|Dec 27
 LeQuint Allen Jr.|RB|Questionable|Shoulder|Dec 27
 #KC
-L'Jarius Sneed|CB|Questionable|Knee|Dec 21
-Jaylon Moore|OT|Questionable|Ankle|Dec 21
-Bryson Eason|DT|Questionable|Illness|Dec 21
-Jeffrey Bassa|LB|Questionable|Ankle|Dec 21
+Diego Pounds|OT|Out|Coach's Decision|Dec 27
+Jaylon Moore|OT|Out|Ankle|Dec 27
+Omarr Norman-Lott|DT|Out|Knee|Dec 27
+Garrett Nussmeier|QB|Out|Coach's Decision|Dec 27
+Harrison Butker|PK|Out|Coach's Decision|Dec 27
+Bryson Eason|DT|Out|Illness|Dec 27
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
-Omarr Norman-Lott|DT|Questionable|Knee|Dec 21
 #LV
 Maxx Crosby|DE|Questionable|Shoulder|Dec 27
 Darrell Luter Jr.|CB|Out|Hamstring|Dec 27
@@ -155,13 +156,14 @@ Carson Wentz|QB|Out|Back|Dec 26
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 Andrew Van Ginkel|LB|IR|Shoulder|Feb 15
 #NE
+Karon Prunty|CB|Out|Coach's Decision|Dec 27
+Drake Maye|QB|Out|Lower Leg|Jan 3
+Channing Canada|CB|Out|Coach's Decision|Dec 27
+Dametrious Crownover|OT|Out|Coach's Decision|Dec 27
 Caleb Lomu|OT|IR|Knee|Jan 16
-Tommy DeVito|QB|Questionable|Chest|Dec 21
 TreVeyon Henderson|RB|IR|Illness|Dec 27
-DeMario Douglas|WR|Questionable|Ankle|Dec 21
 A.J. Brown|WR|IR|Hamstring|Jan 16
 Harold Landry III|LB|Out|Knee|Dec 27
-Drake Maye|QB|Out|Lower Leg|Jan 3
 #NO
 Tyler Shough|QB|Out|Shoulder - AC Joint|Jan 3
 Pete Werner|LB|Out|Hamstring|Dec 27
@@ -181,11 +183,11 @@ Dylan Parham|G|Questionable|Knee|Dec 27
 Tyler Baron|DE|Out|Knee|Dec 27
 Blake Freeland|OT|IR|Back|Jan 17
 #PHI
+Joe Milton III|QB|Doubtful|Ankle|Dec 24
 Riq Woolen|CB|Out|Quadriceps|Dec 24
 Kelee Ringo|CB|Out|Hamstring|Dec 24
 Dallas Goedert|TE|Out|Shoulder|Dec 24
 Darius Cooper|WR|Out|Knee|Dec 24
-Joe Milton III|QB|Doubtful|Ankle|Dec 24
 Saquon Barkley|RB|Questionable|Shoulder|Dec 24
 Will Shipley|RB|Questionable|Oblique|Dec 24
 Nolan Smith Jr.|LB|Questionable|Elbow|Dec 24
