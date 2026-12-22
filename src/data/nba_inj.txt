@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 00:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 01:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -22,11 +22,12 @@ Caleb Wilson|F|Out|hand|Jan 2
 Peyton Watson|G|Out|back soreness|Dec 23
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
-Kyrie Irving|G|Out|knee not specified|Dec 26
-Dereck Lively II|C|Out|foot surgery|Dec 26
+Naji Marshall|F|Day-To-Day|shoulder stinger|Dec 22
+Jett Howard|G|Out|knee sprain|Dec 23
 Sergio de Larrea|F|Out|knee strain|Dec 22
 Tarik Biberovic|F|Out|heel inflammation|Dec 22
-Jett Howard|G|Out|knee sprain|Dec 22
+Kyrie Irving|G|Out|knee not specified|Dec 26
+Dereck Lively II|C|Out|foot surgery|Dec 26
 P.J. Washington|F|Out|finger sprain|Dec 26
 #Denver Nuggets
 Trevon Brazile|F|Out|thumb sprain|Dec 23
@@ -59,10 +60,8 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 Adou Thiero|F|Out|face bruise|Dec 23
 Matisse Thybulle|G|Day-To-Day|knee bruise|Dec 21
 #Memphis Grizzlies
-Cameron Boozer|F|Out|ankle sprain|Dec 21
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Quinten Post|C|Out|ankle sprain|Dec 23
-Isaiah Stewart|C|Day-To-Day|knee soreness|Dec 21
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 21
 Ty Jerome|G|Out|hamstring strain|Jan 3
 GG Jackson|F|Out|foot surgery|Jan 18
@@ -79,8 +78,6 @@ Anthony Edwards|G|Out|knee surgery|Dec 28
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Joan Beringer|F|Out|knee sprain|Dec 25
 #New Orleans Pelicans
-Trendon Watford|F|Day-To-Day|ankle sprain|Dec 21
-Michael Porter Jr.|F|Day-To-Day|illness|Dec 21
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
 #New York Knicks
