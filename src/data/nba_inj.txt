@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 17:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 18:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -45,8 +45,7 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
-Steven Adams|C|Day-To-Day|back|Dec 23
-Jabari Smith Jr.|F|Day-To-Day|ankle sprain|Dec 23
+Jabari Smith Jr.|F|Out|ankle sprain|Dec 27
 #Indiana Pacers
 Braden Smith|G|Day-To-Day|illness|Dec 23
 T.J. McConnell|G|Day-To-Day|hamstring|Dec 23
