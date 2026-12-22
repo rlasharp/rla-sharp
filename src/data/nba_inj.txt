@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 03:11Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 04:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -60,7 +60,7 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Adou Thiero|F|Out|face bruise|Dec 23
 #Memphis Grizzlies
-Jaylen Wells|F|Day-To-Day|neck|Dec 21
+Jaylen Wells|F|Out|neck|Dec 23
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Quinten Post|C|Out|ankle sprain|Dec 23
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 21
