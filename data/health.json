@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-22T02:16:06+00:00",
+  "at": "2026-12-22T03:14:11+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 70 games kept (0 new), 1501 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 85 confirmed / 15 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 425 games cached\nNBA refs: 9 crews posted today\nliveprops: 1308 feed lines merged (0 skipped from other days), 1307 total, unmatched names: []\nNBA data: teams 30, results 425 (through 2026-12-20), players 500, slate 10, lines 10, props 1307, inj teams 30, prev-season players 288, play log 52, adv 451, qtr games 425, h2h 3/7/2/2/4/3/4/2/2/3\nnhllines: 32/32 teams\nNHL PP time: 742 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 708 skaters, 70 goalies, 1066 props, 577 finals, 47 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 25-27, best props NBA 125-135 NFL 66-109 NHL 110-93\nSite check OK \u2014 published (2026-12-22T02:15:33Z)\n"
+  "summary": "NBA finals from ESPN: 74 games kept (4 new), 1586 player lines\nnbaespn: 4 game(s) filled from ESPN box scores (hoopR doesn't have them yet): POR@BKN, PHI@CHA, NY@CLE, SAC@ORL\nNBA injuries refreshed\nnbalineups: 10 games, 100 confirmed / 0 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 425 games cached\nNBA refs: 9 crews posted today\nliveprops: 1308 feed lines merged (0 skipped from other days), 1307 total, unmatched names: []\nNBA data: teams 30, results 429 (through 2026-12-21), players 500, slate 10, lines 10, props 1307, inj teams 30, prev-season players 288, play log 52, adv 454, qtr games 425, h2h 3/7/2/2/4/3/4/2/2/3\nnhllines: 32/32 teams\nNHL PP time: 742 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 708 skaters, 70 goalies, 1066 props, 579 finals, 53 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 25-27, best props NBA 125-135 NFL 66-109 NHL 110-94\nSite check OK \u2014 published (2026-12-22T03:13:39Z)\n"
  },
  "site": {
   "at": "2026-12-21T23:23:25+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-22T02:16:06+00:00",
+  "at": "2026-12-22T03:14:11+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Mon Dec 21 9:15 PM ET",
+  "gen": "Mon Dec 21 10:13 PM ET",
   "odds_at": "2026-12-21T22:56:29+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-23T01:08:57+00:00",
-   "what": "nba,nfl,nhl,soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-23T02:03:49+00:00",
    "what": "all",
@@ -6223,6 +6213,16 @@
   },
   {
    "at": "2026-12-22T02:16:06+00:00",
+   "what": "nba,nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-22T03:14:11+00:00",
    "what": "nba,nhl",
    "ok": true,
    "site_ok": true,
