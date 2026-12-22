@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-22T00:16:21+00:00",
+  "at": "2026-12-22T01:16:44+00:00",
   "ok": true,
-  "summary": "ines: MIN not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: MTL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: NJD not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: NSH not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: NYI not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: NYR not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: OTT not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: PHI not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old\nnhllines: 0/32 teams\nNHL PP time: 742 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 708 skaters, 70 goalies, 1066 props, 577 finals, 47 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 25-27, best props NBA 125-135 NFL 66-109 NHL 110-93\nSite check OK \u2014 published (2026-12-22T00:15:49Z)\n"
+  "summary": "NBA finals from ESPN: 70 games kept (0 new), 1501 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 10 games, 80 confirmed / 20 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 425 games cached\nNBA refs: 9 crews posted today\nliveprops: 1308 feed lines merged (0 skipped from other days), 1307 total, unmatched names: []\nNBA data: teams 30, results 425 (through 2026-12-20), players 500, slate 10, lines 10, props 1307, inj teams 30, prev-season players 288, play log 52, adv 451, qtr games 425, h2h 3/7/2/2/4/3/4/2/2/3\nnhllines: 32/32 teams\nNHL PP time: 742 players, 0 ESPN requests this run\nNHL data: 5 games today, 11 tomorrow, 32 teams, 708 skaters, 70 goalies, 1066 props, 577 finals, 47 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 25-27, best props NBA 125-135 NFL 66-109 NHL 110-93\nSite check OK \u2014 published (2026-12-22T01:16:10Z)\n"
  },
  "site": {
   "at": "2026-12-21T23:23:25+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-22T00:16:21+00:00",
+  "at": "2026-12-22T01:16:44+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Mon Dec 21 7:15 PM ET",
+  "gen": "Mon Dec 21 8:16 PM ET",
   "odds_at": "2026-12-21T22:56:29+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-22T23:27:01+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "UFC data FAILED \u2014 kept old:     if it.get(\"type\") == \"total\" or it.get(\"name\") == \"overall\":        ^^^^^^ AttributeError: 'NoneType' object has no attribute 'g"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-23T00:19:38+00:00",
    "what": "nba,nfl,nhl,soc",
@@ -6230,6 +6218,16 @@
     "nhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old",
     "nhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old"
    ],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-22T01:16:44+00:00",
+   "what": "nba,nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
    "check_failed": false,
    "published": true
   }
