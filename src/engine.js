@@ -15,43 +15,43 @@ const TEAMS = {
  TEN:["Tennessee Titans",1,6,"#4B92DB"], WAS:["Washington Commanders",1,4,"#5A1414"]
 };
 const TEAM_IDS = Object.keys(TEAMS);
-// Week 15 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
+// Week 16 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
 const SLATE = [
- {id:1,away:"SF",home:"LAC",final:[31,21],when:"Thu Dec 17 · 8:15 PM",wp:null,tv:"TNF"},
- {id:2,away:"SEA",home:"PHI",final:[25,17],when:"Sat Dec 19 · 5:00 PM",wp:null},
- {id:3,away:"CHI",home:"BUF",final:[28,34],when:"Sat Dec 19 · 8:20 PM",wp:null},
- {id:4,away:"MIA",home:"GB",final:[7,28],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:5,away:"IND",home:"TEN",final:[14,20],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:6,away:"CLE",home:"NYG",final:[13,21],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:7,away:"BAL",home:"PIT",final:[13,13],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:8,away:"NO",home:"TB",final:[32,20],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:9,away:"ATL",home:"WAS",final:[22,21],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:10,away:"CIN",home:"CAR",final:[20,45],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:11,away:"JAX",home:"HOU",final:[16,10],when:"Sun Dec 20 · 1:00 PM",wp:null},
- {id:12,away:"NYJ",home:"ARI",final:[35,14],when:"Sun Dec 20 · 4:05 PM",wp:null},
- {id:13,away:"DEN",home:"LV",final:[31,30],when:"Sun Dec 20 · 4:25 PM",wp:null},
- {id:14,away:"DAL",home:"LAR",final:[23,30],when:"Sun Dec 20 · 4:25 PM",wp:null},
- {id:15,away:"DET",home:"MIN",final:[27,24],when:"Sun Dec 20 · 8:20 PM",wp:null,tv:"SNF"},
- {id:16,away:"NE",home:"KC",when:"Mon Dec 21 · 8:15 PM",wp:null,tv:"MNF"}
+ {id:1,away:"HOU",home:"PHI",when:"Thu Dec 24 · 8:15 PM",wp:null,tv:"TNF"},
+ {id:2,away:"GB",home:"CHI",when:"Fri Dec 25 · 1:00 PM",wp:null},
+ {id:3,away:"BUF",home:"DEN",when:"Fri Dec 25 · 4:30 PM",wp:null},
+ {id:4,away:"LAR",home:"SEA",when:"Fri Dec 25 · 8:15 PM",wp:null},
+ {id:5,away:"CIN",home:"IND",when:"Sat Dec 26 · 4:30 PM",wp:null},
+ {id:6,away:"WAS",home:"MIN",when:"Sat Dec 26 · 8:00 PM",wp:null},
+ {id:7,away:"TB",home:"ATL",when:"Sun Dec 27 · 1:00 PM",wp:null},
+ {id:8,away:"LAC",home:"MIA",when:"Sun Dec 27 · 1:00 PM",wp:null},
+ {id:9,away:"ARI",home:"NO",when:"Sun Dec 27 · 1:00 PM",wp:null},
+ {id:10,away:"NE",home:"NYJ",when:"Sun Dec 27 · 1:00 PM",wp:null},
+ {id:11,away:"CAR",home:"PIT",when:"Sun Dec 27 · 1:00 PM",wp:null},
+ {id:12,away:"CLE",home:"BAL",when:"Sun Dec 27 · 1:00 PM",wp:null},
+ {id:13,away:"TEN",home:"LV",when:"Sun Dec 27 · 4:05 PM",wp:null},
+ {id:14,away:"SF",home:"KC",when:"Sun Dec 27 · 4:25 PM",wp:null},
+ {id:15,away:"JAX",home:"DAL",when:"Sun Dec 27 · 8:20 PM",wp:null,tv:"SNF"},
+ {id:16,away:"NYG",home:"DET",when:"Mon Dec 28 · 8:15 PM",wp:null,tv:"MNF"}
 ];
-// REAL lines: DraftKings via ESPN, Mon Dec 14 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]
+// REAL lines: DraftKings via ESPN, Tue Dec 22 2026 (updated by every automatic run until kickoff). sp = HOME spread, ml = [away, home]
 const LINES = {
- 1:{sp:9.5,ml:[-537,407],tot:50.5},
- 2:{sp:11.5,ml:[-760,540],tot:40.5},
- 3:{sp:-3,ml:[149,-178],tot:56.5},
- 4:{sp:-13.5,ml:[660,-1000],tot:45.5},
- 5:{sp:-1.5,ml:[106,-126],tot:47.5},
- 6:{sp:-2.5,ml:[117,-138],tot:40.5},
- 7:{sp:-2.5,ml:[120,-142],tot:39.5},
- 8:{sp:-6.5,ml:[249,-306],tot:43.5},
- 9:{sp:-5.5,ml:[238,-292],tot:43.5},
- 10:{sp:3.5,ml:[-187,157],tot:56.5},
- 11:{sp:-3.5,ml:[169,-202],tot:40.5},
- 12:{sp:4.5,ml:[-220,183],tot:43.5},
- 13:{sp:6.5,ml:[-281,230],tot:44.5},
- 14:{sp:-4.5,ml:[184,-222],tot:51.5},
- 15:{sp:-3.5,ml:[160,-191],tot:46.5},
- 16:{sp:-10.5,ml:[468,-640],tot:36.5}
+ 1:{sp:7,ml:[-354,283],tot:36.5},
+ 2:{sp:-3.5,ml:[158,-188],tot:49.5},
+ 3:{sp:3,ml:[-174,146],tot:51.5},
+ 4:{sp:-3.5,ml:[163,-195],tot:40.5},
+ 5:{sp:7,ml:[-322,261],tot:53.5},
+ 6:{sp:-7,ml:[252,-310],tot:41.5},
+ 7:{sp:3,ml:[-156,131],tot:42.5},
+ 8:{sp:4.5,ml:[-223,186],tot:41.5},
+ 9:{sp:-6,ml:[219,-267],tot:44.5},
+ 10:{sp:-2.5,ml:[110,-130],tot:40.5},
+ 11:{sp:3,ml:[-154,130],tot:42.5},
+ 12:{sp:-3,ml:[123,-146],tot:40.5},
+ 13:{sp:-3,ml:[132,-156],tot:51.5},
+ 14:{sp:3,ml:[-167,140],tot:47.5},
+ 15:{sp:3.5,ml:[-203,170],tot:53.5},
+ 16:{sp:-6,ml:[227,-276],tot:48.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};
