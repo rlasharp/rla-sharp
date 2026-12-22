@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 02:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -36,8 +36,10 @@ Jalen Duren|C|Out|hamstring|Dec 23
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-Draymond Green|F|Day-To-Day|abdomen|Dec 22
+Gary Payton II|G|Day-To-Day|ankle sprain|Dec 22
 De'Anthony Melton|G|Out|knee soreness|Dec 22
+Al Horford|C|Day-To-Day|back|Dec 22
+Draymond Green|F|Day-To-Day|abdomen|Dec 22
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
@@ -58,7 +60,6 @@ Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Adou Thiero|F|Out|face bruise|Dec 23
-Matisse Thybulle|G|Day-To-Day|knee bruise|Dec 21
 #Memphis Grizzlies
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Quinten Post|C|Out|ankle sprain|Dec 23
@@ -111,6 +112,7 @@ Koa Peat|F|Out|ankle soreness|Dec 23
 Dillon Brooks|F|Out|knee strain|Dec 23
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Robert Williams III|C|Day-To-Day|knee|Dec 21
 Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
