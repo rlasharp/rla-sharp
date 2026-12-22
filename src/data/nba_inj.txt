@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 14:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 15:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -63,7 +63,7 @@ Adou Thiero|F|Out|face bruise|Dec 23
 Jaylen Wells|F|Day-To-Day|neck|Dec 23
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Quinten Post|C|Out|ankle sprain|Dec 23
-Lawson Lovering|C|Day-To-Day|toe sprain|Dec 21
+Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
@@ -112,7 +112,7 @@ Koa Peat|F|Out|ankle soreness|Dec 23
 Dillon Brooks|F|Out|knee strain|Dec 23
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Robert Williams III|C|Day-To-Day|knee|Dec 21
+Robert Williams III|C|Day-To-Day|knee|Dec 23
 Ja Morant|G|Out|nose bruise|Dec 23
 Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
