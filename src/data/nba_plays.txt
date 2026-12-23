@@ -52,3 +52,5 @@
 2026-12-20|Carter Bryant|pra|u|13.5|-132|FanDuel|SA|NO
 2026-12-20|Devin Vassell|ra|u|7.5|-136|FanDuel|SA|NO
 2026-12-21|Nikola Vucevic|pra|u|23.5|-135|Fanatics|ORL|SAC
+2026-12-23|Anfernee Simons|ra|u|3.5|-136|Unibet|PHI|HOU
+2026-12-23|Coby White|reb|u|3.5|-139|DraftKings|CHA|ORL
