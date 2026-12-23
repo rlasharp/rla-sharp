@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-23 02:55Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-23 05:50Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Teagan Quitoriano|TE|IR|Hamstring|Feb 15
@@ -22,10 +22,10 @@ Rashod Bateman|WR|Out|Personal|Feb 15
 Trey Hendrickson|LB|IR|Elbow|Feb 15
 Devontez Walker|WR|IR|Knee|Feb 15
 #BUF
+Greg Rousseau|LB|Questionable|Knee|Dec 25
 Zane Durant|DT|IR|Neck|Dec 25
 Keleki Latu|TE|Questionable|Thumb|Dec 25
 Greg Gaines|DT|Questionable|Ankle|Dec 25
-Greg Rousseau|LB|Questionable|Knee|Dec 25
 Landon Jackson|DE|Questionable|Concussion|Dec 25
 Joshua Palmer|WR|IR|Hamstring|Jan 3
 Dee Alford|CB|IR|Forearm|Feb 15
@@ -175,8 +175,6 @@ Drake Maye|QB|Out|Lower Leg|Jan 10
 Reggie Gilliam|FB|Questionable|Wrist|Dec 27
 TreVeyon Henderson|RB|IR|Illness|Dec 27
 Caleb Lomu|OT|IR|Knee|Jan 16
-A.J. Brown|WR|IR|Hamstring|Jan 16
-Harold Landry III|LB|Out|Knee|Dec 27
 #NO
 Barion Brown|WR|Out|Knee|Jan 3
 Pete Werner|LB|Questionable|Hamstring|Dec 27
