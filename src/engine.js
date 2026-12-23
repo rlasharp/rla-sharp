@@ -38,19 +38,19 @@ const SLATE = [
 const LINES = {
  1:{sp:7,ml:[-364,291],tot:36.5},
  2:{sp:-3.5,ml:[150,-178],tot:47.5},
- 3:{sp:3,ml:[-180,151],tot:52.5},
+ 3:{sp:3,ml:[-181,152],tot:52.5},
  4:{sp:-3.5,ml:[161,-192],tot:40.5},
  5:{sp:7,ml:[-324,262],tot:53.5},
  6:{sp:-7,ml:[259,-320],tot:42.5},
  7:{sp:3,ml:[-149,126],tot:42.5},
  8:{sp:4.5,ml:[-199,167],tot:41.5},
- 9:{sp:-6,ml:[227,-277],tot:44.5},
- 10:{sp:-1.5,ml:[107,-127],tot:40.5},
+ 9:{sp:-6,ml:[225,-274],tot:44.5},
+ 10:{sp:-1.5,ml:[107,-126],tot:40.5},
  11:{sp:3,ml:[-153,129],tot:43.5},
- 12:{sp:-3,ml:[123,-146],tot:40.5},
- 13:{sp:-2.5,ml:[127,-150],tot:51.5},
+ 12:{sp:-3,ml:[124,-146],tot:40.5},
+ 13:{sp:-2.5,ml:[126,-149],tot:51.5},
  14:{sp:3,ml:[-181,151],tot:46.5},
- 15:{sp:3.5,ml:[-209,175],tot:54.5},
+ 15:{sp:3.5,ml:[-210,175],tot:54.5},
  16:{sp:-5.5,ml:[199,-240],tot:50.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
