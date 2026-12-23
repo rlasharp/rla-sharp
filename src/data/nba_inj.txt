@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-23 22:16Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-23 23:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -45,8 +45,6 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
-Marcus Smart|G|Day-To-Day|back|Dec 23
-Tari Eason|F|Day-To-Day|toe|Dec 23
 Jabari Smith Jr.|F|Out|ankle sprain|Dec 27
 #Indiana Pacers
 Kelly Oubre Jr.|G|Day-To-Day|illness|Dec 23
@@ -92,7 +90,6 @@ Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 28
 #New York Knicks
 Miles McBride|G|Out|groin|Dec 25
 Landry Shamet|G|Out|calf|Dec 25
-Jalen Brunson|G|Day-To-Day|wrist soreness|Dec 23
 Mohamed Diawara|F|Out|calf strain|Dec 27
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 25
 #Oklahoma City Thunder
@@ -112,7 +109,6 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
-Rayan Rupert|G|Day-To-Day|personal|Dec 23
 LeBron James|F|Out|back|Dec 25
 Joel Embiid|C|Out|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
@@ -147,7 +143,7 @@ Kawhi Leonard|F|Out|knee surgery|Feb 26
 Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Dec 30
 #Washington Wizards
-Anthony Davis|F|Day-To-Day|back soreness|Dec 23
+Anthony Davis|F|Out|back soreness|Dec 26
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 26
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
