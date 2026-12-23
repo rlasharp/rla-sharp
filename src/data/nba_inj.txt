@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-22 23:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-23 00:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -52,7 +52,9 @@ Marcus Smart|G|Day-To-Day|back|Dec 23
 Tari Eason|F|Day-To-Day|toe|Dec 23
 Jabari Smith Jr.|F|Out|ankle sprain|Dec 27
 #Indiana Pacers
+Johnny Furphy|G|Day-To-Day|knee|Dec 23
 Braden Smith|G|Day-To-Day|illness|Dec 23
+Ivica Zubac|C|Day-To-Day|ankle soreness|Dec 23
 T.J. McConnell|G|Day-To-Day|hamstring|Dec 23
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
@@ -65,9 +67,10 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Adou Thiero|F|Day-To-Day|face bruise|Dec 23
 #Memphis Grizzlies
-Jaylen Wells|F|Day-To-Day|neck|Dec 23
+Jaylen Wells|F|Day-To-Day|neck soreness|Dec 23
+Quinten Post|C|Out|ankle sprain|Dec 26
+Cedric Coward|F|Day-To-Day|neck|Dec 23
 Karim Lopez|F|Out|hamstring strain|Dec 29
-Quinten Post|C|Out|ankle sprain|Dec 23
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
 GG Jackson|F|Out|foot surgery|Jan 18
@@ -94,8 +97,8 @@ Jalen Brunson|G|Day-To-Day|wrist soreness|Dec 23
 Mohamed Diawara|F|Out|calf strain|Dec 25
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 25
 #Oklahoma City Thunder
+Jaylin Williams|F|Out|back spasms|Dec 23
 Alex Caruso|G|Out|ankle sprain|Dec 23
-Jaylin Williams|F|Day-To-Day|back spasms|Dec 22
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
