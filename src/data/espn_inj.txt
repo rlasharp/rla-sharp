@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-23 06:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-23 11:50Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Teagan Quitoriano|TE|IR|Hamstring|Feb 15
