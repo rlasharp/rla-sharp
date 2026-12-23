@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-23 15:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-23 17:06Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -7,16 +7,17 @@ Jalen Johnson|F|Out|ankle sprain|Dec 26
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
+Amari Williams|F|Out|teeth surgery|Dec 25
 Neemias Queta|C|Day-To-Day|knee bruise|Dec 23
 #Brooklyn Nets
-Day'Ron Sharpe|C|Day-To-Day|hip|Dec 23
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Moussa Diabate|F|Out|concussion|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
-Noa Essengue|F|Day-To-Day|hip|Dec 23
-Caleb Wilson|F|Out|hand|Dec 23
+Patrick Williams|F|Day-To-Day|hamstring soreness|Dec 23
+Caleb Wilson|F|Out|hand|Dec 26
+Noa Essengue|F|Day-To-Day|hip bruise|Dec 23
 Jalen Smith|F|Out|calf strain|Dec 26
 #Cleveland Cavaliers
 Peyton Watson|G|Day-To-Day|back soreness|Dec 23
@@ -100,8 +101,8 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Paolo Banchero|F|Out|ankle sprain|Dec 29
 Franz Wagner|F|Out|ankle sprain|Dec 29
+Paolo Banchero|F|Out|ankle sprain|Dec 29
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
