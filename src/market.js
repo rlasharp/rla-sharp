@@ -4,22 +4,22 @@
          (WIN DAILY odds comparison — Week 9 page not posted yet on Nov 2; added when available). US books — availability varies; in Quebec the
          only provincially regulated sportsbook is Loto-Québec's Mise-o-jeu.
    PROP_MOVE: player-prop line moves where both the opening and current number were published. */
-const MARKET_ASOF="Thu Dec 24, 12 PM ET";
+const MARKET_ASOF="Thu Dec 24, 6 PM ET";
 const MOVE={
- 1:{open:{sp:-4.5,tot:49.5},now:{sp:6.5,tot:35.5,ml:[-289,236]}},
- 2:{open:{sp:4.5,tot:48.5},now:{sp:-3.5,tot:48.5,ml:[145,-172]}},
- 3:{open:{sp:-3.5,tot:41.5},now:{sp:3,tot:52.5,ml:[-180,152]}},
- 4:{open:{sp:1.5,tot:52.5},now:{sp:-3.5,tot:38.5,ml:[174,-208]}},
- 5:{open:{sp:3,tot:42.5},now:{sp:7.5,tot:53.5,ml:[-387,307]}},
+ 1:{open:{sp:-4.5,tot:49.5},now:{sp:6.5,tot:35.5,ml:[-298,243]}},
+ 2:{open:{sp:4.5,tot:48.5},now:{sp:-3,tot:48.5,ml:[146,-173]}},
+ 3:{open:{sp:-3.5,tot:41.5},now:{sp:3,tot:52.5,ml:[-176,148]}},
+ 4:{open:{sp:1.5,tot:52.5},now:{sp:-3.5,tot:38.5,ml:[175,-209]}},
+ 5:{open:{sp:3,tot:42.5},now:{sp:7.5,tot:53.5,ml:[-398,315]}},
  6:{open:{sp:6.5,tot:47.5},now:{sp:-7,tot:42.5,ml:[266,-329]}},
- 7:{open:{sp:4.5,tot:50.5},now:{sp:3,tot:42.5,ml:[-153,129]}},
- 8:{open:{sp:-5.5,tot:44.5},now:{sp:4.5,tot:42.5,ml:[-210,175]}},
- 9:{open:{sp:-9.5,tot:41.5},now:{sp:-6.5,tot:44.5,ml:[227,-276]}},
- 10:{open:{sp:-1.5,tot:43.5},now:{sp:-3,tot:41.5,ml:[125,-148]}},
- 11:{open:{sp:-8.5,tot:46.5},now:{sp:3,tot:42.5,ml:[-151,128]}},
- 12:{open:{sp:-13.5,tot:45.5},now:{sp:-3,tot:41.5,ml:[126,-149]}},
- 13:{open:{sp:-1.5,tot:46.5},now:{sp:-3,tot:51.5,ml:[129,-153]}},
- 14:{open:{sp:-3.5,tot:48.5},now:{sp:3,tot:47.5,ml:[-182,152]}},
+ 7:{open:{sp:4.5,tot:50.5},now:{sp:3,tot:42.5,ml:[-152,129]}},
+ 8:{open:{sp:-5.5,tot:44.5},now:{sp:4.5,tot:42.5,ml:[-209,175]}},
+ 9:{open:{sp:-9.5,tot:41.5},now:{sp:-6.5,tot:44.5,ml:[233,-286]}},
+ 10:{open:{sp:-1.5,tot:43.5},now:{sp:-3,tot:41.5,ml:[126,-149]}},
+ 11:{open:{sp:-8.5,tot:46.5},now:{sp:3,tot:42.5,ml:[-150,126]}},
+ 12:{open:{sp:-13.5,tot:45.5},now:{sp:-3,tot:41.5,ml:[135,-160]}},
+ 13:{open:{sp:-1.5,tot:46.5},now:{sp:-3,tot:51.5,ml:[130,-154]}},
+ 14:{open:{sp:-3.5,tot:48.5},now:{sp:3,tot:47.5,ml:[-178,149]}},
  15:{open:{sp:3,tot:48.5},now:{sp:3.5,tot:54.5,ml:[-204,171]}}};
 // [awayLine,price,book],[homeLine,price,book] · ml [price,book] x2 · tot [line,price,book] over/under
 const BEST={};

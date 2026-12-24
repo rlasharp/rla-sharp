@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 18:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 23:15Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -7,7 +7,7 @@ Jalen Johnson|F|Out|ankle sprain|Dec 29
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Amari Williams|F|Out|teeth surgery|Dec 25
+Amari Williams|F|Out|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -71,21 +71,23 @@ Caris LeVert|G|Out|knee|Dec 27
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 27
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Terrence Shannon Jr.|G|Out|wrist bruise|Dec 25
-Anthony Edwards|G|Out|knee surgery|Dec 28
+Bones Hyland|G|Out|ankle sprain|Dec 27
+Jonathan Kuminga|F|Day-To-Day|foot|Dec 25
+Donte DiVincenzo|G|Out|achilles surgery|Dec 25
+Terrence Shannon Jr.|G|Out|wrist bruise|Dec 27
+Anthony Edwards|G|Out|knee surgery|Jan 18
 Joan Beringer|F|Out|knee sprain|Dec 27
 #New Orleans Pelicans
 Zion Williamson|F|Out|personal|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
 Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 28
 #New York Knicks
-Miles McBride|G|Out|groin|Dec 25
-Landry Shamet|G|Out|calf|Dec 25
-Mohamed Diawara|F|Out|calf strain|Dec 27
+Miles McBride|G|Out|groin|Dec 27
+Landry Shamet|G|Out|calf|Dec 27
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 25
+Mohamed Diawara|F|Out|calf strain|Dec 27
 #Oklahoma City Thunder
-Jaylin Williams|F|Out|illness|Dec 25
-Alex Caruso|G|Out|ankle sprain|Dec 25
+Jaylin Williams|F|Out|illness|Dec 27
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
@@ -100,7 +102,7 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
-LeBron James|F|Out|back|Dec 25
+LeBron James|F|Day-To-Day|back|Dec 25
 Joel Embiid|C|Out|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
