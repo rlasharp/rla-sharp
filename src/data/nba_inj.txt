@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 00:55Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 01:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,7 +11,6 @@ Amari Williams|F|Out|teeth surgery|Dec 25
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Coby White|G|Day-To-Day|shoulder|Dec 23
 Moussa Diabate|F|Out|concussion|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
@@ -47,11 +46,11 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
 Jabari Smith Jr.|F|Out|ankle sprain|Dec 27
 #Indiana Pacers
-Kelly Oubre Jr.|G|Day-To-Day|illness|Dec 23
-T.J. McConnell|G|Day-To-Day|hamstring|Dec 23
+Kelly Oubre Jr.|G|Day-To-Day|undisclosed|
+T.J. McConnell|G|Day-To-Day|undisclosed|
 Johnny Furphy|G|Day-To-Day|knee|Dec 23
-Braden Smith|G|Day-To-Day|illness|Dec 23
-Ivica Zubac|C|Day-To-Day|ankle soreness|Dec 23
+Braden Smith|G|Day-To-Day|illness|Dec 26
+Ivica Zubac|C|Day-To-Day|undisclosed|
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
@@ -121,8 +120,8 @@ Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
+Keegan Murray|F|Out|ankle|Dec 31
 Leaky Black|F|Out|ankle soreness|Dec 27
-Keegan Murray|F|Out|ankle|Dec 27
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Maliq Brown|F|Day-To-Day|lower leg|Dec 27
