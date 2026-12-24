@@ -1,45 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-24T06:26:30+00:00",
+  "at": "2026-12-24T09:24:10+00:00",
   "ok": true,
-  "summary": "ines merged (603 skipped from other days), 0 total, unmatched names: []\nFirst tip is Infinity min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 453 (through 2026-12-23), players 504, slate 0, lines 15, props 0, inj teams 30, prev-season players 0, play log 54, adv 459, qtr games 438, h2h \nnfl-update: 16 lines refreshed, 0 new finals (weeks [15, 16])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 16 \u00b7 7 indoors, 0 with a forecast\nnflrefs: 224 games (0 new), 21 referees, 0 of this week's crews posted\n258 players, 32 teams\nnfl-inj: 258 players\nnfl-qtr: 224 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 744 players, 1 ESPN requests this run\nNHL data: 0 games today, 0 tomorrow, 32 teams, 490 skaters, 70 goalies, 0 props, 592 finals, 42 requests\nsocmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 129 upcoming matches (19 with odds, 129 with estimates, 0 with weather, 28 with referee), 13161 player props, 6112 players\nUFC: 112 fighters, 1068 past fights, 193 requests\ncfb: 7 players with logs, 19 focus games, 585 requests\ncbb: 0 players with logs, 0 focus games, 379 requests\nFutures: nba: 12 futures markets, 164 prices nhl: 11 futures markets, 296 prices nfl: 18 futures markets, 133 prices \ntrack: no new snapshots \u00b7 graded: NHL plays 25-28, best props NBA 127-138 NFL 67-120 NHL 113-96\nSite check OK \u2014 published (2026-12-24T06:24:40Z)\n"
+  "summary": "lines merged (603 skipped from other days), 0 total, unmatched names: []\nFirst tip is Infinity min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 453 (through 2026-12-23), players 504, slate 0, lines 15, props 0, inj teams 30, prev-season players 0, play log 54, adv 459, qtr games 438, h2h \nnfl-update: 16 lines refreshed, 0 new finals (weeks [15, 16])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 16 \u00b7 7 indoors, 9 with a forecast\nnflrefs: 224 games (0 new), 21 referees, 0 of this week's crews posted\n258 players, 32 teams\nnfl-inj: 258 players\nnfl-qtr: 224 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 744 players, 0 ESPN requests this run\nNHL data: 0 games today, 0 tomorrow, 32 teams, 490 skaters, 70 goalies, 0 props, 592 finals, 42 requests\nsocmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 129 upcoming matches (19 with odds, 129 with estimates, 126 with weather, 28 with referee), 13161 player props, 6112 players\nUFC: 112 fighters, 1068 past fights, 71 requests\ncfb: 7 players with logs, 19 focus games, 551 requests\ncbb: 0 players with logs, 0 focus games, 373 requests\nFutures: nba: 12 futures markets, 164 prices nhl: 1 futures markets, 85 prices nfl: 18 futures markets, 133 prices \ntrack: no new snapshots \u00b7 graded: NHL plays 25-28, best props NBA 127-138 NFL 67-120 NHL 113-96\nSite check OK \u2014 published (2026-12-24T09:22:17Z)\n"
  },
  "site": {
-  "at": "2026-12-24T06:26:30+00:00",
+  "at": "2026-12-24T09:24:10+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-24T06:26:30+00:00",
+  "at": "2026-12-24T09:24:10+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Thu Dec 24 1:17 AM ET",
+  "gen": "Thu Dec 24 4:20 AM ET",
   "odds_at": "2026-12-23T01:40:56+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-24T21:37:49+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "nhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old"
-   ],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-24T21:41:43+00:00",
    "what": "soc",
@@ -6211,6 +6189,16 @@
   },
   {
    "at": "2026-12-24T06:26:30+00:00",
+   "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-24T09:24:10+00:00",
    "what": "all",
    "ok": true,
    "site_ok": true,
