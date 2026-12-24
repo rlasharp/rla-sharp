@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 02:20Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 03:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -24,10 +24,10 @@ Jalen Smith|F|Out|calf strain|Dec 26
 Jaylon Tyson|G|Out|ankle|Dec 31
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
+Tarik Biberovic|F|Out|heel inflammation|Dec 26
+Naji Marshall|F|Out|shoulder stinger|Dec 26
 Tobi Lawal|F|Out|ankle|Dec 26
-Tarik Biberovic|F|Out|heel inflammation|Dec 23
 Jett Howard|G|Out|knee sprain|Dec 29
-Naji Marshall|F|Day-To-Day|shoulder|Dec 23
 Kyrie Irving|G|Out|knee not specified|Dec 26
 Dereck Lively II|C|Out|foot surgery|Dec 29
 P.J. Washington|F|Out|finger sprain|Dec 29
@@ -38,10 +38,7 @@ Jalen Duren|C|Out|hamstring|Dec 26
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-Charles Bassey|C|Day-To-Day|illness|Dec 23
 De'Anthony Melton|G|Out|knee soreness|Dec 25
-Draymond Green|F|Out|abdomen|Dec 23
-Stephen Curry|G|Day-To-Day|elbow|Dec 23
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
@@ -85,7 +82,6 @@ Landry Shamet|G|Out|calf|Dec 25
 Mohamed Diawara|F|Out|calf strain|Dec 27
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 25
 #Oklahoma City Thunder
-Bennett Stirtz|G|Day-To-Day|face|Dec 23
 Jaylin Williams|F|Out|illness|Dec 25
 Alex Caruso|G|Out|ankle sprain|Dec 25
 Ajay Mitchell|G|Out|knee|Oct 1
