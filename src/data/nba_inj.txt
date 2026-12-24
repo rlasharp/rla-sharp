@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 00:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 00:47Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,6 +11,7 @@ Amari Williams|F|Out|teeth surgery|Dec 25
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Grayson Allen|G|Day-To-Day|undisclosed|Dec 23
 Moussa Diabate|F|Out|concussion|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
@@ -76,7 +77,6 @@ Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 27
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 25
-Bones Hyland|G|Day-To-Day|undisclosed|
 Anthony Edwards|G|Out|knee surgery|Dec 28
 Donte DiVincenzo|G|Out|achilles surgery|Jan 3
 Joan Beringer|F|Out|knee sprain|Dec 27
@@ -110,10 +110,10 @@ LeBron James|F|Out|back|Dec 25
 Joel Embiid|C|Out|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
+Dillon Brooks|F|Out|knee strain|Dec 30
+Koa Peat|F|Out|ankle|Dec 30
+Collin Gillespie|G|Out|ankle sprain|Dec 26
 Miles Bridges|F|Day-To-Day|foot|Dec 23
-Dillon Brooks|F|Out|knee strain|Dec 26
-Koa Peat|F|Out|ankle|Dec 26
-Collin Gillespie|G|Out|ankle sprain|Dec 23
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Ja Morant|G|Out|nose bruise|Dec 26
