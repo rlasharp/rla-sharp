@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 05:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 05:51Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -54,6 +54,8 @@ Keaton Wagler|G|Out|groin soreness|Dec 26
 Isaiah Jackson|F|Out|illness|Dec 26
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
+#Los Angeles Lakers
+Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 23
 #Memphis Grizzlies
 Quinten Post|C|Out|ankle sprain|Dec 26
 Karim Lopez|F|Out|hamstring strain|Dec 29
