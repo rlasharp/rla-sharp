@@ -1,5 +1,5 @@
-/* NHL data — official NHL API (api-web.nhle.com) + PropLine sportsbook feed. Generated 2026-12-24 04:20 ET by tools/nhlfetch.py */
-var NHL_GEN="Thu Dec 24 4:20 AM ET";
+/* NHL data — official NHL API (api-web.nhle.com) + PropLine sportsbook feed. Generated 2026-12-24 12:29 ET by tools/nhlfetch.py */
+var NHL_GEN="Thu Dec 24 12:29 PM ET";
 var NHL_DATE="2026-12-24",NHL_TOM="2026-12-25";
 var NHL_SLATE=[];
 var NHL_NEXT=[];
