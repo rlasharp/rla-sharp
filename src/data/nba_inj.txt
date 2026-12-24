@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 01:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 02:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,6 +11,8 @@ Amari Williams|F|Out|teeth surgery|Dec 25
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Coby White|G|Day-To-Day|groin|Dec 26
+Grayson Allen|G|Day-To-Day|knee|Dec 26
 Moussa Diabate|F|Out|concussion|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
@@ -46,21 +48,15 @@ Kristaps Porzingis|C|Out|illness|Jan 2
 #Houston Rockets
 Jabari Smith Jr.|F|Out|ankle sprain|Dec 27
 #Indiana Pacers
-Kelly Oubre Jr.|G|Day-To-Day|undisclosed|
-T.J. McConnell|G|Day-To-Day|undisclosed|
-Johnny Furphy|G|Day-To-Day|knee|Dec 23
-Braden Smith|G|Day-To-Day|illness|Dec 26
-Ivica Zubac|C|Day-To-Day|undisclosed|
+Braden Smith|G|Out|illness|Dec 26
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Isaiah Jackson|F|Out|illness|Dec 26
 Keaton Wagler|G|Out|groin soreness|Dec 26
+Isaiah Jackson|F|Out|illness|Dec 26
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
-#Los Angeles Lakers
-Adou Thiero|F|Day-To-Day|face bruise|Dec 23
 #Memphis Grizzlies
 Quinten Post|C|Out|ankle sprain|Dec 26
 Karim Lopez|F|Out|hamstring strain|Dec 29
@@ -89,6 +85,7 @@ Landry Shamet|G|Out|calf|Dec 25
 Mohamed Diawara|F|Out|calf strain|Dec 27
 Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 25
 #Oklahoma City Thunder
+Bennett Stirtz|G|Day-To-Day|face|Dec 23
 Jaylin Williams|F|Out|illness|Dec 25
 Alex Caruso|G|Out|ankle sprain|Dec 25
 Ajay Mitchell|G|Out|knee|Oct 1
@@ -112,7 +109,6 @@ Ariel Hukporti|C|Out|achilles surgery|Oct 1
 Dillon Brooks|F|Out|knee strain|Dec 30
 Koa Peat|F|Out|ankle|Dec 30
 Collin Gillespie|G|Out|ankle sprain|Dec 26
-Miles Bridges|F|Day-To-Day|foot|Dec 23
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Ja Morant|G|Out|nose bruise|Dec 26
