@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-25T19:14:38+00:00",
+  "at": "2026-12-25T20:15:12+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 72 games kept (0 new), 1558 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 5 games, 20 confirmed / 30 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 453 games cached\nNBA refs: 5 crews posted today\nliveprops: 517 feed lines merged (0 skipped from other days), 606 total, unmatched names: ['Donte DiVincenzo']\nFirst game of 2026-12-25 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 453 (through 2026-12-23), players 504, slate 5, lines 5, props 606, inj teams 30, prev-season players 143, play log 54, adv 459, qtr games 453, h2h 8/4/2/4/4\ntrack: no new snapshots \u00b7 graded: NHL plays 25-28, best props NBA 127-138 NFL 71-125 NHL 113-96\nSite check OK \u2014 published (2026-12-25T19:14:03Z)\n"
+  "summary": "NBA finals from ESPN: 73 games kept (1 new), 1577 player lines\nnbaespn: 1 game(s) filled from ESPN box scores (hoopR doesn't have them yet): SA@NY\nNBA injuries refreshed\nnbalineups: 5 games, 20 confirmed / 30 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 453 games cached\nNBA refs: 5 crews posted today\nliveprops: 556 feed lines merged (0 skipped from other days), 644 total, unmatched names: ['Donte DiVincenzo']\nFirst game of 2026-12-25 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 454 (through 2026-12-25), players 504, slate 5, lines 5, props 644, inj teams 30, prev-season players 143, play log 54, adv 459, qtr games 453, h2h 8/4/2/4/4\nnfl-update: 14 lines refreshed, 0 new finals (weeks [15, 16])\nnfl-lines-next: 16 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 16 \u00b7 7 indoors, 8 with a forecast\nnflrefs: 225 games (0 new), 21 referees, 2 of this week's crews posted\n222 players, 32 teams\nnfl-inj: 222 players\nnfl-qtr: 225 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\ntrack: no new snapshots \u00b7 graded: NHL plays 25-28, best props NBA 127-138 NFL 71-125 NHL 113-96\nSite check OK \u2014 published (2026-12-25T20:14:38Z)\n"
  },
  "site": {
   "at": "2026-12-25T16:05:14+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-25T19:14:38+00:00",
+  "at": "2026-12-25T20:15:12+00:00",
   "ok": true,
   "issue": "",
   "gen": "Fri Dec 25 11:01 AM ET",
-  "odds_at": "2026-12-25T17:11:35+00:00",
+  "odds_at": "2026-12-25T19:16:00+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-25T17:33:59+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-25T18:14:05+00:00",
    "what": "nba,soc",
@@ -6200,6 +6190,16 @@
   {
    "at": "2026-12-25T19:14:38+00:00",
    "what": "nba",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-25T20:15:12+00:00",
+   "what": "nba,nfl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
