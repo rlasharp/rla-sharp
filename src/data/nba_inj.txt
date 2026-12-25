@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 13:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 15:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -88,7 +88,6 @@ Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 28
 #New York Knicks
 Miles McBride|G|Out|groin|Dec 27
 Landry Shamet|G|Out|calf|Dec 27
-Jordan Clarkson|G|Out|foot plantar fasciitis|Dec 25
 Mohamed Diawara|F|Out|calf strain|Dec 27
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|illness|Dec 27
