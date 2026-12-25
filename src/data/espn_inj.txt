@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 05:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 06:57Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|Questionable|Ankle|Dec 27
