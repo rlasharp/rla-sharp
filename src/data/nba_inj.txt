@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 15:59Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 16:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,22 +11,22 @@ Amari Williams|F|Out|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Moussa Diabate|F|Day-To-Day|concussion|Dec 26
 Coby White|G|Day-To-Day|groin|Dec 26
 Grayson Allen|G|Day-To-Day|knee|Dec 26
-Moussa Diabate|F|Out|concussion|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
-Patrick Williams|F|Out|hamstring soreness|Dec 26
-Noa Essengue|F|Out|hip bruise|Dec 26
+Noa Essengue|F|Day-To-Day|hip bruise|Dec 26
+Patrick Williams|F|Day-To-Day|hamstring soreness|Dec 26
 Caleb Wilson|F|Out|hand|Dec 26
 Jalen Smith|F|Out|calf strain|Dec 26
 #Cleveland Cavaliers
 Jaylon Tyson|G|Out|ankle|Dec 31
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
+Tobi Lawal|F|Day-To-Day|ankle|Dec 26
+Naji Marshall|F|Day-To-Day|shoulder stinger|Dec 26
 Tarik Biberovic|F|Out|heel inflammation|Dec 26
-Naji Marshall|F|Out|shoulder stinger|Dec 26
-Tobi Lawal|F|Out|ankle|Dec 26
 Jett Howard|G|Out|knee sprain|Dec 29
 Kyrie Irving|G|Out|knee not specified|Dec 26
 Dereck Lively II|C|Out|foot surgery|Dec 29
@@ -97,7 +97,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Jase Richardson|G|Out|concussion|Dec 26
+Jase Richardson|G|Day-To-Day|concussion|Dec 26
 Franz Wagner|F|Out|ankle sprain|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 29
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
@@ -129,7 +129,7 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
-Jamison Battle|F|Out|ankle|Dec 26
+Jamison Battle|F|Day-To-Day|ankle|Dec 26
 Jakob Poeltl|C|Out|oblique strain|Dec 26
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
 Scottie Barnes|F|Out|knee|Dec 28
