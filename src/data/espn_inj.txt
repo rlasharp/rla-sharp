@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 06:57Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 15:59Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|Questionable|Ankle|Dec 27
@@ -94,14 +94,14 @@ Alex Singleton|LB|Out|Ankle|Jan 10
 Malcolm Roach|DT|Questionable|Illness|Dec 25
 Mike McGlinchey|OT|Questionable|Ankle|Dec 25
 #DET
+Devin Cochran|OT|Questionable|Knee - Meniscus|Dec 28
 Isiah Pacheco|RB|Questionable|Ankle|Dec 28
 Amon-Ra St. Brown|WR|Questionable|Ribs|Dec 28
 Cade Mays|C|IR|Ankle|Jan 16
 Tyler Lacy|DT|Questionable|Shoulder|Dec 28
 Blake Miller|OT|Out|Knee|Jan 16
-Devin Cochran|OT|Out|Knee - Meniscus|Feb 15
 Christian Izien|S|Questionable|Quadriceps|Dec 28
-Giovanni Manu|OT|Out|Knee|Jan 3
+Giovanni Manu|OT|Out|Knee|Dec 28
 Thomas Harper|S|IR|Ankle|Dec 28
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
@@ -216,7 +216,6 @@ Darius Cooper|WR|Out|Knee|Jan 3
 Ajani Cornelius|OT|Out|Coach's Decision|Jan 3
 Byron Young|DT|IR|Pectoral|Feb 15
 Joe Milton III|QB|IR|Ankle|Feb 15
-Saquon Barkley|RB|IR|Neck|Feb 15
 #PIT
 Pat Freiermuth|TE|Questionable|Knee|Dec 27
 Mason McCormick|G|IR|Ankle|Dec 27
