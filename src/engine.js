@@ -18,7 +18,7 @@ const TEAM_IDS = Object.keys(TEAMS);
 // Week 16 slate (ESPN schedule, kickoff times ET; set up automatically by tools/auto_espn.py nfl-roll). wp = home win probability from feed (null = not provided)
 const SLATE = [
  {id:1,away:"HOU",home:"PHI",final:[17,13],when:"Thu Dec 24 · 8:15 PM",wp:null,tv:"TNF"},
- {id:2,away:"GB",home:"CHI",when:"Fri Dec 25 · 1:00 PM",wp:null},
+ {id:2,away:"GB",home:"CHI",final:[19,21],when:"Fri Dec 25 · 1:00 PM",wp:null},
  {id:3,away:"BUF",home:"DEN",when:"Fri Dec 25 · 4:30 PM",wp:null},
  {id:4,away:"LAR",home:"SEA",when:"Fri Dec 25 · 8:15 PM",wp:null},
  {id:5,away:"CIN",home:"IND",when:"Sat Dec 26 · 4:30 PM",wp:null},
@@ -38,18 +38,18 @@ const SLATE = [
 const LINES = {
  1:{sp:6.5,ml:[-287,235],tot:35.5},
  2:{sp:-3.5,ml:[154,-183],tot:47.5},
- 3:{sp:3,ml:[-167,141],tot:53.5},
- 4:{sp:-3.5,ml:[164,-196],tot:38.5},
+ 3:{sp:3,ml:[-171,144],tot:53.5},
+ 4:{sp:-4.5,ml:[177,-212],tot:38.5},
  5:{sp:8.5,ml:[-404,319],tot:53.5},
  6:{sp:-7,ml:[265,-328],tot:42.5},
- 7:{sp:3,ml:[-153,129],tot:42.5},
+ 7:{sp:3,ml:[-159,134],tot:41.5},
  8:{sp:4.5,ml:[-209,174],tot:42.5},
  9:{sp:-6.5,ml:[222,-271],tot:44.5},
  10:{sp:-3,ml:[128,-152],tot:41.5},
- 11:{sp:3,ml:[-150,127],tot:42.5},
+ 11:{sp:3,ml:[-151,128],tot:42.5},
  12:{sp:-3,ml:[136,-162],tot:41.5},
  13:{sp:-3,ml:[130,-154],tot:51.5},
- 14:{sp:3,ml:[-177,149],tot:47.5},
+ 14:{sp:3,ml:[-179,150],tot:47.5},
  15:{sp:3.5,ml:[-206,172],tot:55.5},
  16:{sp:-6,ml:[225,-274],tot:50.5}
 };
