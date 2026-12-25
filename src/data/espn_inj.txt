@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 00:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 00:51Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|Questionable|Ankle|Dec 27
@@ -137,7 +137,7 @@ Zach Durfee|DE|IR|Oblique|Dec 27
 LeQuint Allen Jr.|RB|Questionable|Shoulder|Dec 27
 Quinn Ewers|QB|Questionable|Hip|Dec 27
 Antonio Johnson|S|Questionable|Shoulder|Dec 27
-Cole Van Lanen|OT|IR|Ankle|Jan 16
+Cole Van Lanen|OT|IR|Ankle|Jan 23
 Jalen McLeod|LB|Questionable|Concussion|Dec 27
 Daniel Faalele|G|Questionable|Ankle|Dec 27
 #KC
