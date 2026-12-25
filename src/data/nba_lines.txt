@@ -1,5 +1,5 @@
 # AWAY@HOME|open home spread|open total|home spread|spread price|total|over price|under price|away ML|home ML   (ESPN odds feed, DraftKings) — auto
-# asof: Fri Dec 25, 3:14 PM ET
+# asof: Fri Dec 25, 3:30 PM ET
 SA@NY|-1.5|229.5|4.5|-109|211.5|-113|-107|-185|155
 MIA@BOS|-5.5|229.5|-6.5|-110|226.5|-105|-115|191|-230
 PHI@LAL|-1.5|234.5|-1.5|-107|219.5|-108|-112|-101|-117
