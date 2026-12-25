@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 15:59Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 17:08Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|Questionable|Ankle|Dec 27
@@ -51,6 +51,9 @@ Jaycee Horn|CB|IR|Quadriceps|Dec 27
 Feleipe Franks|TE|IR|Wrist|Jan 16
 Xavier Legette|WR|IR|Knee|Jan 16
 #CHI
+Salvon Ahmed|RB|Out|Coach's Decision|Jan 3
+Case Keenum|QB|Out|Coach's Decision|Jan 3
+Jordan van den Berg|DT|Out|Coach's Decision|
 Zavier Scott|RB|IR|Thumb|Jan 3
 Elijah Hicks|S|IR|Toe|Jan 23
 Coby Bryant|S|IR|Knee|Jan 3
@@ -106,7 +109,10 @@ Thomas Harper|S|IR|Ankle|Dec 28
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
-Warren Brinson|DT|Questionable|Groin|Dec 25
+Kaleb Johnson|RB|Out|Coach's Decision|Jan 4
+Travis Glover|OT|Out|Coach's Decision|
+Donovan Jennings|G|Out|Coach's Decision|
+Jager Burton|C|Out|Coach's Decision|
 Collin Oliver|DE|IR|Calf|Jan 4
 Kamal Hadden|CB|Out|Hamstring|Jan 4
 Brandon Cisse|CB|Out|Ankle|Jan 4
