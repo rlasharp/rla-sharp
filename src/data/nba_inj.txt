@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 21:34Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 22:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -128,8 +128,8 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
-Jamison Battle|F|Day-To-Day|ankle|Dec 26
 Jakob Poeltl|C|Out|oblique strain|Dec 26
+Jamison Battle|F|Day-To-Day|ankle|Dec 26
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
 Scottie Barnes|F|Out|knee|Dec 28
 Kawhi Leonard|F|Out|knee surgery|Feb 26
@@ -138,6 +138,7 @@ Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Dec 30
 #Washington Wizards
 Anthony Davis|F|Day-To-Day|back soreness|Dec 26
-Tristan Vukcevic|F|Out|hip pinched nerve|Dec 26
+Kyshawn George|F|Day-To-Day|groin soreness|Dec 26
+Tristan Vukcevic|F|Out|hip pinched nerve|Dec 27
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
