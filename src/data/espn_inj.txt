@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 00:51Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-25 05:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jeremiyah Love|RB|Questionable|Ankle|Dec 27
@@ -207,6 +207,7 @@ Jeremy Ruckert|TE|Questionable|Elbow|Dec 27
 David Bailey|LB|Questionable|Hamstring|Dec 27
 Tyler Baron|DE|Out|Knee|Dec 27
 #PHI
+Jeremiah Trotter Jr.|LB|Questionable|Knee|Jan 3
 Jonathan Jones|CB|Out|Ankle|Jan 3
 Riq Woolen|CB|Out|Quadriceps|Jan 3
 Will Shipley|RB|Out|Oblique|Jan 3

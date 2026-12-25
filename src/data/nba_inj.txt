@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-24 23:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 05:15Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -32,13 +32,17 @@ Kyrie Irving|G|Out|knee not specified|Dec 26
 Dereck Lively II|C|Out|foot surgery|Dec 29
 P.J. Washington|F|Out|finger sprain|Dec 29
 #Denver Nuggets
-Trevon Brazile|F|Out|thumb sprain|Dec 25
+Spencer Jones|F|Out|thumb sprain|Dec 27
+Trevon Brazile|F|Out|thumb sprain|Dec 27
+DeMar DeRozan|G|Out|personal|Jan 2
 #Detroit Pistons
 Jalen Duren|C|Out|hamstring|Dec 26
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-De'Anthony Melton|G|Out|knee soreness|Dec 25
+De'Anthony Melton|G|Out|knee soreness|Dec 27
+Draymond Green|F|Out|abdomen|Dec 25
+Stephen Curry|G|Day-To-Day|elbow|Dec 25
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
@@ -56,7 +60,7 @@ Isaiah Jackson|F|Out|illness|Dec 26
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 25
+Luka Doncic|G|Out|quadriceps|Dec 27
 #Memphis Grizzlies
 Quinten Post|C|Out|ankle sprain|Dec 26
 Karim Lopez|F|Out|hamstring strain|Dec 29
@@ -71,12 +75,12 @@ Caris LeVert|G|Out|knee|Dec 27
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 27
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Bones Hyland|G|Out|ankle sprain|Dec 27
-Jonathan Kuminga|F|Day-To-Day|foot|Dec 25
 Donte DiVincenzo|G|Out|achilles surgery|Dec 25
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 27
-Anthony Edwards|G|Out|knee surgery|Jan 18
+Bones Hyland|G|Out|ankle sprain|Dec 27
 Joan Beringer|F|Out|knee sprain|Dec 27
+Jonathan Kuminga|F|Day-To-Day|foot|Dec 25
+Anthony Edwards|G|Out|knee surgery|Jan 18
 #New Orleans Pelicans
 Zion Williamson|F|Out|personal|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
@@ -102,6 +106,7 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
+Adem Bona|C|Day-To-Day|hamstring soreness|Dec 25
 LeBron James|F|Day-To-Day|back|Dec 25
 Joel Embiid|C|Out|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
