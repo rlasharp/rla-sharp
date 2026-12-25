@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 19:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 20:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -75,11 +75,11 @@ Caris LeVert|G|Out|knee|Dec 27
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 27
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Jonathan Kuminga|F|Out|foot|Dec 27
 Donte DiVincenzo|G|Out|achilles surgery|Dec 25
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 27
 Bones Hyland|G|Out|ankle sprain|Dec 27
 Joan Beringer|F|Out|knee sprain|Dec 27
-Jonathan Kuminga|F|Day-To-Day|foot|Dec 25
 Anthony Edwards|G|Out|knee surgery|Jan 18
 #New Orleans Pelicans
 Zion Williamson|F|Day-To-Day|personal|Dec 26
