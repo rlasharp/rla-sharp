@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 22:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-25 23:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,9 +11,9 @@ Amari Williams|F|Out|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Moussa Diabate|F|Day-To-Day|concussion|Dec 26
-Coby White|G|Day-To-Day|groin|Dec 26
-Grayson Allen|G|Day-To-Day|knee|Dec 26
+Coby White|G|Out|groin|Dec 27
+Moussa Diabate|F|Out|concussion|Dec 27
+Grayson Allen|G|Day-To-Day|knee inflammation|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
 Noa Essengue|F|Day-To-Day|hip bruise|Dec 26
@@ -37,7 +37,7 @@ Spencer Jones|F|Out|thumb sprain|Dec 27
 Trevon Brazile|F|Out|thumb sprain|Dec 27
 DeMar DeRozan|G|Out|personal|Jan 2
 #Detroit Pistons
-Jalen Duren|C|Out|hamstring|Dec 26
+Jalen Duren|C|Out|hamstring|Dec 27
 Cade Cunningham|G|Out|knee|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
@@ -83,9 +83,9 @@ Bones Hyland|G|Out|ankle sprain|Dec 27
 Joan Beringer|F|Out|knee sprain|Dec 27
 Anthony Edwards|G|Out|knee surgery|Jan 18
 #New Orleans Pelicans
-Zion Williamson|F|Day-To-Day|personal|Dec 26
 Karlo Matkovic|F|Out|achilles soreness|Dec 26
-Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 28
+Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 26
+Zion Williamson|F|Day-To-Day|personal|Dec 26
 #New York Knicks
 Miles McBride|G|Out|groin|Dec 27
 Landry Shamet|G|Out|calf|Dec 27
@@ -114,7 +114,6 @@ Koa Peat|F|Out|ankle|Dec 30
 Collin Gillespie|G|Out|ankle sprain|Dec 26
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Ja Morant|G|Day-To-Day|nose bruise|Dec 26
 Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
@@ -128,8 +127,8 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
-Jakob Poeltl|C|Out|oblique strain|Dec 26
 Jamison Battle|F|Day-To-Day|ankle|Dec 26
+Jakob Poeltl|C|Out|oblique strain|Dec 26
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
 Scottie Barnes|F|Out|knee|Dec 28
 Kawhi Leonard|F|Out|knee surgery|Feb 26
