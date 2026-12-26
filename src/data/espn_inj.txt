@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 01:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 02:39Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -70,8 +70,8 @@ Tyson Campbell|CB|Out|Knee|Jan 3
 Quincy Williams|LB|Questionable|Concussion|Dec 27
 Tytus Howard|OT|Questionable|Knee|Dec 27
 #DAL
-Tyler Goodson|RB|IR|Knee - ACL + MCL|Dec 27
 Camden Brown|WR|Out|Collarbone|Jan 3
+Tyler Goodson|RB|IR|Knee - ACL + MCL|Dec 27
 Otito Ogbonnia|DT|Questionable|Ankle|Dec 27
 DaRon Bland|CB|IR|Ankle|Feb 15
 Jake Ferguson|TE|IR|Knee - MCL|Feb 15
@@ -125,8 +125,8 @@ Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
 Will Mallory|TE|IR|Hamstring|Feb 15
 #JAX
-Travis Hunter|WR|Questionable|Thumb|Dec 27
 LeQuint Allen Jr.|RB|Out|Shoulder|Jan 2
+Travis Hunter|WR|Questionable|Thumb|Dec 27
 Zach Durfee|DE|IR|Oblique|Jan 2
 Cole Van Lanen|OT|IR|Ankle|Jan 23
 Daniel Faalele|G|Questionable|Ankle|Dec 27
@@ -136,9 +136,9 @@ Omarr Norman-Lott|DT|Out|Knee|Jan 2
 Creed Humphrey|C|Questionable|Knee|Dec 27
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 #LV
+Maxx Crosby|DE|Questionable|Shoulder|Dec 27
 Michael Mayer|TE|Out|Knee|Jan 3
 Jeremy Chinn|S|Out|Back|Jan 3
-Maxx Crosby|DE|Questionable|Shoulder|Dec 27
 #LAC
 Daiyan Henley|LB|Out|Knee|Jan 2
 Kimani Vidal|RB|Questionable|Knee - MCL|Dec 27
@@ -147,6 +147,7 @@ Tre' Harris|WR|Out|Back|Jan 2
 Isaiah World|OT|Out|Knee - ACL|Jan 2
 RJ Mickens|S|Questionable|Shin|Dec 27
 #LAR
+Emmanuel Forbes Jr.|CB|Questionable|Elbow|Dec 25
 Ty Simpson|QB|Out|Coach's Decision|Jan 3
 Brennan Presley|WR|Out|Coach's Decision|Jan 3
 Maximus Pulley|S|Out|Coach's Decision|Jan 3
