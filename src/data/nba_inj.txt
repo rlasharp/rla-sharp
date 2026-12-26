@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 16:40Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 17:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -93,7 +93,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Jase Richardson|G|Day-To-Day|concussion|Dec 26
+Jase Richardson|G|Out|concussion|Dec 27
 Franz Wagner|F|Out|ankle sprain|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 29
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
@@ -113,8 +113,8 @@ Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
+Leaky Black|F|Day-To-Day|ankle soreness|Dec 27
 Keegan Murray|F|Out|ankle|Dec 31
-Leaky Black|F|Out|ankle soreness|Dec 27
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Maliq Brown|F|Day-To-Day|lower leg|Dec 27
@@ -133,8 +133,9 @@ Jusuf Nurkic|C|Day-To-Day|foot|Dec 26
 Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Dec 30
 #Washington Wizards
-Anthony Davis|F|Day-To-Day|back soreness|Dec 26
-Kyshawn George|F|Day-To-Day|groin soreness|Dec 26
+Kyshawn George|F|Out|groin soreness|Dec 27
+Deandre Ayton|C|Out|illness|Dec 26
+Anthony Davis|F|Out|back soreness|Dec 26
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 27
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
