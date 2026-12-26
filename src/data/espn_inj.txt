@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 00:39Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 01:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -70,8 +70,8 @@ Tyson Campbell|CB|Out|Knee|Jan 3
 Quincy Williams|LB|Questionable|Concussion|Dec 27
 Tytus Howard|OT|Questionable|Knee|Dec 27
 #DAL
-Camden Brown|WR|Out|Collarbone|Jan 3
 Tyler Goodson|RB|IR|Knee - ACL + MCL|Dec 27
+Camden Brown|WR|Out|Collarbone|Jan 3
 Otito Ogbonnia|DT|Questionable|Ankle|Dec 27
 DaRon Bland|CB|IR|Ankle|Feb 15
 Jake Ferguson|TE|IR|Knee - MCL|Feb 15
@@ -139,8 +139,6 @@ Melvin Smith Jr.|CB|IR|Hand|Jan 16
 Michael Mayer|TE|Out|Knee|Jan 3
 Jeremy Chinn|S|Out|Back|Jan 3
 Maxx Crosby|DE|Questionable|Shoulder|Dec 27
-Adam Butler|DT|Questionable|Illness|Dec 27
-Folorunso Fatukasi|DT|Questionable|Knee|Dec 27
 #LAC
 Daiyan Henley|LB|Out|Knee|Jan 2
 Kimani Vidal|RB|Questionable|Knee - MCL|Dec 27
