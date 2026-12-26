@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 19:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 20:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,8 +11,8 @@ Amari Williams|F|Day-To-Day|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Coby White|G|Out|groin strain|Dec 29
 Grayson Allen|G|Out|knee inflammation|Dec 27
-Coby White|G|Out|groin|Dec 27
 Moussa Diabate|F|Out|concussion|Dec 27
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
@@ -128,7 +128,7 @@ Kawhi Leonard|F|Out|knee surgery|Feb 26
 Lauri Markkanen|F|Day-To-Day|calf bruise|Dec 26
 Jusuf Nurkic|C|Day-To-Day|foot|Dec 26
 Josh Green|G|Out|ankle sprain|Dec 30
-Darryn Peterson|G|Out|groin strain|Dec 30
+Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
 Kyshawn George|F|Out|groin soreness|Dec 27
 Anthony Davis|F|Out|back soreness|Dec 27

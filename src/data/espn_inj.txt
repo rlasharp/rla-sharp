@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 16:40Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 20:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -16,9 +16,10 @@ Bijan Robinson|RB|Out|Knee|Jan 3
 Drake London|WR|Out|Concussion|Jan 3
 C.J. Henderson|CB|Questionable|Ankle|Dec 27
 #BAL
+Jaylinn Hawkins|S|Out|Back|Dec 31
 Marlon Humphrey|CB|Questionable|Concussion|Dec 27
 Kyle Hamilton|S|Questionable|Groin|Dec 27
-Nate Wiggins|CB|Doubtful|Concussion|Dec 27
+Nate Wiggins|CB|Out|Concussion|Dec 31
 Mike Green|LB|Out|Foot|Dec 31
 Keondre Jackson|S|Questionable|Foot|Dec 27
 Keyon Martin|CB|Questionable|Concussion|Dec 27
@@ -39,11 +40,11 @@ Keleki Latu|TE|Out|Thumb|Jan 3
 Joshua Palmer|WR|IR|Hamstring|Jan 3
 Dee Alford|CB|IR|Forearm|Feb 15
 #CAR
+Ikem Ekwonu|OT|Questionable|Knee|Dec 27
 Darren Waller|TE|Doubtful|Knee|Dec 27
 Patrick Jones II|LB|Out|Ankle|Jan 3
 Jalen Coker|WR|Questionable|Quadriceps|Dec 27
-Ikem Ekwonu|OT|Out|Knee|Dec 27
-Jaycee Horn|CB|IR|Quadriceps|Dec 27
+Jaycee Horn|CB|IR|Quadriceps|Jan 3
 Feleipe Franks|TE|IR|Wrist|Jan 16
 Xavier Legette|WR|IR|Knee|Jan 16
 #CHI
@@ -59,21 +60,20 @@ Buddy Johnson|LB|Out|Hamstring|Jan 3
 Clark Phillips III|CB|Out|Knee|Jan 3
 Kyler Gordon|CB|Out|Hamstring|Jan 3
 #CIN
+Chase Brown|RB|Questionable|Ankle|Dec 26
 Kyle Dugger|S|IR|Ankle|Jan 23
 Oren Burks|LB|Questionable|Groin|Dec 26
 Colbie Young|WR|Questionable|Ribs|Dec 26
-Chase Brown|RB|Questionable|Ankle|Dec 26
-Jonathan Allen|DT|Questionable|Personal|Dec 26
+Jonathan Allen|DT|Questionable|Undisclosed|
 Cedric Johnson|DE|Out|Shoulder|Dec 31
 Swayze Bozeman|LB|Out|Neck|Dec 31
 #CLE
 Mike Hall Jr.|DT|Out|Concussion|Jan 3
 Tyson Campbell|CB|Out|Knee|Jan 3
-Quincy Williams|LB|Questionable|Concussion|Dec 27
 Tytus Howard|OT|Questionable|Knee|Dec 27
 #DAL
-Camden Brown|WR|Out|Collarbone|Jan 3
-Tyler Goodson|RB|IR|Knee - ACL + MCL|Dec 27
+Camden Brown|WR|IR|Collarbone|Feb 15
+Tyler Goodson|RB|Questionable|Knee - ACL + MCL|Dec 27
 Otito Ogbonnia|DT|Questionable|Ankle|Dec 27
 DaRon Bland|CB|IR|Ankle|Feb 15
 Jake Ferguson|TE|IR|Knee - MCL|Feb 15
@@ -88,8 +88,8 @@ Dallen Bentley|TE|Out|Coach's Decision|Jan 3
 Kage Casey|OT|Out|Coach's Decision|Jan 3
 Jonathon Cooper|LB|Out|Ankle|Jan 3
 #DET
-Isiah Pacheco|RB|Questionable|Ankle|Dec 28
 Amon-Ra St. Brown|WR|Questionable|Ribs|Dec 28
+Isiah Pacheco|RB|Questionable|Ankle|Dec 28
 Devin Cochran|OT|Questionable|Knee - Meniscus|Dec 28
 Cade Mays|C|IR|Ankle|Jan 16
 Tyler Lacy|DT|Questionable|Shoulder|Dec 28
@@ -122,10 +122,13 @@ Dylan Horton|DE|IR|Achilles|Feb 15
 Dominique Robinson|DE|IR|Knee|Feb 15
 #IND
 Justin Walley|CB|Out|Concussion|Jan 3
+C.J. Ravenell|DE|Out|Coach's Decision|
+Easton Kilty|G|Out|Coach's Decision|
+Wanya Morris|OT|Out|Coach's Decision|
+Shane Buechele|QB|Out|Coach's Decision|
 CJ Allen|LB|IR|Hamstring|Feb 15
 Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
-Will Mallory|TE|IR|Hamstring|Feb 15
 #JAX
 Zach Durfee|DE|IR|Oblique|Jan 2
 LeQuint Allen Jr.|RB|Out|Shoulder|Jan 2
@@ -171,6 +174,7 @@ James Pierre|CB|Questionable|Concussion|Dec 26
 Josh Oliver|TE|IR|Biceps|Jan 3
 Gavin Bartholomew|TE|IR|Knee - MCL|Jan 16
 #NE
+Christian Gonzalez|CB|Questionable|Illness|Dec 27
 Reggie Gilliam|FB|Out|Wrist|Jan 3
 TreVeyon Henderson|RB|IR|Illness|Jan 3
 Rhamondre Stevenson|RB|Questionable|Knee|Dec 27
@@ -205,11 +209,10 @@ Grant Calcaterra|TE|Out|Coach's Decision|Jan 3
 Darius Cooper|WR|Out|Knee|Jan 3
 Ajani Cornelius|OT|Out|Coach's Decision|Jan 3
 #PIT
+Pat Freiermuth|TE|Out|Knee|Jan 3
 Sean Murphy-Bunting|CB|Out|Quadriceps|Jan 3
 Donte Kent|CB|Out|Knee - ACL|Jan 3
 Mason McCormick|G|IR|Ankle|Jan 3
-Pat Freiermuth|TE|Questionable|Knee|Dec 27
-Chris Boswell|PK|Questionable|Back|Dec 27
 Nick Herbig|LB|Questionable|Ribs|Dec 27
 Keeanu Benton|DT|IR|Lower Leg|Jan 23
 Mason Rudolph|QB|Out|Hamstring|Jan 16
@@ -245,8 +248,8 @@ John Franklin-Myers|DE|Out|Concussion|Jan 3
 Carnell Tate|WR|Out|Ankle|Jan 3
 Jackson Slater|G|IR|Foot|Feb 15
 Wan'Dale Robinson|WR|IR|Ankle|Feb 15
-Tommy Townsend|P|IR|Achilles|Dec 27
-James Williams Sr.|LB|IR|Hamstring|Dec 27
+Tommy Townsend|P|IR|Achilles|Jan 3
+James Williams Sr.|LB|IR|Hamstring|Jan 3
 #WAS
 Frankie Luvu|LB|Questionable|Ankle|Dec 26
 Quan Martin|S|Out|Groin|Jan 2
