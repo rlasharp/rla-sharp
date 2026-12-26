@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 05:21Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 06:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -26,6 +26,7 @@ Rashod Bateman|WR|Out|Personal|Feb 15
 Trey Hendrickson|LB|IR|Elbow|Feb 15
 Devontez Walker|WR|IR|Knee|Feb 15
 #BUF
+Dalton Kincaid|TE|Questionable|Leg|Jan 3
 DJ Moore|WR|Questionable|Knee|Jan 3
 Jalon Kilgore|S|Out|Coach's Decision|Jan 3
 Jude Bowry|OT|Out|Coach's Decision|Jan 3
@@ -126,9 +127,9 @@ Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
 Will Mallory|TE|IR|Hamstring|Feb 15
 #JAX
+Zach Durfee|DE|IR|Oblique|Jan 2
 LeQuint Allen Jr.|RB|Out|Shoulder|Jan 2
 Travis Hunter|WR|Questionable|Thumb|Dec 27
-Zach Durfee|DE|IR|Oblique|Jan 2
 Cole Van Lanen|OT|IR|Ankle|Jan 23
 Daniel Faalele|G|Questionable|Ankle|Dec 27
 #KC
