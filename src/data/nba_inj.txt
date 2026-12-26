@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 01:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 02:09Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -55,15 +55,14 @@ Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Isaiah Jackson|F|Day-To-Day|illness|Dec 26
-Keaton Wagler|G|Day-To-Day|groin soreness|Dec 26
-Darius Garland|G|Day-To-Day|ankle not specified|Dec 26
+Darius Garland|G|Out|ankle sprain|Dec 27
+Isaiah Jackson|F|Out|illness|Dec 27
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Luka Doncic|G|Out|quadriceps|Dec 27
 #Memphis Grizzlies
-Quinten Post|C|Out|ankle sprain|Dec 26
+Quinten Post|C|Out|ankle sprain|Dec 27
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
