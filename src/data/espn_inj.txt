@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 20:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 20:27Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -60,13 +60,14 @@ Buddy Johnson|LB|Out|Hamstring|Jan 3
 Clark Phillips III|CB|Out|Knee|Jan 3
 Kyler Gordon|CB|Out|Hamstring|Jan 3
 #CIN
-Chase Brown|RB|Questionable|Ankle|Dec 26
-Kyle Dugger|S|IR|Ankle|Jan 23
-Oren Burks|LB|Questionable|Groin|Dec 26
-Colbie Young|WR|Questionable|Ribs|Dec 26
-Jonathan Allen|DT|Questionable|Undisclosed|
+Chase Brown|RB|Out|Ankle|Dec 31
+Colbie Young|WR|Out|Ribs|Dec 26
+Landon Robinson|DT|Out|Coach's Decision|
+Brian Parker II|OT|Out|Coach's Decision|
 Cedric Johnson|DE|Out|Shoulder|Dec 31
+Jacob Bayer|C|Out|Coach's Decision|
 Swayze Bozeman|LB|Out|Neck|Dec 31
+Kyle Dugger|S|IR|Ankle|Jan 23
 #CLE
 Mike Hall Jr.|DT|Out|Concussion|Jan 3
 Tyson Campbell|CB|Out|Knee|Jan 3
@@ -125,7 +126,7 @@ Justin Walley|CB|Out|Concussion|Jan 3
 C.J. Ravenell|DE|Out|Coach's Decision|
 Easton Kilty|G|Out|Coach's Decision|
 Wanya Morris|OT|Out|Coach's Decision|
-Shane Buechele|QB|Out|Coach's Decision|
+Shane Buechele|QB|Out|Coach's Decision|Jan 3
 CJ Allen|LB|IR|Hamstring|Feb 15
 Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
