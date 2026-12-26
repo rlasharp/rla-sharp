@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 17:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-26 18:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -16,16 +16,16 @@ Moussa Diabate|F|Out|concussion|Dec 27
 Grayson Allen|G|Day-To-Day|knee inflammation|Dec 26
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
-Caleb Wilson|F|Out|hand|Dec 26
-Patrick Williams|F|Day-To-Day|hamstring soreness|Dec 26
-Jalen Smith|F|Out|calf strain|Dec 29
 Noa Essengue|F|Day-To-Day|hip bruise|Dec 26
+Patrick Williams|F|Out|hamstring soreness|Dec 29
+Caleb Wilson|F|Out|hand|Dec 26
+Jalen Smith|F|Out|calf strain|Dec 29
 #Cleveland Cavaliers
 Jaylon Tyson|G|Out|ankle|Dec 31
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
-Tobi Lawal|F|Day-To-Day|ankle|Dec 26
 Tarik Biberovic|F|Out|heel inflammation|Dec 26
+Tobi Lawal|F|Day-To-Day|ankle pinched nerve|Dec 26
 Naji Marshall|F|Day-To-Day|shoulder stinger|Dec 26
 Kyrie Irving|G|Out|knee not specified|Dec 29
 Jett Howard|G|Out|knee sprain|Dec 29
@@ -78,9 +78,6 @@ Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 27
 Bones Hyland|G|Day-To-Day|ankle sprain|Dec 27
 Joan Beringer|F|Out|knee sprain|Dec 27
 Anthony Edwards|G|Out|knee surgery|Jan 18
-#New Orleans Pelicans
-Karlo Matkovic|F|Out|achilles soreness|Dec 26
-Bennedict Mathurin|G|Out|foot plantar fasciitis|Dec 26
 #New York Knicks
 Miles McBride|G|Out|groin|Dec 27
 Landry Shamet|G|Out|calf|Dec 27
@@ -134,8 +131,7 @@ Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Dec 30
 #Washington Wizards
 Kyshawn George|F|Out|groin soreness|Dec 27
-Deandre Ayton|C|Out|illness|Dec 26
-Anthony Davis|F|Out|back soreness|Dec 26
+Anthony Davis|F|Out|back soreness|Dec 27
 Tristan Vukcevic|F|Out|hip pinched nerve|Dec 27
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
