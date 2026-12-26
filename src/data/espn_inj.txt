@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 09:03Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 16:40Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -149,6 +149,7 @@ David Njoku|TE|Questionable|Foot|Dec 27
 Tre' Harris|WR|Out|Back|Jan 2
 RJ Mickens|S|Questionable|Shin|Dec 27
 #LAR
+Davante Adams|WR|IR|Hamstring|Jan 3
 Emmanuel Forbes Jr.|CB|Questionable|Elbow|Jan 3
 Ty Simpson|QB|Out|Coach's Decision|Jan 3
 Brennan Presley|WR|Out|Coach's Decision|Jan 3
@@ -156,7 +157,6 @@ Maximus Pulley|S|Out|Coach's Decision|Jan 3
 Omar Speights|LB|Out|Knee - MCL|Jan 3
 Larrell Murchison|DE|Out|Coach's Decision|Jan 3
 Desjuan Johnson|DE|Out|Coach's Decision|Jan 3
-Davante Adams|WR|IR|Hamstring|Jan 3
 Warren McClendon Jr.|OT|IR|Triceps|Feb 15
 Puka Nacua|WR|IR|Knee - MCL|Feb 15
 #MIA
