@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 00:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-26 00:39Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Karson Sharar|LB|Out|Concussion|Jan 3
@@ -70,13 +70,11 @@ Tyson Campbell|CB|Out|Knee|Jan 3
 Quincy Williams|LB|Questionable|Concussion|Dec 27
 Tytus Howard|OT|Questionable|Knee|Dec 27
 #DAL
+Camden Brown|WR|Out|Collarbone|Jan 3
 Tyler Goodson|RB|IR|Knee - ACL + MCL|Dec 27
 Otito Ogbonnia|DT|Questionable|Ankle|Dec 27
-Camden Brown|WR|Questionable|Collarbone|Dec 27
-Shavon Revel Jr.|CB|Questionable|Finger|Dec 27
 DaRon Bland|CB|IR|Ankle|Feb 15
 Jake Ferguson|TE|IR|Knee - MCL|Feb 15
-Cobie Durant|CB|Questionable|Concussion|Dec 27
 T.J. Bass|G|IR|Knee|Feb 15
 #DEN
 Riley Moss|CB|Questionable|Migraine|Dec 25
@@ -128,12 +126,9 @@ Alec Pierce|WR|IR|Heel|Jan 3
 Will Mallory|TE|IR|Hamstring|Feb 15
 #JAX
 Travis Hunter|WR|Questionable|Thumb|Dec 27
-Zach Durfee|DE|IR|Oblique|Dec 27
-LeQuint Allen Jr.|RB|Questionable|Shoulder|Dec 27
-Quinn Ewers|QB|Questionable|Hip|Dec 27
-Antonio Johnson|S|Questionable|Shoulder|Dec 27
+LeQuint Allen Jr.|RB|Out|Shoulder|Jan 2
+Zach Durfee|DE|IR|Oblique|Jan 2
 Cole Van Lanen|OT|IR|Ankle|Jan 23
-Jalen McLeod|LB|Questionable|Undisclosed|
 Daniel Faalele|G|Questionable|Ankle|Dec 27
 #KC
 Felix Anudike-Uzomah|DE|Out|Elbow|Jan 2
