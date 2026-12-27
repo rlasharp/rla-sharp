@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 00:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 01:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Wrist|Dec 27
@@ -60,6 +60,7 @@ Buddy Johnson|LB|Out|Hamstring|Jan 3
 Clark Phillips III|CB|Out|Knee|Jan 3
 Kyler Gordon|CB|Out|Hamstring|Jan 3
 #CIN
+Dax Hill|CB|Questionable|Concussion|Dec 31
 Shemar Stewart|DE|Questionable|Knee|Dec 31
 Colbie Young|WR|Out|Ribs|Dec 26
 Chase Brown|RB|Out|Ankle|Dec 31
@@ -124,6 +125,7 @@ Marlin Klein|TE|Out|Concussion|Jan 4
 Dylan Horton|DE|IR|Achilles|Feb 15
 Dominique Robinson|DE|IR|Knee|Feb 15
 #IND
+Bernhard Raimann|OT|Questionable|Hip|Dec 26
 Shane Buechele|QB|Out|Coach's Decision|Jan 3
 Justin Walley|CB|Out|Concussion|Jan 3
 C.J. Ravenell|DE|Out|Coach's Decision|
@@ -153,7 +155,6 @@ Daiyan Henley|LB|Out|Knee|Jan 2
 Kimani Vidal|RB|Questionable|Knee - MCL|Dec 27
 David Njoku|TE|Questionable|Foot|Dec 27
 Tre' Harris|WR|Out|Back|Jan 2
-RJ Mickens|S|Questionable|Shin|Dec 27
 #LAR
 Davante Adams|WR|IR|Hamstring|Jan 3
 Emmanuel Forbes Jr.|CB|Questionable|Elbow|Jan 3
@@ -181,23 +182,23 @@ Max Brosmer|QB|Out|Coach's Decision|
 Kenny Dyson Jr.|LB|Out|Coach's Decision|
 Josh Oliver|TE|IR|Biceps|Jan 3
 #NE
-Christian Gonzalez|CB|Questionable|Illness|Dec 27
 Reggie Gilliam|FB|IR|Wrist|Jan 23
+Christian Gonzalez|CB|Questionable|Illness|Dec 27
 TreVeyon Henderson|RB|IR|Illness|Jan 3
 Rhamondre Stevenson|RB|Questionable|Knee|Dec 27
 Drake Maye|QB|Out|Lower Leg|Jan 10
 Tommy DeVito|QB|Questionable|Chest|Dec 27
 Caleb Lomu|OT|IR|Knee|Jan 16
 #NO
-Anfernee Jennings|LB|Out|Hamstring|Jan 3
 Martin Emerson Jr.|CB|IR|Shin|Feb 15
+Anfernee Jennings|LB|Out|Hamstring|Jan 3
 Barion Brown|WR|Out|Knee|Jan 3
 Tyler Shough|QB|Out|Shoulder - AC Joint|Jan 3
 #NYG
-Darnell Mooney|WR|Out|Knee|Jan 3
-Jon Runyan|G|Out|Ankle|Jan 3
 Deonte Banks|CB|Out|Concussion|Jan 3
 Paulson Adebo|CB|Out|Shoulder|Jan 3
+Darnell Mooney|WR|Out|Knee|Jan 3
+Jon Runyan|G|Out|Ankle|Jan 3
 Jaxson Dart|QB|IR|Knee - Meniscus|Feb 15
 #NYJ
 Dylan Parham|G|Doubtful|Knee|Dec 27
