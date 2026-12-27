@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 01:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 04:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Wrist|Dec 27
@@ -16,9 +16,9 @@ Bijan Robinson|RB|Out|Knee|Jan 3
 Drake London|WR|Out|Concussion|Jan 3
 C.J. Henderson|CB|Questionable|Ankle|Dec 27
 #BAL
+Mike Green|LB|IR|Foot|Feb 15
 Nate Wiggins|CB|Out|Concussion|Dec 31
 Jaylinn Hawkins|S|Out|Back|Dec 31
-Mike Green|LB|IR|Foot|Feb 15
 Marlon Humphrey|CB|Questionable|Concussion|Dec 27
 Kyle Hamilton|S|Questionable|Groin|Dec 27
 Keondre Jackson|S|Questionable|Foot|Dec 27
@@ -40,8 +40,8 @@ Keleki Latu|TE|Out|Thumb|Jan 3
 Joshua Palmer|WR|IR|Hamstring|Jan 3
 Dee Alford|CB|IR|Forearm|Feb 15
 #CAR
-Jaycee Horn|CB|IR|Quadriceps|Jan 3
 Ikem Ekwonu|OT|Questionable|Knee|Dec 27
+Jaycee Horn|CB|IR|Quadriceps|Jan 3
 Darren Waller|TE|Doubtful|Knee|Dec 27
 Patrick Jones II|LB|Out|Ankle|Jan 3
 Jalen Coker|WR|Questionable|Quadriceps|Dec 27
@@ -91,6 +91,8 @@ Dallen Bentley|TE|Out|Coach's Decision|Jan 3
 Kage Casey|OT|Out|Coach's Decision|Jan 3
 Jonathon Cooper|LB|Out|Ankle|Jan 3
 #DET
+Giovanni Manu|OT|Out|Knee|Jan 3
+Thomas Harper|S|IR|Ankle|Jan 3
 Trevor Nowaske|LB|Questionable|Illness|Dec 28
 Isiah Pacheco|RB|Questionable|Ankle|Dec 28
 Amon-Ra St. Brown|WR|Questionable|Ribs|Dec 28
@@ -99,8 +101,6 @@ Cade Mays|C|IR|Ankle|Jan 16
 Tyler Lacy|DT|Questionable|Shoulder|Dec 28
 Blake Miller|OT|Out|Knee|Jan 16
 Christian Izien|S|Questionable|Quadriceps|Dec 28
-Giovanni Manu|OT|Out|Knee|Jan 3
-Thomas Harper|S|IR|Ankle|Jan 3
 Joe Bachie|LB|IR|Knee|Jan 10
 Penei Sewell|OT|IR|Knee - MCL|Jan 10
 #GB
@@ -195,10 +195,10 @@ Anfernee Jennings|LB|Out|Hamstring|Jan 3
 Barion Brown|WR|Out|Knee|Jan 3
 Tyler Shough|QB|Out|Shoulder - AC Joint|Jan 3
 #NYG
+Jon Runyan|G|Out|Knee|Jan 3
 Deonte Banks|CB|Out|Concussion|Jan 3
 Paulson Adebo|CB|Out|Shoulder|Jan 3
 Darnell Mooney|WR|Out|Knee|Jan 3
-Jon Runyan|G|Out|Ankle|Jan 3
 Jaxson Dart|QB|IR|Knee - Meniscus|Feb 15
 #NYJ
 Dylan Parham|G|Doubtful|Knee|Dec 27
@@ -215,8 +215,8 @@ Grant Calcaterra|TE|Out|Coach's Decision|Jan 3
 Darius Cooper|WR|Out|Knee|Jan 3
 Ajani Cornelius|OT|Out|Coach's Decision|Jan 3
 #PIT
-Pat Freiermuth|TE|Out|Knee|Jan 3
 Sean Murphy-Bunting|CB|IR|Quadriceps|Jan 23
+Pat Freiermuth|TE|Out|Knee|Jan 3
 Donte Kent|CB|Out|Knee - ACL|Jan 3
 Mason McCormick|G|IR|Ankle|Jan 3
 Keeanu Benton|DT|IR|Lower Leg|Jan 23
@@ -248,14 +248,16 @@ Kameron Johnson|WR|IR|Ankle|Feb 15
 Vita Vea|DT|IR|Knee|Feb 15
 Justin Skule|OT|Questionable|Calf|Dec 27
 #TEN
+James Williams Sr.|LB|IR|Hamstring|Jan 3
+Tommy Townsend|P|IR|Achilles|Jan 3
 Truman Jones|DE|Out|Hamstring|Jan 3
 John Franklin-Myers|DE|Out|Concussion|Jan 3
 Carnell Tate|WR|Out|Ankle|Jan 3
 Jackson Slater|G|IR|Foot|Feb 15
 Wan'Dale Robinson|WR|IR|Ankle|Feb 15
-Tommy Townsend|P|IR|Achilles|Jan 3
-James Williams Sr.|LB|IR|Hamstring|Jan 3
 #WAS
+Percy Butler|S|Questionable|Hamstring|Dec 26
+Deatrich Wise Jr.|DE|Questionable|Shoulder|Jan 2
 Athan Kaliakmanis|QB|Out|Coach's Decision|Jan 2
 Esa Pole|OT|Out|Coach's Decision|
 Tanoa Togiai|G|Out|Coach's Decision|
