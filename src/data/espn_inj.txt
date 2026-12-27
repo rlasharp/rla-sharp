@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 19:08Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 19:39Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Questionable|Ankle|Jan 3
@@ -48,6 +48,7 @@ Keleki Latu|TE|Out|Thumb|Jan 3
 Joshua Palmer|WR|IR|Hamstring|Jan 3
 Dee Alford|CB|IR|Forearm|Feb 15
 #CAR
+Damien Lewis|G|Questionable|Knee|Dec 27
 Ikem Ekwonu|OT|Out|Knee|Jan 3
 Haynes King|QB|Out|Coach's Decision|Jan 3
 Darren Waller|TE|Out|Knee|Jan 3
@@ -184,6 +185,9 @@ Desjuan Johnson|DE|Out|Coach's Decision|Jan 3
 Warren McClendon Jr.|OT|IR|Triceps|Feb 15
 Puka Nacua|WR|IR|Knee - MCL|Feb 15
 #MIA
+Major Burns|S|Questionable|Concussion|Dec 27
+Jason Marshall Jr.|CB|Questionable|Shoulder|Dec 27
+Jacob Rodriguez|LB|Questionable|Quadriceps|Dec 27
 Carlos Washington Jr.|RB|Out|Coach's Decision|Jan 3
 JuJu Brents|CB|Out|Knee|Jan 3
 Brady Cook|QB|Out|Coach's Decision|Jan 3
@@ -224,6 +228,7 @@ Paulson Adebo|CB|Out|Shoulder|Jan 3
 Darnell Mooney|WR|Out|Knee|Jan 3
 Jaxson Dart|QB|IR|Knee - Meniscus|Feb 15
 #NYJ
+Jordan Meredith|C|Questionable|Knee|Dec 27
 Geno Smith|QB|Questionable|Knee|Dec 27
 Dylan Parham|G|Out|Knee|Jan 3
 Jelani Woods|TE|Out|Coach's Decision|Jan 3
@@ -298,4 +303,3 @@ Quan Martin|S|Out|Groin|Jan 2
 Charles Omenihu|DE|Out|Calf|Jan 2
 Robert Henry Jr.|RB|Out|Coach's Decision|Jan 2
 Treylon Burks|WR|Out|Quadriceps|Jan 2
-Drew Stevens|PK|IR|Hamstring|Feb 15

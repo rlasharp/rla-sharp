@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 19:08Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 19:39Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -23,10 +23,10 @@ Jalen Smith|F|Out|calf strain|Jan 4
 Jaylon Tyson|G|Out|ankle|Dec 31
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
+Dereck Lively II|C|Out|foot surgery|Dec 29
 Tobi Lawal|F|Day-To-Day|ankle pinched nerve|Dec 29
 Kyrie Irving|G|Out|knee not specified|Dec 29
 Jett Howard|G|Out|knee sprain|Dec 29
-Dereck Lively II|C|Out|foot surgery|Dec 29
 P.J. Washington|F|Out|finger sprain|Dec 29
 #Denver Nuggets
 Spencer Jones|F|Out|thumb sprain|Dec 28
@@ -101,7 +101,7 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
-Joel Embiid|C|Out|ankle sprain|Dec 29
+Joel Embiid|C|Out|ankle sprain|Dec 27
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Dillon Brooks|F|Out|knee strain|Dec 30
