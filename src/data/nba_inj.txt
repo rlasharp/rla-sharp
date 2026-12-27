@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 21:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 22:13Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -7,8 +7,6 @@ CJ McCollum|G|Out|calf strain|Dec 29
 Jalen Johnson|F|Out|ankle sprain|Dec 29
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
-#Boston Celtics
-Amari Williams|F|Day-To-Day|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -54,15 +52,19 @@ Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Darius Garland|G|Day-To-Day|ankle sprain|Dec 27
-Isaiah Jackson|F|Out|illness|Dec 27
+Baba Miller|F|Day-To-Day|foot soreness|Dec 27
+Isaiah Jackson|F|Out|illness|Dec 29
+Brandon Ingram|F|Out|heel|Dec 29
+Darius Garland|G|Out|ankle sprain|Dec 29
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Cameron Carr|G|Day-To-Day|hip bruise|Dec 27
 Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 27
 #Memphis Grizzlies
-Quinten Post|C|Out|ankle sprain|Dec 27
+Scotty Pippen Jr.|G|Day-To-Day|back soreness|Dec 27
+Quinten Post|C|Out|ankle sprain|Dec 29
+Kris Murray|F|Day-To-Day|back soreness|Dec 27
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
@@ -83,7 +85,6 @@ Joan Beringer|F|Out|knee sprain|Dec 28
 Anthony Edwards|G|Out|knee surgery|Jan 18
 #New York Knicks
 Mohamed Diawara|F|Out|calf strain|Dec 30
-Landry Shamet|G|Out|calf strain|Dec 27
 Miles McBride|G|Out|groin|Dec 30
 #Oklahoma City Thunder
 Isaiah Hartenstein|C|Out|back soreness|Dec 29
@@ -97,7 +98,6 @@ Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
 Jase Richardson|G|Out|concussion|Dec 29
-Kevin Porter Jr.|G|Day-To-Day|hip soreness|Dec 27
 Franz Wagner|F|Out|ankle sprain|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 29
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
@@ -131,8 +131,8 @@ De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
 Jamison Battle|F|Day-To-Day|ankle|Dec 28
-Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
-Scottie Barnes|F|Out|knee|Dec 28
+Trayce Jackson-Davis|F|Out|ankle sprain|Dec 30
+Scottie Barnes|F|Out|knee|Dec 30
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
 Jusuf Nurkic|C|Out|foot|Dec 30

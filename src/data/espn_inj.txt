@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 21:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 22:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Josh Sweat|LB|Questionable|Foot|Jan 3
@@ -24,7 +24,7 @@ Bijan Robinson|RB|Out|Knee|Jan 3
 Drake London|WR|Out|Concussion|Jan 3
 Billy Bowman Jr.|CB|Out|Hamstring|Jan 3
 #BAL
-Kaimon Rucker|LB|Questionable|Concussion|Dec 27
+Kaimon Rucker|LB|Questionable|Concussion|Dec 31
 Kyle Hamilton|S|Questionable|Groin|Dec 31
 Ronnie Stanley|OT|Questionable|Ankle|Dec 27
 Keyon Martin|CB|Out|Concussion|Dec 31
@@ -37,7 +37,6 @@ Lamar Jackson|QB|IR|Thumb|Feb 15
 Mike Green|LB|IR|Foot|Feb 15
 Jaylinn Hawkins|S|Out|Back|Dec 31
 Rashod Bateman|WR|Out|Personal|Feb 15
-Trey Hendrickson|LB|IR|Elbow|Feb 15
 #BUF
 Dalton Kincaid|TE|Questionable|Leg|Jan 3
 DJ Moore|WR|Questionable|Knee|Jan 3
@@ -87,6 +86,7 @@ Jacob Bayer|C|Out|Coach's Decision|Dec 31
 Swayze Bozeman|LB|Out|Neck|Dec 31
 Kyle Dugger|S|IR|Ankle|Jan 23
 #CLE
+Maliek Collins|DT|Questionable|Achilles|Jan 3
 Denzel Boston|WR|Questionable|Abdomen|Dec 27
 Taylen Green|QB|Out|Coach's Decision|Jan 3
 Isaiah Bond|WR|Out|Coach's Decision|Jan 3
@@ -171,6 +171,7 @@ Fred Johnson|OT|Out|Coach's Decision|Jan 2
 Felix Anudike-Uzomah|DE|Out|Elbow|Jan 2
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 #LV
+Taron Johnson|CB|Questionable|Concussion|Jan 3
 Maxx Crosby|DE|Out|Shoulder|Jan 3
 Dont'e Thornton Jr.|WR|Out|Coach's Decision|Jan 3
 JJ Pegues|DT|Out|Coach's Decision|Jan 3
@@ -246,7 +247,7 @@ Paulson Adebo|CB|Out|Shoulder|Jan 3
 Darnell Mooney|WR|Out|Knee|Jan 3
 Jaxson Dart|QB|IR|Knee - Meniscus|Feb 15
 #NYJ
-Geno Smith|QB|Questionable|Knee|Jan 3
+Geno Smith|QB|Questionable|Knee - MCL|Jan 3
 Dylan Parham|G|Out|Knee|Jan 3
 Jelani Woods|TE|Out|Coach's Decision|Jan 3
 Trevin Wallace|LB|Out|Coach's Decision|Jan 3
@@ -307,6 +308,7 @@ Tristan Wirfs|OT|IR|Knee|Feb 15
 Kameron Johnson|WR|IR|Ankle|Feb 15
 Vita Vea|DT|IR|Knee|Feb 15
 #TEN
+Cor'Dale Flott|CB|Questionable|Concussion|Dec 27
 Alontae Taylor|CB|Questionable|Concussion|Jan 3
 Chandler Zavala|G|Out|Coach's Decision|Jan 3
 Carnell Tate|WR|Out|Ankle|Jan 3
