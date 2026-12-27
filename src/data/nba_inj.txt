@@ -1,5 +1,6 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 18:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 19:08Z
 #Atlanta Hawks
+Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
 CJ McCollum|G|Out|calf strain|Dec 29
@@ -11,9 +12,9 @@ Amari Williams|F|Day-To-Day|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Naz Reid|C|Out|knee tendinitis|Dec 29
 Moussa Diabate|F|Out|concussion|Dec 29
 Coby White|G|Out|groin strain|Dec 29
-Grayson Allen|G|Day-To-Day|knee inflammation|Dec 27
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
 Patrick Williams|F|Day-To-Day|hamstring soreness|Dec 29
@@ -33,18 +34,17 @@ Trevon Brazile|F|Out|thumb sprain|Dec 28
 Rui Hachimura|F|Day-To-Day|illness|Dec 27
 DeMar DeRozan|G|Out|personal|Jan 2
 #Detroit Pistons
-John Collins|F|Day-To-Day|ankle|Dec 27
+Taurean Prince|F|Out|knee surgery|Jan 5
+Tolu Smith|F|Day-To-Day|knee sprain|Dec 27
+John Collins|F|Out|ankle sprain|Dec 30
+Jalen Duren|C|Out|hamstring|Dec 30
 Cade Cunningham|G|Out|knee|Jan 10
-Jalen Duren|C|Out|hamstring|Dec 27
-Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
 De'Anthony Melton|G|Out|knee soreness|Dec 28
 Stephen Curry|G|Day-To-Day|elbow|Dec 27
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
-#Houston Rockets
-Jabari Smith Jr.|F|Day-To-Day|ankle sprain|Dec 27
 #Indiana Pacers
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
@@ -108,6 +108,7 @@ Dillon Brooks|F|Out|knee strain|Dec 30
 Koa Peat|F|Out|ankle|Dec 30
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Robert Williams III|C|Out|rest|Dec 29
 Damian Lillard|G|Out|calf soreness|Jan 2
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
@@ -116,7 +117,8 @@ Leaky Black|F|Out|ankle soreness|Dec 29
 Keegan Murray|F|Out|ankle|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Victor Wembanyama|F|Day-To-Day|ankle sprain|Dec 27
+Jordan McLaughlin|G|Day-To-Day|illness|Dec 27
+Victor Wembanyama|F|Out|ankle sprain|Dec 29
 Maliq Brown|F|Day-To-Day|lower leg|Dec 27
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
@@ -127,7 +129,7 @@ Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
 Scottie Barnes|F|Out|knee|Dec 28
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
-Jusuf Nurkic|C|Day-To-Day|foot|Dec 27
+Jusuf Nurkic|C|Out|foot|Dec 30
 Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
