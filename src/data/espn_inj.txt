@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 06:16Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 06:30Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Wrist|Dec 27
@@ -176,10 +176,10 @@ JuJu Brents|CB|Questionable|Knee|Dec 27
 Carson Wentz|QB|Out|Coach's Decision|Jan 3
 James Pierre|CB|Out|Concussion|Jan 3
 Kyle Van Noy|LB|Out|Hamstring|Jan 3
-Josh Ross|LB|Out|Coach's Decision|
-Jeshaun Jones|WR|Out|Coach's Decision|
-Max Brosmer|QB|Out|Coach's Decision|
-Kenny Dyson Jr.|LB|Out|Coach's Decision|
+Josh Ross|LB|Out|Coach's Decision|Jan 3
+Jeshaun Jones|WR|Out|Coach's Decision|Jan 3
+Max Brosmer|QB|Out|Coach's Decision|Jan 3
+Kenny Dyson Jr.|LB|Out|Coach's Decision|Jan 3
 Josh Oliver|TE|IR|Biceps|Jan 3
 #NE
 Reggie Gilliam|FB|IR|Wrist|Jan 23
@@ -259,8 +259,8 @@ Wan'Dale Robinson|WR|IR|Ankle|Feb 15
 Percy Butler|S|Questionable|Hamstring|Jan 2
 Deatrich Wise Jr.|DE|Questionable|Shoulder|Jan 2
 Athan Kaliakmanis|QB|Out|Coach's Decision|Jan 2
-Esa Pole|OT|Out|Coach's Decision|
-Tanoa Togiai|G|Out|Coach's Decision|
+Esa Pole|OT|Out|Coach's Decision|Jan 2
+Tanoa Togiai|G|Out|Coach's Decision|Jan 2
 Quan Martin|S|Out|Groin|Jan 2
 Charles Omenihu|DE|Out|Calf|Jan 2
 Robert Henry Jr.|RB|Out|Coach's Decision|Jan 2
