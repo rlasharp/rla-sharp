@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 15:08Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 16:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,9 +11,9 @@ Amari Williams|F|Day-To-Day|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Coby White|G|Out|groin strain|Dec 29
 Moussa Diabate|F|Day-To-Day|concussion|Dec 27
 Grayson Allen|G|Day-To-Day|knee inflammation|Dec 27
-Coby White|G|Day-To-Day|groin strain|Dec 29
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
 Patrick Williams|F|Day-To-Day|hamstring soreness|Dec 29
@@ -28,9 +28,9 @@ Jett Howard|G|Out|knee sprain|Dec 29
 Dereck Lively II|C|Out|foot surgery|Dec 29
 P.J. Washington|F|Out|finger sprain|Dec 29
 #Denver Nuggets
+Spencer Jones|F|Out|thumb sprain|Dec 28
 Trevon Brazile|F|Out|thumb sprain|Dec 28
 Rui Hachimura|F|Day-To-Day|illness|Dec 27
-Spencer Jones|F|Out|thumb sprain|Dec 27
 DeMar DeRozan|G|Out|personal|Jan 2
 #Detroit Pistons
 John Collins|F|Day-To-Day|ankle|Dec 27
@@ -129,7 +129,7 @@ Trayce Jackson-Davis|F|Out|ankle sprain|Dec 28
 Scottie Barnes|F|Out|knee|Dec 28
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
-Jusuf Nurkic|C|Out|foot|Dec 27
+Jusuf Nurkic|C|Day-To-Day|foot|Dec 27
 Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
