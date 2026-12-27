@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 02:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -33,12 +33,13 @@ Rui Hachimura|F|Day-To-Day|illness|Dec 27
 Spencer Jones|F|Out|thumb sprain|Dec 27
 DeMar DeRozan|G|Out|personal|Jan 2
 #Detroit Pistons
+John Collins|F|Out|ankle|Dec 27
 Cade Cunningham|G|Out|knee|Jan 10
 Jalen Duren|C|Out|hamstring|Dec 27
 Taurean Prince|F|Out|knee surgery|Dec 27
 #Golden State Warriors
-Stephen Curry|G|Day-To-Day|elbow|Dec 27
 De'Anthony Melton|G|Out|knee soreness|Dec 28
+Stephen Curry|G|Day-To-Day|elbow|Dec 27
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
@@ -54,6 +55,7 @@ Isaiah Jackson|F|Out|illness|Dec 27
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
+Cameron Carr|G|Day-To-Day|hip bruise|Dec 27
 Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 27
 #Memphis Grizzlies
 Quinten Post|C|Out|ankle sprain|Dec 27
@@ -70,11 +72,12 @@ Kel'el Ware|C|Day-To-Day|hamstring soreness|Dec 27
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 29
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Terrence Shannon Jr.|G|Out|wrist bruise|Dec 28
+Bones Hyland|G|Out|ankle sprain|Dec 28
+Donte DiVincenzo|G|Out|achilles|Dec 28
 Jonathan Kuminga|F|Day-To-Day|foot|Dec 27
-Jaylen Clark|G|Day-To-Day|hamstring soreness|Dec 27
-Terrence Shannon Jr.|G|Day-To-Day|wrist bruise|Dec 27
-Bones Hyland|G|Day-To-Day|ankle sprain|Dec 27
-Joan Beringer|F|Out|knee sprain|Dec 27
+Jaylen Clark|G|Out|hamstring strain|Dec 28
+Joan Beringer|F|Out|knee sprain|Dec 28
 Anthony Edwards|G|Out|knee surgery|Jan 18
 #New York Knicks
 Mohamed Diawara|F|Out|calf strain|Dec 30
@@ -91,7 +94,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Kevin Porter Jr.|G|Day-To-Day|hip soreness|Dec 26
+Kevin Porter Jr.|G|Out|hip soreness|Dec 27
 Jase Richardson|G|Out|concussion|Dec 27
 Franz Wagner|F|Out|ankle sprain|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 29
@@ -103,6 +106,7 @@ Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 Joel Embiid|C|Out|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
+Ryan Dunn|F|Day-To-Day|ankle|Dec 26
 Dillon Brooks|F|Out|knee strain|Dec 30
 Koa Peat|F|Out|ankle|Dec 30
 Mark Williams|C|Out|shoulder surgery|Feb 3
