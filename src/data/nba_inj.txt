@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 02:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 03:14Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -106,7 +106,6 @@ Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 Joel Embiid|C|Out|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Ryan Dunn|F|Day-To-Day|ankle|Dec 26
 Dillon Brooks|F|Out|knee strain|Dec 30
 Koa Peat|F|Out|ankle|Dec 30
 Mark Williams|C|Out|shoulder surgery|Feb 3
