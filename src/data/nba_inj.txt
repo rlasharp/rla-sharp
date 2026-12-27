@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 16:52Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 18:13Z
 #Atlanta Hawks
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Mouhamed Gueye|F|Out|foot fracture|Jan 7
@@ -11,8 +11,8 @@ Amari Williams|F|Day-To-Day|teeth surgery|Dec 28
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Moussa Diabate|F|Out|concussion|Dec 29
 Coby White|G|Out|groin strain|Dec 29
-Moussa Diabate|F|Day-To-Day|concussion|Dec 27
 Grayson Allen|G|Day-To-Day|knee inflammation|Dec 27
 Kon Knueppel|G|Out|hamstring strain|Dec 29
 #Chicago Bulls
@@ -66,9 +66,7 @@ GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
 Kyle Kuzma|F|Out|abdomen soreness|Dec 29
-Caris LeVert|G|Out|knee|Dec 27
 Ousmane Dieng|F|Out|finger fracture|Dec 29
-Kel'el Ware|C|Day-To-Day|hamstring soreness|Dec 27
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 29
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
@@ -94,7 +92,7 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
-Jase Richardson|G|Day-To-Day|concussion|Dec 27
+Jase Richardson|G|Out|concussion|Dec 29
 Kevin Porter Jr.|G|Day-To-Day|hip soreness|Dec 27
 Franz Wagner|F|Out|ankle sprain|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 29
@@ -133,8 +131,8 @@ Jusuf Nurkic|C|Day-To-Day|foot|Dec 27
 Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
-Kyshawn George|F|Day-To-Day|groin soreness|Dec 27
-Anthony Davis|F|Day-To-Day|back soreness|Dec 27
-Tristan Vukcevic|F|Out|hip pinched nerve|Dec 27
+Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
+Will Riley|G|Day-To-Day|head|Dec 27
+Kyshawn George|F|Out|groin soreness|Dec 30
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
