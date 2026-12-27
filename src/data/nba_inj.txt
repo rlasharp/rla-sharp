@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 19:39Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 20:14Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -46,6 +46,8 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Indiana Pacers
+Pascal Siakam|F|Out|personal|Dec 29
+Johnny Furphy|G|Day-To-Day|knee|Dec 27
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
