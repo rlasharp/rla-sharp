@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 00:01Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 00:14Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Wrist|Dec 27
@@ -172,9 +172,9 @@ Zayne Anderson|S|Out|Neck|Jan 3
 Jalen Reagor|WR|Out|Groin|Jan 3
 JuJu Brents|CB|Questionable|Knee|Dec 27
 #MIN
-Kyle Van Noy|LB|Out|Hamstring|Jan 3
-Carson Wentz|QB|Out|Coach's Decision|
+Carson Wentz|QB|Out|Coach's Decision|Jan 3
 James Pierre|CB|Out|Concussion|Dec 26
+Kyle Van Noy|LB|Out|Hamstring|Jan 3
 Josh Ross|LB|Out|Coach's Decision|
 Jeshaun Jones|WR|Out|Coach's Decision|
 Max Brosmer|QB|Out|Coach's Decision|
@@ -255,9 +255,9 @@ Wan'Dale Robinson|WR|IR|Ankle|Feb 15
 Tommy Townsend|P|IR|Achilles|Jan 3
 James Williams Sr.|LB|IR|Hamstring|Jan 3
 #WAS
+Athan Kaliakmanis|QB|Out|Coach's Decision|Jan 2
 Esa Pole|OT|Out|Coach's Decision|
 Tanoa Togiai|G|Out|Coach's Decision|
-Athan Kaliakmanis|QB|Out|Coach's Decision|
 Quan Martin|S|Out|Groin|Jan 2
 Charles Omenihu|DE|Out|Calf|Jan 2
 Robert Henry Jr.|RB|Out|Coach's Decision|
