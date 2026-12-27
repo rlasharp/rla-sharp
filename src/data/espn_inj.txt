@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 06:30Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 13:57Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Wrist|Dec 27
@@ -16,6 +16,7 @@ Bijan Robinson|RB|Out|Knee|Jan 3
 Drake London|WR|Out|Concussion|Jan 3
 C.J. Henderson|CB|Questionable|Ankle|Dec 27
 #BAL
+Lamar Jackson|QB|IR|Thumb|Jan 10
 Mike Green|LB|IR|Foot|Feb 15
 Nate Wiggins|CB|Out|Concussion|Dec 31
 Jaylinn Hawkins|S|Out|Back|Dec 31
@@ -182,11 +183,11 @@ Max Brosmer|QB|Out|Coach's Decision|Jan 3
 Kenny Dyson Jr.|LB|Out|Coach's Decision|Jan 3
 Josh Oliver|TE|IR|Biceps|Jan 3
 #NE
+Drake Maye|QB|Out|Lower Leg|Jan 10
 Reggie Gilliam|FB|IR|Wrist|Jan 23
 Christian Gonzalez|CB|Questionable|Illness|Dec 27
 TreVeyon Henderson|RB|IR|Illness|Jan 3
 Rhamondre Stevenson|RB|Questionable|Knee|Dec 27
-Drake Maye|QB|Out|Lower Leg|Jan 10
 Tommy DeVito|QB|Questionable|Chest|Dec 27
 Caleb Lomu|OT|IR|Knee|Jan 16
 #NO
@@ -240,9 +241,9 @@ Deven Eastern|DT|Out|Coach's Decision|Jan 3
 Julian Neal|CB|IR|Hamstring|Jan 3
 George Holani|RB|IR|Knee - MCL|Jan 3
 #TB
+Bucky Irving|RB|Out|Personal|Jan 3
 Alex Anzalone|LB|Questionable|Ankle|Dec 27
 Antoine Winfield Jr.|S|Out|Ankle|Jan 3
-Bucky Irving|RB|Out|Personal|Jan 3
 Tristan Wirfs|OT|IR|Knee|Feb 15
 Kameron Johnson|WR|IR|Ankle|Feb 15
 Vita Vea|DT|IR|Knee|Feb 15
