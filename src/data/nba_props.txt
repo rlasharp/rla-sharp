@@ -1,7 +1,7 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2026-12-27
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-27T02:48:22+00:00 + covers.com/FanDuel pulls.
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-27T05:29:53+00:00 + covers.com/FanDuel pulls.
 Aday Mara|ast|2.5|-140|106|FanDuel|-130|BetRivers||
 Aday Mara|pa|20.5|-102|-130|FanDuel|||-121|Unibet
 Aday Mara|pra|30.5|-106|-125|FanDuel|||-110|BetRivers

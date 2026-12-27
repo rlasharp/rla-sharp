@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 04:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-27 06:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Wrist|Dec 27
@@ -62,12 +62,12 @@ Kyler Gordon|CB|Out|Hamstring|Jan 3
 #CIN
 Dax Hill|CB|Questionable|Concussion|Dec 31
 Shemar Stewart|DE|Questionable|Knee|Dec 31
-Colbie Young|WR|Out|Ribs|Dec 26
+Colbie Young|WR|Out|Ribs|Dec 31
 Chase Brown|RB|Out|Ankle|Dec 31
-Landon Robinson|DT|Out|Coach's Decision|
-Brian Parker II|OT|Out|Coach's Decision|
+Landon Robinson|DT|Out|Coach's Decision|Dec 31
+Brian Parker II|OT|Out|Coach's Decision|Dec 31
 Cedric Johnson|DE|Out|Shoulder|Dec 31
-Jacob Bayer|C|Out|Coach's Decision|
+Jacob Bayer|C|Out|Coach's Decision|Dec 31
 Swayze Bozeman|LB|Out|Neck|Dec 31
 Kyle Dugger|S|IR|Ankle|Jan 23
 #CLE
@@ -125,12 +125,12 @@ Marlin Klein|TE|Out|Concussion|Jan 4
 Dylan Horton|DE|IR|Achilles|Feb 15
 Dominique Robinson|DE|IR|Knee|Feb 15
 #IND
-Bernhard Raimann|OT|Questionable|Hip|Dec 26
+Bernhard Raimann|OT|Questionable|Hip|Jan 3
 Shane Buechele|QB|Out|Coach's Decision|Jan 3
 Justin Walley|CB|Out|Concussion|Jan 3
-C.J. Ravenell|DE|Out|Coach's Decision|
-Easton Kilty|G|Out|Coach's Decision|
-Wanya Morris|OT|Out|Coach's Decision|
+C.J. Ravenell|DE|Out|Coach's Decision|Jan 3
+Easton Kilty|G|Out|Coach's Decision|Jan 3
+Wanya Morris|OT|Out|Coach's Decision|Jan 3
 CJ Allen|LB|IR|Hamstring|Feb 15
 Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
@@ -174,7 +174,7 @@ Jalen Reagor|WR|Out|Groin|Jan 3
 JuJu Brents|CB|Questionable|Knee|Dec 27
 #MIN
 Carson Wentz|QB|Out|Coach's Decision|Jan 3
-James Pierre|CB|Out|Concussion|Dec 26
+James Pierre|CB|Out|Concussion|Jan 3
 Kyle Van Noy|LB|Out|Hamstring|Jan 3
 Josh Ross|LB|Out|Coach's Decision|
 Jeshaun Jones|WR|Out|Coach's Decision|
@@ -256,13 +256,13 @@ Carnell Tate|WR|Out|Ankle|Jan 3
 Jackson Slater|G|IR|Foot|Feb 15
 Wan'Dale Robinson|WR|IR|Ankle|Feb 15
 #WAS
-Percy Butler|S|Questionable|Hamstring|Dec 26
+Percy Butler|S|Questionable|Hamstring|Jan 2
 Deatrich Wise Jr.|DE|Questionable|Shoulder|Jan 2
 Athan Kaliakmanis|QB|Out|Coach's Decision|Jan 2
 Esa Pole|OT|Out|Coach's Decision|
 Tanoa Togiai|G|Out|Coach's Decision|
 Quan Martin|S|Out|Groin|Jan 2
 Charles Omenihu|DE|Out|Calf|Jan 2
-Robert Henry Jr.|RB|Out|Coach's Decision|
+Robert Henry Jr.|RB|Out|Coach's Decision|Jan 2
 Treylon Burks|WR|Out|Quadriceps|Jan 2
 Drew Stevens|PK|IR|Hamstring|Feb 15
