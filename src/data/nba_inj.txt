@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 20:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 21:13Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -46,8 +46,10 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Indiana Pacers
-Pascal Siakam|F|Out|personal|Dec 29
+T.J. McConnell|G|Day-To-Day|hamstring|Dec 27
 Johnny Furphy|G|Day-To-Day|knee|Dec 27
+Aaron Nesmith|G|Out|ankle soreness|Dec 29
+Pascal Siakam|F|Out|personal|Dec 29
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
@@ -103,6 +105,7 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
+LeBron James|F|Out|back|Dec 29
 Joel Embiid|C|Out|ankle sprain|Dec 27
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
@@ -119,7 +122,8 @@ Leaky Black|F|Out|ankle soreness|Dec 29
 Keegan Murray|F|Out|ankle|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Jordan McLaughlin|G|Day-To-Day|illness|Dec 27
+Jordan McLaughlin|G|Out|illness|Dec 29
+Stephon Castle|G|Day-To-Day|biceps bruise|Dec 27
 Victor Wembanyama|F|Out|ankle sprain|Dec 29
 Maliq Brown|F|Day-To-Day|lower leg|Dec 27
 Jayden Quaintance|F|Out|knee surgery|Jan 1
