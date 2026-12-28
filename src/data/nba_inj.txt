@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 04:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 05:15Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -38,7 +38,10 @@ John Collins|F|Out|ankle sprain|Dec 30
 Jalen Duren|C|Out|hamstring|Dec 30
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
-De'Anthony Melton|G|Out|knee soreness|Dec 28
+Draymond Green|F|Out|rest|Dec 30
+De'Anthony Melton|G|Out|knee soreness|Dec 30
+Al Horford|C|Out|rest|Dec 30
+Stephen Curry|G|Out|knee|Dec 30
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2

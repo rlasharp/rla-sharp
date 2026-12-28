@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-28 04:15Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-28 05:15Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Josh Sweat|LB|Questionable|Foot|Jan 3
@@ -95,7 +95,8 @@ Parker Brailsford|C|Out|Coach's Decision|Jan 3
 Tyson Campbell|CB|Out|Knee|Jan 3
 Derek Barnett|DE|Out|Coach's Decision|Jan 3
 #DAL
-Luke Schoonmaker|TE|Out|Ankle|Jan 3
+CeeDee Lamb|WR|Questionable|Concussion|Jan 3
+Luke Schoonmaker|TE|Questionable|Ankle|Jan 3
 Shavon Revel Jr.|CB|Questionable|Ankle|Jan 3
 Malik Hooker|S|Out|Back|Jan 3
 Otito Ogbonnia|DT|Out|Ankle|Jan 3
@@ -159,8 +160,9 @@ CJ Allen|LB|IR|Hamstring|Feb 15
 Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
 #JAX
-Jessie Bates III|S|Questionable|Head|Dec 27
-Josh Cameron|WR|Questionable|Neck|Dec 27
+Brian Thomas Jr.|WR|Questionable|Hamstring|Jan 2
+Jessie Bates III|S|Questionable|Concussion|Jan 2
+Josh Cameron|WR|Questionable|Neck|Jan 2
 Dennis Gardeck|LB|Questionable|Biceps|Jan 2
 Daniel Faalele|G|Out|Ankle|Jan 2
 Travis Hunter|WR|Out|Thumb|Jan 2
