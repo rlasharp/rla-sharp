@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 00:16Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 01:14Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -39,7 +39,6 @@ Jalen Duren|C|Out|hamstring|Dec 30
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
 De'Anthony Melton|G|Out|knee soreness|Dec 28
-Stephen Curry|G|Day-To-Day|elbow|Dec 27
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
@@ -51,16 +50,16 @@ Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 2
 #LA Clippers
-Baba Miller|F|Day-To-Day|foot soreness|Dec 27
+Baba Miller|F|Out|foot soreness|Dec 29
 Isaiah Jackson|F|Out|illness|Dec 29
 Brandon Ingram|F|Out|heel|Dec 29
 Darius Garland|G|Out|ankle sprain|Dec 29
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
+Cameron Carr|G|Out|hip bruise|Dec 29
+Luka Doncic|G|Out|quadriceps bruise|Dec 29
 Austin Reaves|G|Day-To-Day|illness|Dec 27
-Cameron Carr|G|Day-To-Day|hip bruise|Dec 27
-Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 29
 #Memphis Grizzlies
 Scotty Pippen Jr.|G|Day-To-Day|back soreness|Dec 27
 Quinten Post|C|Out|ankle sprain|Dec 29
@@ -79,7 +78,6 @@ Myles Turner|C|Out|knee sprain|Jan 12
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 28
 Bones Hyland|G|Out|ankle sprain|Dec 28
 Donte DiVincenzo|G|Out|achilles|Dec 28
-Jonathan Kuminga|F|Day-To-Day|foot|Dec 27
 Jaylen Clark|G|Out|hamstring strain|Dec 28
 Joan Beringer|F|Out|knee sprain|Dec 28
 Anthony Edwards|G|Out|knee surgery|Jan 18
@@ -105,8 +103,8 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
-LeBron James|F|Out|back|Dec 29
 Joel Embiid|C|Out|ankle sprain|Dec 27
+LeBron James|F|Out|back|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Dillon Brooks|F|Out|knee strain|Dec 30
@@ -134,10 +132,12 @@ Trayce Jackson-Davis|F|Out|ankle sprain|Dec 30
 Scottie Barnes|F|Out|knee|Dec 30
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
+Josh Okogie|G|Day-To-Day|back|Dec 30
 Jusuf Nurkic|C|Out|foot|Dec 30
 Josh Green|G|Out|ankle sprain|Dec 30
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
+Will Riley|G|Day-To-Day|head|Dec 30
 Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
 Kyshawn George|F|Out|groin soreness|Dec 30
 Justin Champagnie|F|Out|foot not specified|Feb 25
