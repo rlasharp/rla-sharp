@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 17:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 18:13Z
 #Atlanta Hawks
 CJ McCollum|G|Out|calf strain|Dec 29
 Corey Kispert|F|Day-To-Day|personal|Dec 29
@@ -51,7 +51,7 @@ Aaron Nesmith|G|Day-To-Day|ankle soreness|Dec 29
 Johnny Furphy|G|Day-To-Day|knee|Dec 29
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
-Ben Sheppard|G|Out|knee|Jan 2
+Ben Sheppard|G|Out|knee|Jan 4
 #LA Clippers
 Baba Miller|F|Day-To-Day|foot soreness|Dec 29
 Brandon Ingram|F|Day-To-Day|heel|Dec 29
@@ -67,7 +67,7 @@ Kris Murray|F|Day-To-Day|back soreness|Dec 29
 Quinten Post|C|Out|ankle sprain|Dec 29
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 28
-Ty Jerome|G|Out|hamstring strain|Jan 3
+Ty Jerome|G|Out|hamstring strain|Jan 5
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
@@ -102,7 +102,7 @@ Jase Richardson|G|Out|concussion|Dec 29
 Franz Wagner|F|Out|ankle sprain|Dec 29
 Paolo Banchero|F|Out|ankle sprain|Dec 29
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
-Noah Penda|F|Out|hamstring strain|Jan 6
+Noah Penda|F|Out|hamstring strain|Jan 12
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
@@ -130,6 +130,7 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
+Nate Bittle|C|Day-To-Day|lower leg inflammation|Dec 28
 Jamison Battle|F|Day-To-Day|ankle|Dec 28
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 30
 Scottie Barnes|F|Out|knee|Dec 30
