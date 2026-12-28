@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 03:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 04:15Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -73,6 +73,7 @@ Ousmane Dieng|F|Out|finger fracture|Dec 29
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Dec 29
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Jonathan Kuminga|F|Day-To-Day|shoulder|Dec 28
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 28
 Bones Hyland|G|Out|ankle sprain|Dec 28
 Donte DiVincenzo|G|Out|achilles|Dec 28
