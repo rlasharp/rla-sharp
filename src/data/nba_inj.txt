@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 02:00Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -59,11 +59,9 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Cameron Carr|G|Out|hip bruise|Dec 29
 Luka Doncic|G|Out|quadriceps bruise|Dec 29
-Austin Reaves|G|Day-To-Day|illness|Dec 27
 #Memphis Grizzlies
-Scotty Pippen Jr.|G|Day-To-Day|back soreness|Dec 27
+Kris Murray|F|Out|back soreness|Dec 29
 Quinten Post|C|Out|ankle sprain|Dec 29
-Kris Murray|F|Day-To-Day|back soreness|Dec 27
 Karim Lopez|F|Out|hamstring strain|Dec 29
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 27
 Ty Jerome|G|Out|hamstring strain|Jan 3
@@ -103,7 +101,6 @@ Noah Penda|F|Out|hamstring strain|Jan 6
 Jonathan Isaac|F|Out|knee not specified|Dec 29
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
-Joel Embiid|C|Out|ankle sprain|Dec 27
 LeBron James|F|Out|back|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
