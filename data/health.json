@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-28T21:16:39+00:00",
+  "at": "2026-12-28T22:16:32+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 155 upcoming matches (25 with odds, 155 with estimates, 150 with weather, 33 with referee), 14426 player props, 6122 players\ntrack: nba 2026-12-28: snapshot 0 props, 4 games \u00b7 graded: NHL plays 26-29, best props NBA 132-142 NFL 76-143 NHL 114-97\nSite check OK \u2014 published (2026-12-28T21:16:04Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 747 players, 0 ESPN requests this run\nNHL data: 7 games today, 11 tomorrow, 32 teams, 713 skaters, 70 goalies, 784 props, 611 finals, 52 requests\ntrack: nba 2026-12-28: snapshot 0 props, 4 games \u00b7 graded: NHL plays 26-29, best props NBA 132-142 NFL 76-143 NHL 114-97\nSite check OK \u2014 published (2026-12-28T22:15:57Z)\n"
  },
  "site": {
   "at": "2026-12-28T19:31:58+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-28T21:16:39+00:00",
+  "at": "2026-12-28T22:16:32+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Mon Dec 28 2:27 PM ET",
+  "gen": "Mon Dec 28 5:15 PM ET",
   "odds_at": "2026-12-28T20:44:22+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-28T09:54:04+00:00",
-   "what": "all",
-   "ok": false,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "SITE CHECK FAILED \u2014 live site left unchanged"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-28T10:55:47+00:00",
    "what": "all",
@@ -6139,6 +6127,16 @@
   {
    "at": "2026-12-28T21:16:39+00:00",
    "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-28T22:16:32+00:00",
+   "what": "nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
