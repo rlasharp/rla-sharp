@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-27 23:18Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 00:16Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
@@ -27,9 +27,9 @@ Kyrie Irving|G|Out|knee not specified|Dec 29
 Jett Howard|G|Out|knee sprain|Dec 29
 P.J. Washington|F|Out|finger sprain|Dec 29
 #Denver Nuggets
+Rui Hachimura|F|Out|illness|Dec 28
 Spencer Jones|F|Out|thumb sprain|Dec 28
 Trevon Brazile|F|Out|thumb sprain|Dec 28
-Rui Hachimura|F|Day-To-Day|illness|Dec 27
 DeMar DeRozan|G|Out|personal|Jan 2
 #Detroit Pistons
 Tolu Smith|F|Out|knee sprain|Dec 30
@@ -44,8 +44,7 @@ Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 2
 #Indiana Pacers
-T.J. McConnell|G|Day-To-Day|hamstring|Dec 27
-Johnny Furphy|G|Day-To-Day|knee|Dec 27
+Johnny Furphy|G|Out|knee|Dec 29
 Aaron Nesmith|G|Out|ankle soreness|Dec 29
 Pascal Siakam|F|Out|personal|Dec 29
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
@@ -59,8 +58,9 @@ Darius Garland|G|Out|ankle sprain|Dec 29
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
+Austin Reaves|G|Day-To-Day|illness|Dec 27
 Cameron Carr|G|Day-To-Day|hip bruise|Dec 27
-Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 27
+Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 29
 #Memphis Grizzlies
 Scotty Pippen Jr.|G|Day-To-Day|back soreness|Dec 27
 Quinten Post|C|Out|ankle sprain|Dec 29
@@ -87,10 +87,10 @@ Anthony Edwards|G|Out|knee surgery|Jan 18
 Mohamed Diawara|F|Out|calf strain|Dec 30
 Miles McBride|G|Out|groin|Dec 30
 #Oklahoma City Thunder
-Isaiah Hartenstein|C|Out|back soreness|Dec 29
+Isaiah Hartenstein|C|Day-To-Day|back soreness|Dec 29
+Shai Gilgeous-Alexander|G|Day-To-Day|ankle sprain|Dec 29
+Alex Caruso|G|Day-To-Day|ankle soreness|Dec 29
 Jaylin Williams|F|Out|illness|Dec 29
-Alex Caruso|G|Out|ankle soreness|Dec 29
-Shai Gilgeous-Alexander|G|Out|ankle sprain|Dec 29
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
