@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 07:22Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 13:14Z
 #Atlanta Hawks
 Corey Kispert|F|Out|personal|Dec 29
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
