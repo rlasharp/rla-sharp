@@ -1,12 +1,14 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 21:32Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 22:14Z
 #Atlanta Hawks
-CJ McCollum|G|Out|calf strain|Dec 29
+CJ McCollum|G|Out|undisclosed|
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
 Jalen Johnson|F|Out|ankle sprain|Jan 7
-Corey Kispert|F|Day-To-Day|personal|Dec 29
+Corey Kispert|F|Day-To-Day|undisclosed|
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
+#Boston Celtics
+Devin Carter|G|Day-To-Day|wrist|Dec 30
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -82,6 +84,8 @@ Joan Beringer|F|Out|knee sprain|Jan 5
 Terrence Shannon Jr.|G|Out|wrist bruise|Jan 5
 Bones Hyland|G|Out|ankle sprain|Dec 31
 Anthony Edwards|G|Out|knee surgery|Jan 18
+#New Orleans Pelicans
+Saddiq Bey|F|Day-To-Day|illness|Dec 30
 #New York Knicks
 Tyler Nickel|F|Day-To-Day|hamstring|Dec 29
 Mohamed Diawara|F|Out|calf strain|Jan 2
@@ -125,6 +129,8 @@ Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
+Nate Bittle|C|Day-To-Day|lower leg inflammation|Dec 30
+Immanuel Quickley|G|Day-To-Day|finger|Dec 30
 Scottie Barnes|F|Out|knee|Jan 5
 Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
@@ -134,11 +140,11 @@ Josh Okogie|G|Day-To-Day|back|Dec 30
 Josh Green|G|Out|ankle sprain|Jan 1
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
+Will Riley|G|Day-To-Day|head|Dec 30
 Kristaps Porzingis|C|Out|illness|Jan 15
 Moses Moody|G|Out|knee surgery|Jan 15
 Draymond Green|PF|Day-To-Day|not injury related|Dec 30
 Kyshawn George|F|Day-To-Day|groin soreness|Dec 30
-Will Riley|G|Day-To-Day|head|Dec 30
 Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
