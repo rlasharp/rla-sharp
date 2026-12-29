@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 13:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 16:21Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -38,11 +38,11 @@ Taurean Prince|F|Out|knee surgery|Jan 5
 Jalen Duren|C|Out|hamstring|Dec 30
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
-Will Richard|G|Out|back|Dec 30
-Stephen Curry|G|Out|knee bruise|Dec 30
-Draymond Green|F|Out|rest|Dec 30
+Draymond Green|F|Day-To-Day|rest|Dec 30
+Al Horford|C|Day-To-Day|rest|Dec 30
+Stephen Curry|G|Day-To-Day|knee bruise|Dec 30
+Will Richard|G|Day-To-Day|back|Dec 30
 De'Anthony Melton|G|Out|knee soreness|Dec 30
-Al Horford|C|Out|rest|Dec 30
 Moses Moody|G|Out|knee surgery|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 Kristaps Porzingis|C|Out|illness|Jan 6
@@ -74,9 +74,9 @@ Jaime Jaquez Jr.|F|Out|ankle inflammation|Jan 5
 Kyle Kuzma|F|Out|abdomen soreness|Dec 31
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
+Jaylen Clark|G|Day-To-Day|hamstring strain|Dec 31
 Jonathan Kuminga|F|Out|shoulder sprain|Jan 27
 Joan Beringer|F|Out|knee sprain|Jan 5
-Jaylen Clark|G|Out|hamstring strain|Dec 31
 Terrence Shannon Jr.|G|Out|wrist bruise|Dec 31
 Bones Hyland|G|Out|ankle sprain|Dec 31
 Anthony Edwards|G|Out|knee surgery|Jan 18
@@ -125,7 +125,7 @@ De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
 Scottie Barnes|F|Out|knee|Jan 5
-Trayce Jackson-Davis|F|Out|ankle sprain|Dec 30
+Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
 Jusuf Nurkic|C|Day-To-Day|foot|Dec 30
