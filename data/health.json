@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-29T04:13:45+00:00",
+  "at": "2026-12-29T05:21:35+00:00",
   "ok": true,
-  "summary": "NBA finals from ESPN: 81 games kept (1 new), 1752 player lines\nnbaespn: 2 game(s) filled from ESPN box scores (hoopR doesn't have them yet): CLE@BOS, NO@TOR\nNBA injuries refreshed\nnbalineups: 4 games, 40 confirmed / 0 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 9 upcoming games with lines\nNBA refs: 1 summaries checked, 479 games cached\nNBA refs: 4 crews posted today\nlive feed is not from 2026-12-28 - nothing merged\nNBA data: teams 30, results 480 (through 2026-12-28), players 506, slate 4, lines 4, props 539, inj teams 27, prev-season players 114, play log 56, adv 468, qtr games 478, h2h 2/3/5/10\nnhllines: 32/32 teams\nNHL PP time: 747 players, 0 ESPN requests this run\nNHL data: 7 games today, 11 tomorrow, 32 teams, 713 skaters, 71 goalies, 654 props, 616 finals, 49 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 26-30, best props NBA 132-143 NFL 76-143 NHL 117-98\nSite check OK \u2014 published (2026-12-29T04:13:11Z)\n"
+  "summary": "with spreads\nNFL targets/spreads/rest refreshed\nteams 32, QBs 50, weeks 1-16\nNFL pass rush vs O-line refreshed\nteams 32, through week 16, share players 410, upcoming 64\nNFL standings / schedule / shares (nflverse) refreshed\nNFL usage (snaps / targets / carries) refreshed\nnflweekly: through Week 16, 32 QB1s, 48 matchups with history\nNFL defense vs position / recent players / QB1 / head to head refreshed\nnfllogs: 5423 player-games, through Week 16\nNFL player game logs (nflverse) refreshed\nNFL box scores / red zone / pace (nflverse) refreshed\nnflx2: 456 RZ players, 65 QBs, 32 teams PROE, 96 division games, 40 kickers\nNFL red zone / QB runs / PROE / division / kickers refreshed\nnhllines: 32/32 teams\nNHL PP time: 749 players, 8 ESPN requests this run\nNHL data: 11 games today, 5 tomorrow, 32 teams, 714 skaters, 71 goalies, 533 props, 617 finals, 56 requests\nsocmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 154 upcoming matches (25 with odds, 154 with estimates, 149 with weather, 32 with referee), 9956 player props, 6122 players\nUFC: 116 fighters, 1105 past fights, 73 requests\ncfb: 27 players with logs, 17 focus games, 543 requests\ncbb: 3156 players with logs, 175 focus games, 588 requests\nFutures: nba: 11 futures markets, 124 prices nhl: 11 futures markets, 294 prices nfl: 16 futures markets, 110 prices \ntrack: nba 2026-12-29: snapshot 0 props, 9 games \u00b7 graded: NHL plays 26-30, best props NBA 132-143 NFL 77-152 NHL 117-98\nSite check OK \u2014 published (2026-12-29T05:19:25Z)\n"
  },
  "site": {
-  "at": "2026-12-29T03:20:36+00:00",
+  "at": "2026-12-29T05:21:35+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-29T04:13:45+00:00",
+  "at": "2026-12-29T05:21:35+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Mon Dec 28 11:13 PM ET",
+  "gen": "Tue Dec 29 12:17 AM ET",
   "odds_at": "2026-12-29T00:35:35+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-28T15:31:07+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-28T15:51:10+00:00",
    "what": "soc",
@@ -6131,6 +6121,16 @@
   {
    "at": "2026-12-29T04:13:45+00:00",
    "what": "nba,nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-29T05:21:35+00:00",
+   "what": "all",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
