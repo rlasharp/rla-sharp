@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 05:15Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 06:15Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -65,7 +65,7 @@ Cameron Carr|G|Out|hip bruise|Dec 31
 Quinten Post|C|Out|ankle sprain|Jan 3
 Kris Murray|F|Day-To-Day|back soreness|Dec 29
 Karim Lopez|F|Out|hamstring strain|Jan 2
-Lawson Lovering|C|Day-To-Day|toe sprain|Dec 28
+Lawson Lovering|C|Day-To-Day|toe sprain|Dec 30
 Ty Jerome|G|Out|hamstring strain|Jan 5
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
