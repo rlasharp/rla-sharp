@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-29 03:14Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-29 05:16Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jon Gaines II|G|Out|Ankle|Feb 15
@@ -28,7 +28,6 @@ Chidobe Awuzie|CB|Questionable|Neck|Dec 31
 Lamar Jackson|QB|IR|Thumb|Feb 15
 Nate Wiggins|CB|Out|Concussion|Dec 31
 Keyon Martin|CB|Out|Concussion|Dec 31
-Ronnie Stanley|OT|Questionable|Ankle|Jan 3
 #BUF
 Dalton Kincaid|TE|Questionable|Hip|Jan 3
 DJ Moore|WR|Questionable|Knee|Jan 3
@@ -82,6 +81,7 @@ Alex Singleton|LB|Out|Ankle|Jan 10
 Jonathon Cooper|LB|Out|Ankle|Jan 3
 Riley Moss|CB|Questionable|Migraine|Jan 3
 #DET
+Brian Branch|S|Out|Concussion|Jan 3
 Chris Hubbard|G|Questionable|Knee|Dec 28
 Tyler Lacy|DT|Questionable|Finger|Dec 28
 Devin Cochran|OT|Out|Knee - Meniscus|Jan 3
@@ -178,6 +178,7 @@ Anfernee Jennings|LB|Out|Hamstring|Jan 3
 Barion Brown|WR|Out|Knee|Jan 3
 Martin Emerson Jr.|CB|IR|Shin|Feb 15
 #NYG
+J.J. McCarthy|QB|Questionable|Hand|Jan 3
 Dominic Zvada|PK|Out|Coach's Decision|Jan 3
 Jon Runyan|G|Out|Knee|Jan 3
 Darnell Mooney|WR|Out|Knee|Jan 3
@@ -248,4 +249,3 @@ Charles Omenihu|DE|Out|Calf|Jan 2
 Treylon Burks|WR|Out|Quadriceps|Jan 2
 Percy Butler|S|Questionable|Hamstring|Jan 2
 Deatrich Wise Jr.|DE|Questionable|Shoulder|Jan 2
-Drew Stevens|PK|IR|Hamstring|Feb 15

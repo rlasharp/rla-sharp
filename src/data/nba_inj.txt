@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 04:11Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 05:15Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -27,6 +27,7 @@ Kyrie Irving|G|Out|knee not specified|Jan 1
 Dereck Lively II|C|Out|foot surgery|Jan 1
 Jett Howard|G|Out|knee sprain|Jan 1
 #Denver Nuggets
+Derrick Jones Jr.|F|Day-To-Day|groin strain|Dec 28
 Rui Hachimura|F|Out|illness|Dec 31
 Trevon Brazile|F|Out|thumb sprain|Jan 5
 Spencer Jones|F|Out|thumb sprain|Jan 5
