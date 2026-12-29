@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 03:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 04:11Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -37,6 +37,7 @@ Taurean Prince|F|Out|knee surgery|Jan 5
 Jalen Duren|C|Out|hamstring|Dec 30
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
+Will Richard|G|Out|back|Dec 30
 Stephen Curry|G|Out|knee bruise|Dec 30
 Draymond Green|F|Out|rest|Dec 30
 De'Anthony Melton|G|Out|knee soreness|Dec 30
