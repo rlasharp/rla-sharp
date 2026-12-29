@@ -1,24 +1,18 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 22:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 23:14Z
 #Atlanta Hawks
-CJ McCollum|G|Out|undisclosed|
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
 Jalen Johnson|F|Out|ankle sprain|Jan 7
-Corey Kispert|F|Day-To-Day|undisclosed|
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Devin Carter|G|Day-To-Day|wrist|Dec 30
+Devin Carter|G|Day-To-Day|wrist sprain|Dec 30
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
 Kon Knueppel|G|Out|hamstring strain|Jan 7
 Coby White|G|Out|groin strain|Jan 7
-Moussa Diabate|F|Out|concussion|Dec 29
-Naz Reid|C|Day-To-Day|knee tendinitis|Dec 29
 #Chicago Bulls
-Zach Collins|F|Day-To-Day|illness|Dec 29
-Nic Claxton|C|Day-To-Day|foot|Dec 29
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
 Jaylon Tyson|G|Out|ankle|Jan 2
@@ -50,15 +44,11 @@ Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
 Tari Eason|F|Day-To-Day|thigh|Dec 29
 #Indiana Pacers
-Jarace Walker|F|Day-To-Day|illness|Dec 29
-Pascal Siakam|F|Day-To-Day|personal|Dec 29
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 4
 #LA Clippers
-Baba Miller|F|Day-To-Day|foot soreness|Dec 29
-Isaiah Jackson|F|Out|illness|Dec 29
-Darius Garland|G|Day-To-Day|ankle sprain|Dec 29
+Darius Garland|G|Out|ankle sprain|Dec 31
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
@@ -87,9 +77,10 @@ Anthony Edwards|G|Out|knee surgery|Jan 18
 #New Orleans Pelicans
 Saddiq Bey|F|Day-To-Day|illness|Dec 30
 #New York Knicks
+Landry Shamet|G|Day-To-Day|calf strain|Dec 30
+Miles McBride|G|Out|groin|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Dec 29
 Mohamed Diawara|F|Out|calf strain|Jan 2
-Miles McBride|G|Out|groin|Dec 30
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|illness|Jan 6
 Ajay Mitchell|G|Out|knee|Oct 1
@@ -140,11 +131,11 @@ Josh Okogie|G|Day-To-Day|back|Dec 30
 Josh Green|G|Out|ankle sprain|Jan 1
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
+Kyshawn George|F|Day-To-Day|groin soreness|Dec 30
 Will Riley|G|Day-To-Day|head|Dec 30
 Kristaps Porzingis|C|Out|illness|Jan 15
 Moses Moody|G|Out|knee surgery|Jan 15
 Draymond Green|PF|Day-To-Day|not injury related|Dec 30
-Kyshawn George|F|Day-To-Day|groin soreness|Dec 30
 Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
 Justin Champagnie|F|Out|foot not specified|Feb 25
 Jamir Watkins|G|Out|knee surgery|Apr 2
