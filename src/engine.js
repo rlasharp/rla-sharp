@@ -51,7 +51,7 @@ const LINES = {
  13:{sp:-2.5,ml:[126,-149],tot:51.5},
  14:{sp:1.5,ml:[-123,104],tot:47.5},
  15:{sp:3,ml:[-160,135],tot:56.5},
- 16:{sp:-7,ml:[264,-327],tot:50.5}
+ 16:{sp:-7,ml:[276,-343],tot:50.5}
 };
 // Public betting splits for Week 9: not posted yet when this update ran (Mon Nov 2). Values = [% of bets, % of money] on the AWAY side (moneyline, spread) or the OVER (total).
 const SPLITS = {};

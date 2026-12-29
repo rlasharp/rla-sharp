@@ -1,10 +1,10 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-28 23:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 00:10Z
 #Atlanta Hawks
-Jalen Johnson|F|Out|ankle sprain|Dec 31
+Mouhamed Gueye|F|Out|foot fracture|Jan 11
+Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
+Jalen Johnson|F|Out|ankle sprain|Jan 7
 Corey Kispert|F|Day-To-Day|personal|Dec 29
 CJ McCollum|G|Out|calf strain|Dec 29
-Mouhamed Gueye|F|Out|foot fracture|Jan 7
-Aaron Wiggins|G|Out|achilles tendinitis|Jan 10
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Brooklyn Nets
@@ -60,8 +60,8 @@ Jordan Miller|G|Out|shoulder surgery|Mar 2
 Cameron Carr|G|Day-To-Day|hip bruise|Dec 29
 Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 29
 #Memphis Grizzlies
+Quinten Post|C|Out|ankle sprain|Jan 3
 Kris Murray|F|Day-To-Day|back soreness|Dec 29
-Quinten Post|C|Out|ankle sprain|Dec 29
 Karim Lopez|F|Out|hamstring strain|Jan 2
 Lawson Lovering|C|Day-To-Day|toe sprain|Dec 28
 Ty Jerome|G|Out|hamstring strain|Jan 5
@@ -83,10 +83,7 @@ Tyler Nickel|F|Day-To-Day|hamstring|Dec 29
 Mohamed Diawara|F|Out|calf strain|Dec 30
 Miles McBride|G|Out|groin|Dec 30
 #Oklahoma City Thunder
-Isaiah Hartenstein|C|Day-To-Day|back soreness|Dec 29
-Shai Gilgeous-Alexander|G|Day-To-Day|ankle sprain|Dec 29
-Alex Caruso|G|Day-To-Day|ankle soreness|Dec 29
-Jaylin Williams|F|Out|illness|Dec 29
+Jaylin Williams|F|Out|illness|Jan 6
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
@@ -126,8 +123,6 @@ De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
 #Toronto Raptors
 Scottie Barnes|F|Out|knee|Jan 5
-Nate Bittle|C|Day-To-Day|lower leg inflammation|Dec 28
-Jamison Battle|F|Day-To-Day|ankle|Dec 28
 Trayce Jackson-Davis|F|Out|ankle sprain|Dec 30
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
