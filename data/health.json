@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-29T19:15:53+00:00",
+  "at": "2026-12-29T20:15:15+00:00",
   "ok": true,
-  "summary": "socmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 154 upcoming matches (37 with odds, 154 with estimates, 150 with weather, 35 with referee), 16258 player props, 6122 players\ntrack: nba 2026-12-29: snapshot 1 props, 9 games \u00b7 graded: NHL plays 26-30, best props NBA 132-144 NFL 77-152 NHL 117-98\nSite check OK \u2014 published (2026-12-29T19:15:16Z)\n"
+  "summary": "socmgr: 5 new headlines, 24 clubs with manager news\nsoccer: 154 upcoming matches (36 with odds, 154 with estimates, 152 with weather, 34 with referee), 15639 player props, 6122 players\ntrack: nba 2026-12-29: snapshot 1 props, 9 games \u00b7 graded: NHL plays 26-30, best props NBA 132-144 NFL 77-152 NHL 117-98\nSite check OK \u2014 published (2026-12-29T20:14:41Z)\n"
  },
  "site": {
   "at": "2026-12-29T13:09:35+00:00",
@@ -10,7 +10,7 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-29T19:15:53+00:00",
+  "at": "2026-12-29T20:15:15+00:00",
   "ok": true,
   "issue": "",
   "gen": "Tue Dec 29 8:04 AM ET",
@@ -18,16 +18,6 @@
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-28T21:30:25+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-28T21:50:06+00:00",
    "what": "nba,nhl,soc",
@@ -6130,6 +6120,16 @@
   },
   {
    "at": "2026-12-29T19:15:53+00:00",
+   "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-29T20:15:15+00:00",
    "what": "soc",
    "ok": true,
    "site_ok": true,
