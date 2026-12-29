@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 01:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-29 02:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -27,9 +27,9 @@ Kyrie Irving|G|Out|knee not specified|Jan 1
 Dereck Lively II|C|Out|foot surgery|Jan 1
 Jett Howard|G|Out|knee sprain|Jan 1
 #Denver Nuggets
+Rui Hachimura|F|Out|illness|Dec 31
 Trevon Brazile|F|Out|thumb sprain|Jan 5
 Spencer Jones|F|Out|thumb sprain|Jan 5
-Rui Hachimura|F|Day-To-Day|illness|Dec 28
 #Detroit Pistons
 Tolu Smith|F|Day-To-Day|knee sprain|Dec 30
 John Collins|F|Day-To-Day|ankle sprain|Dec 30
@@ -57,8 +57,8 @@ Darius Garland|G|Day-To-Day|ankle sprain|Dec 29
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Cameron Carr|G|Day-To-Day|hip bruise|Dec 29
 Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 29
+Cameron Carr|G|Out|hip bruise|Dec 31
 #Memphis Grizzlies
 Quinten Post|C|Out|ankle sprain|Jan 3
 Kris Murray|F|Day-To-Day|back soreness|Dec 29
@@ -98,6 +98,7 @@ Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Noah Penda|F|Out|hamstring strain|Jan 12
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
+Joel Embiid|C|Day-To-Day|ankle sprain|Dec 29
 LeBron James|F|Day-To-Day|back|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
@@ -105,13 +106,12 @@ Dillon Brooks|F|Out|knee strain|Dec 30
 Koa Peat|F|Out|ankle|Dec 30
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Robert Williams III|C|Day-To-Day|rest|Dec 29
-Donovan Clingan|C|Day-To-Day|ankle|Dec 29
-Damian Lillard|G|Out|calf soreness|Jan 2
+Donovan Clingan|C|Day-To-Day|ankle sprain|Dec 29
+Damian Lillard|G|Out|calf soreness|Dec 29
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-Leaky Black|F|Out|foot plantar fasciitis|Dec 31
+Leaky Black|F|Out|ankle soreness|Dec 31
 Keegan Murray|F|Out|ankle|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
