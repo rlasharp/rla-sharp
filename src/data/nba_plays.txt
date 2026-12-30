@@ -56,3 +56,4 @@
 2026-12-23|Coby White|reb|u|3.5|-139|DraftKings|CHA|ORL
 2026-12-27|Luke Kornet|pa|u|9.5|-134|DraftKings|SA|ATL
 2026-12-28|Immanuel Quickley|ra|u|11.5|-135|DraftKings|TOR|NO
+2026-12-30|Caleb Wilson|reb|o|3.5|-140|Fanatics|CHI|BOS
