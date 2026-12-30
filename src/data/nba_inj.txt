@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 22:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 23:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -13,8 +13,6 @@ Nolan Traore|G|Out|hamstring strain|Jan 27
 Kon Knueppel|G|Out|hamstring strain|Jan 7
 Coby White|G|Out|groin strain|Jan 7
 #Chicago Bulls
-Zach Collins|F|Day-To-Day|illness|Dec 30
-Nic Claxton|C|Day-To-Day|foot|Dec 30
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
 Jaylon Tyson|G|Out|ankle|Jan 2
@@ -34,7 +32,6 @@ Spencer Jones|F|Out|thumb sprain|Jan 5
 #Detroit Pistons
 Ugonna Onyenso|C|Day-To-Day|knee|Dec 31
 Tolu Smith|F|Day-To-Day|knee sprain|Dec 30
-Jalen Duren|C|Out|hamstring|Dec 30
 John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
 Cade Cunningham|G|Out|knee|Jan 10
@@ -56,6 +53,8 @@ Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 4
 #LA Clippers
+Baba Miller|F|Day-To-Day|foot|Dec 31
+Keaton Wagler|G|Day-To-Day|shoulder|Dec 31
 Darius Garland|G|Out|ankle sprain|Dec 31
 Bradley Beal|G|Out|knee inflammation|Jan 5
 Jordan Miller|G|Out|shoulder surgery|Mar 2
@@ -75,11 +74,11 @@ Kyle Kuzma|F|Out|abdomen soreness|Jan 1
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Jan 5
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
-Jaylen Clark|G|Day-To-Day|hamstring strain|Dec 31
+Jaylen Clark|G|Out|hamstring strain|Jan 5
+Bones Hyland|G|Out|ankle sprain|Jan 2
 Jonathan Kuminga|F|Out|shoulder sprain|Jan 27
 Joan Beringer|F|Out|knee sprain|Jan 5
 Terrence Shannon Jr.|G|Out|wrist bruise|Jan 5
-Bones Hyland|G|Out|ankle sprain|Dec 31
 Anthony Edwards|G|Out|knee surgery|Jan 18
 #New Orleans Pelicans
 Michael Porter Jr.|F|Out|illness|Dec 31
@@ -96,10 +95,10 @@ Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
 Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
+Franz Wagner|F|Out|ankle sprain|Jan 3
 Noah Penda|F|Out|hamstring strain|Jan 12
 Jonathan Isaac|F|Out|knee not specified|Jan 5
 Paolo Banchero|F|Out|ankle sprain|Jan 5
-Franz Wagner|F|Out|ankle sprain|Jan 3
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Izaiyah Nelson|F|Out|ankle surgery|Jan 5
 #Philadelphia 76ers
@@ -125,8 +124,7 @@ Jayden Quaintance|F|Out|knee surgery|Jan 3
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 3
 #Toronto Raptors
-Nate Bittle|C|Day-To-Day|lower leg inflammation|Dec 30
-Immanuel Quickley|G|Day-To-Day|finger|Dec 30
+Immanuel Quickley|G|Out|finger|Jan 1
 Scottie Barnes|F|Out|knee|Jan 5
 Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
