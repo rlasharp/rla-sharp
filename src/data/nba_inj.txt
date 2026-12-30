@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 03:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 04:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -61,9 +61,9 @@ Ty Jerome|G|Out|hamstring strain|Jan 5
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Milwaukee Bucks
-Ryan Rollins|G|Out|back|Dec 31
+Ryan Rollins|G|Day-To-Day|back|Dec 31
+Kyle Kuzma|F|Day-To-Day|abdomen soreness|Dec 31
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Jan 5
-Kyle Kuzma|F|Out|abdomen soreness|Dec 31
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
 Jaylen Clark|G|Day-To-Day|hamstring strain|Dec 31
