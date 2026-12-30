@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-30T18:17:06+00:00",
+  "at": "2026-12-30T19:20:07+00:00",
   "ok": true,
-  "summary": "socmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 139 upcoming matches (36 with odds, 139 with estimates, 136 with weather, 29 with referee), 20940 player props, 6127 players\ntrack: nba 2026-12-30: snapshot 0 props, 6 games \u00b7 graded: NHL plays 26-31, best props NBA 133-146 NFL 77-152 NHL 121-99\nSite check OK \u2014 published (2026-12-30T18:16:32Z)\n"
+  "summary": "nhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 8 tomorrow, 32 teams, 718 skaters, 71 goalies, 551 props, 628 finals, 47 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 139 upcoming matches (36 with odds, 139 with estimates, 136 with weather, 29 with referee), 20940 player props, 6127 players\ntrack: nba 2026-12-30: snapshot 0 props, 6 games \u00b7 graded: NHL plays 26-31, best props NBA 133-146 NFL 77-152 NHL 121-99\nSite check OK \u2014 published (2026-12-30T19:19:35Z)\n"
  },
  "site": {
   "at": "2026-12-30T12:22:25+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-30T18:17:06+00:00",
+  "at": "2026-12-30T19:20:07+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Wed Dec 30 7:16 AM ET",
+  "gen": "Wed Dec 30 2:15 PM ET",
   "odds_at": "2026-12-30T17:36:15+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-29T12:56:19+00:00",
-   "what": "nba,soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-29T13:51:49+00:00",
    "what": "all",
@@ -6131,6 +6121,16 @@
   {
    "at": "2026-12-30T18:17:06+00:00",
    "what": "soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-30T19:20:07+00:00",
+   "what": "nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
