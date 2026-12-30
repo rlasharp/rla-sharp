@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2026-12-30T19:20:07+00:00",
+  "at": "2026-12-30T19:59:12+00:00",
   "ok": true,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 8 tomorrow, 32 teams, 718 skaters, 71 goalies, 551 props, 628 finals, 47 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 139 upcoming matches (36 with odds, 139 with estimates, 136 with weather, 29 with referee), 20940 player props, 6127 players\ntrack: nba 2026-12-30: snapshot 0 props, 6 games \u00b7 graded: NHL plays 26-31, best props NBA 133-146 NFL 77-152 NHL 121-99\nSite check OK \u2014 published (2026-12-30T19:19:35Z)\n"
+  "summary": "1 plays for 2026-12-30: Caleb Wilson O3.5 reb\nNBA data: teams 30, results 491 (through 2026-12-29), players 506, slate 6, lines 6, props 754, inj teams 30, prev-season players 174, play log 57, adv 470, qtr games 491, h2h 2/3/3/2/2/3\nnfl-update: 16 lines refreshed, 0 new finals (weeks [16, 17])\nnfl-lines-next: 0 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 17 \u00b7 3 indoors, 13 with a forecast\nnflrefs: 240 games (0 new), 21 referees, 0 of this week's crews posted\n231 players, 32 teams\nnfl-inj: 231 players\nnfl-qtr: 240 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 8 tomorrow, 32 teams, 718 skaters, 71 goalies, 551 props, 628 finals, 47 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 142 upcoming matches (36 with odds, 142 with estimates, 137 with weather, 29 with referee), 20940 player props, 6127 players\nUFC: 116 fighters, 1105 past fights, 73 requests\ncfb: 27 players with logs, 13 focus games, 536 requests\ncbb: 2085 players with logs, 103 focus games, 500 requests\nFutures: nba: 13 futures markets, 201 prices nhl: 1 futures markets, 86 prices nfl: 17 futures markets, 112 prices \ntrack: nba 2026-12-30: snapshot 0 props, 6 games; soc 2026-12-30: parlay locked (4 legs @ 6.26) \u00b7 graded: NHL plays 26-31, best props NBA 133-146 NFL 77-152 NHL 121-99\nSite check OK \u2014 published (2026-12-30T19:56:55Z)\n"
  },
  "site": {
-  "at": "2026-12-30T12:22:25+00:00",
+  "at": "2026-12-30T19:59:12+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-30T19:20:07+00:00",
+  "at": "2026-12-30T19:59:12+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Wed Dec 30 2:15 PM ET",
+  "gen": "Wed Dec 30 2:55 PM ET",
   "odds_at": "2026-12-30T17:36:15+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-29T13:51:49+00:00",
-   "what": "all",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-29T14:01:55+00:00",
    "what": "soc",
@@ -6131,6 +6121,16 @@
   {
    "at": "2026-12-30T19:20:07+00:00",
    "what": "nhl,soc",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-30T19:59:12+00:00",
+   "what": "all",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
