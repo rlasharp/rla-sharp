@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 12:45Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 15:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -77,7 +77,7 @@ Saddiq Bey|F|Day-To-Day|illness|Dec 30
 #New York Knicks
 Landry Shamet|G|Day-To-Day|calf strain|Dec 30
 Miles McBride|G|Out|groin|Jan 6
-Tyler Nickel|F|Day-To-Day|hamstring|Dec 29
+Tyler Nickel|F|Day-To-Day|hamstring|Jan 1
 Mohamed Diawara|F|Out|calf strain|Jan 2
 #Oklahoma City Thunder
 Jaylin Williams|F|Out|illness|Jan 6
@@ -109,7 +109,7 @@ Leaky Black|F|Out|foot soreness|Dec 31
 Keegan Murray|F|Out|ankle|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Maliq Brown|F|Day-To-Day|lower leg|Dec 29
+Maliq Brown|F|Day-To-Day|lower leg|Dec 31
 Jayden Quaintance|F|Out|knee surgery|Jan 1
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 Keldon Johnson|F|Out|hamstring strain|Jan 1
