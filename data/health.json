@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2026-12-30T20:15:04+00:00",
+  "at": "2026-12-30T22:18:17+00:00",
   "ok": true,
-  "summary": "nhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 8 tomorrow, 32 teams, 718 skaters, 71 goalies, 661 props, 628 finals, 47 requests\ntrack: nba 2026-12-30: snapshot 0 props, 6 games \u00b7 graded: NHL plays 26-31, best props NBA 133-146 NFL 77-152 NHL 121-99\nSite check OK \u2014 published (2026-12-30T20:14:30Z)\n"
+  "summary": "NBA finals from ESPN: 76 games kept (0 new), 1670 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 6 games, 0 confirmed / 60 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 491 games cached\nNBA refs: 6 crews posted today\nliveprops: 807 feed lines merged (0 skipped from other days), 814 total, unmatched names: ['Carlton Carrington']\nNBA data: teams 30, results 491 (through 2026-12-29), players 506, slate 6, lines 6, props 814, inj teams 30, prev-season players 174, play log 57, adv 470, qtr games 491, h2h 2/3/3/2/2/3\nnhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 8 tomorrow, 32 teams, 717 skaters, 71 goalies, 903 props, 628 finals, 47 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 138 upcoming matches (35 with odds, 138 with estimates, 130 with weather, 32 with referee), 15090 player props, 6129 players\ntrack: nba 2026-12-30: snapshot 0 props, 6 games \u00b7 graded: NHL plays 26-31, best props NBA 133-146 NFL 77-152 NHL 121-99\nSite check OK \u2014 published (2026-12-30T22:17:42Z)\n"
  },
  "site": {
   "at": "2026-12-30T19:59:12+00:00",
@@ -10,24 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2026-12-30T20:15:04+00:00",
+  "at": "2026-12-30T22:18:17+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Wed Dec 30 3:14 PM ET",
-  "odds_at": "2026-12-30T20:10:59+00:00",
+  "gen": "Wed Dec 30 5:15 PM ET",
+  "odds_at": "2026-12-30T21:58:39+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-29T14:46:55+00:00",
-   "what": "soc",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-29T15:27:22+00:00",
    "what": "all",
@@ -6131,6 +6121,16 @@
   {
    "at": "2026-12-30T20:15:04+00:00",
    "what": "nhl",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2026-12-30T22:18:17+00:00",
+   "what": "nba,nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
