@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 03:00Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 03:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -80,7 +80,6 @@ Miles McBride|G|Out|groin|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Dec 29
 Mohamed Diawara|F|Out|calf strain|Jan 2
 #Oklahoma City Thunder
-Alex Caruso|G|Day-To-Day|undisclosed|Dec 29
 Jaylin Williams|F|Out|illness|Jan 6
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
