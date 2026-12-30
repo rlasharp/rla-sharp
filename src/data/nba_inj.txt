@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 04:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 06:00Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -94,7 +94,7 @@ Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Noah Penda|F|Out|hamstring strain|Jan 12
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
-Jaylen Brown|G|Out|hamstring|Dec 30
+Jaylen Brown|G|Day-To-Day|hamstring|Dec 30
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Dillon Brooks|F|Out|knee strain|Jan 2
@@ -104,6 +104,7 @@ Mark Williams|C|Out|shoulder surgery|Feb 3
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
+Gabe Vincent|G|Day-To-Day|knee|Dec 31
 Leaky Black|F|Out|foot soreness|Dec 31
 Keegan Murray|F|Out|ankle|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1

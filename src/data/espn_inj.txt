@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-30 03:00Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-30 06:01Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Jared Harrison-Hunte|DE|IR|Hamstring|Feb 15
@@ -89,7 +89,6 @@ Isiah Pacheco|RB|Questionable|Ankle|Jan 3
 Penei Sewell|OT|IR|Knee - MCL|Jan 16
 Giovanni Manu|OT|Out|Knee|Jan 3
 Thomas Harper|S|IR|Ankle|Jan 3
-Cade Mays|C|IR|Ankle|Jan 16
 #GB
 Kamal Hadden|CB|Questionable|Hamstring|Jan 4
 Brandon Cisse|CB|Questionable|Ankle|Jan 4
