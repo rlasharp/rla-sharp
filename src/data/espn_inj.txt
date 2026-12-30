@@ -1,15 +1,13 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-29 21:32Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-30 03:00Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
+Jared Harrison-Hunte|DE|IR|Hamstring|Feb 15
 Wydett Williams Jr.|S|Questionable|Knee|Jan 3
 Karson Sharar|LB|Questionable|Concussion|Jan 3
 Kedon Slovis|QB|Questionable|Abdomen|Jan 3
 Jon Gaines II|G|Out|Ankle|Feb 15
 Josh Sweat|LB|Questionable|Foot|Jan 3
-Jared Harrison-Hunte|DE|Questionable|Hamstring|Jan 3
 Jayden Williams|OT|IR|Knee|Feb 15
-L.J. Collier|DE|IR|Knee|Feb 15
-Hjalte Froholdt|C|IR|Knee|Feb 15
 #ATL
 Billy Bowman Jr.|CB|IR|Hamstring|Feb 15
 C.J. Henderson|CB|Questionable|Ankle|Jan 3
@@ -18,15 +16,14 @@ Bijan Robinson|RB|Questionable|Knee|Jan 3
 Michael Penix Jr.|QB|IR|Shoulder - AC Joint|Jan 10
 Jammie Robinson|S|Questionable|Wrist|Jan 3
 #BAL
+Ronnie Stanley|OT|Questionable|Ankle|Jan 3
 Mike Green|LB|IR|Foot|Feb 15
 Jaylinn Hawkins|S|IR|Back|Feb 15
 Nate Wiggins|CB|Questionable|Concussion|Dec 31
 Keyon Martin|CB|Questionable|Concussion|Dec 31
-Kaimon Rucker|LB|Questionable|Shoulder|Dec 31
 John Jenkins|DT|IR|Undisclosed|Feb 15
 Marlon Humphrey|CB|Questionable|Neck|Dec 31
 Kyle Hamilton|S|Questionable|Groin|Dec 31
-Keondre Jackson|S|Questionable|Foot|Dec 31
 Chidobe Awuzie|CB|Questionable|Neck|Dec 31
 Lamar Jackson|QB|IR|Thumb|Feb 15
 #BUF
@@ -47,18 +44,18 @@ Jaycee Horn|CB|IR|Quadriceps|Jan 3
 Feleipe Franks|TE|IR|Wrist|Jan 16
 Xavier Legette|WR|IR|Knee|Jan 16
 #CHI
+Kyle Monangai|RB|Out|Knee - MCL|Jan 10
 Clark Phillips III|CB|Questionable|Knee|Jan 3
 Buddy Johnson|LB|Questionable|Hamstring|Jan 3
 Kyler Gordon|CB|Doubtful|Hamstring|Jan 3
-Kyle Monangai|RB|Doubtful|Knee - MCL|Jan 3
 Jonah Jackson|G|Questionable|Back|Jan 3
 Zavier Scott|RB|IR|Thumb|Jan 3
 Elijah Hicks|S|IR|Toe|Jan 23
 Coby Bryant|S|IR|Knee|Jan 3
 #CIN
+Samaje Perine|RB|Questionable|Knee|Dec 31
 Swayze Bozeman|LB|Questionable|Neck|Dec 31
 Dax Hill|CB|Questionable|Concussion|Dec 31
-Samaje Perine|RB|Questionable|Knee|Dec 31
 Dalton Risner|G|Questionable|Illness|Dec 31
 Joe Giles-Harris|LB|Questionable|Calf|Dec 31
 Cedric Johnson|DE|Questionable|Shoulder|Dec 31
@@ -82,16 +79,17 @@ Jonathon Cooper|LB|Questionable|Ankle|Jan 3
 Alex Singleton|LB|Out|Ankle|Jan 10
 Riley Moss|CB|Questionable|Migraine|Jan 3
 #DET
-Chris Hubbard|G|Out|Knee|Feb 15
 Blake Miller|OT|Questionable|Knee|Jan 3
-Brian Branch|S|Questionable|Concussion|Jan 3
+Chris Hubbard|G|Out|Knee - MCL|Feb 15
 Jahmyr Gibbs|RB|Questionable|Hip|Jan 3
+Brian Branch|S|Questionable|Concussion|Jan 3
 Devin Cochran|OT|Questionable|Knee - Meniscus|Jan 3
 Tyler Lacy|DT|Questionable|Finger|Jan 3
 Isiah Pacheco|RB|Questionable|Ankle|Jan 3
 Penei Sewell|OT|IR|Knee - MCL|Jan 16
 Giovanni Manu|OT|Out|Knee|Jan 3
 Thomas Harper|S|IR|Ankle|Jan 3
+Cade Mays|C|IR|Ankle|Jan 16
 #GB
 Kamal Hadden|CB|Questionable|Hamstring|Jan 4
 Brandon Cisse|CB|Questionable|Ankle|Jan 4
@@ -113,33 +111,40 @@ CJ Allen|LB|IR|Hamstring|Feb 15
 Grover Stewart|DT|IR|Calf|Feb 15
 Alec Pierce|WR|IR|Heel|Jan 3
 #JAX
-Dennis Gardeck|LB|IR|Biceps|Jan 31
-Daniel Faalele|G|Questionable|Ankle|Jan 2
 LeQuint Allen Jr.|RB|Questionable|Shoulder|Jan 2
 Travis Hunter|WR|Questionable|Thumb|Jan 2
-Brian Thomas Jr.|WR|Questionable|Hamstring|Jan 2
 Jessie Bates III|S|Questionable|Concussion|Jan 2
+Brian Thomas Jr.|WR|Questionable|Hamstring|Jan 2
+Chris Rodriguez Jr.|RB|Questionable|Neck|Jan 2
 Josh Cameron|WR|Questionable|Neck|Jan 2
+Ventrell Miller|LB|Questionable|Knee|Jan 2
+Wyatt Milum|G|Questionable|Ankle|Jan 2
+Antonio Johnson|S|Questionable|Shoulder|Jan 2
+Dennis Gardeck|LB|IR|Biceps|Jan 31
+Daniel Faalele|G|Questionable|Ankle|Jan 2
 Zach Durfee|DE|IR|Oblique|Jan 2
-Cole Van Lanen|OT|IR|Ankle|Jan 23
 #KC
+L'Jarius Sneed|CB|Questionable|Knee|Jan 2
 Felix Anudike-Uzomah|DE|Questionable|Elbow|Jan 2
 Xavier Worthy|WR|Questionable|Shoulder|Jan 2
 Omarr Norman-Lott|DT|Questionable|Knee|Jan 2
 Jadon Canady|CB|Questionable|Shoulder|Jan 2
 Melvin Smith Jr.|CB|IR|Hand|Jan 16
 #LV
-Michael Mayer|TE|Questionable|Knee|Jan 3
+Tyler Linderbaum|C|IR|Biceps|Feb 15
+Tim Keenan III|DT|IR|Knee|Jan 3
+Michael Mayer|TE|IR|Knee|Feb 15
 Jeremy Chinn|S|Questionable|Back|Jan 3
 Maxx Crosby|DE|Questionable|Shoulder|Jan 3
-Tyler Linderbaum|C|Out|Biceps|Feb 15
 Ian Thomas|TE|Questionable|Concussion|Jan 3
 Mike Washington Jr.|RB|Questionable|Concussion|Jan 3
 Taron Johnson|CB|Questionable|Concussion|Jan 3
 #LAC
+Rashawn Slater|OT|IR|Ankle|Feb 15
+Tre' Harris|WR|Questionable|Back|Jan 2
+Deane Leonard|CB|IR|Groin|Jan 2
 Teair Tart|DT|IR|Hamstring|Feb 15
 RJ Mickens|S|Questionable|Shin|Jan 2
-Tre' Harris|WR|Questionable|Back|Jan 2
 Daiyan Henley|LB|Questionable|Knee|Jan 2
 Isaiah World|OT|Out|Knee - ACL|Jan 2
 #LAR
@@ -189,11 +194,11 @@ Anez Cooper|G|Questionable|Shoulder|Jan 3
 Geno Smith|QB|Questionable|Knee - MCL|Jan 3
 Tyler Baron|DE|Out|Knee|Jan 3
 #PHI
+Jeremiah Trotter Jr.|LB|IR|Knee - ACL|Feb 15
 Riq Woolen|CB|Questionable|Quadriceps|Jan 3
 Will Shipley|RB|Questionable|Oblique|Jan 3
 Jonathan Jones|CB|Questionable|Ankle|Jan 3
 Darius Cooper|WR|Questionable|Knee|Jan 3
-Jeremiah Trotter Jr.|LB|Out|Knee - ACL|Feb 15
 #PIT
 Mason Rudolph|QB|Out|Hamstring|Jan 16
 Pat Freiermuth|TE|Questionable|Knee|Jan 3
@@ -227,7 +232,6 @@ Jacob Parrish|CB|Questionable|Concussion|Jan 3
 David Walker|LB|Questionable|Neck|Jan 3
 Tristan Wirfs|OT|IR|Knee|Feb 15
 Kameron Johnson|WR|IR|Ankle|Feb 15
-Vita Vea|DT|IR|Knee|Feb 15
 #TEN
 David Martin-Robinson|TE|IR|Undisclosed|Feb 15
 Alontae Taylor|CB|IR|Concussion|Feb 15
@@ -240,8 +244,15 @@ Tommy Townsend|P|IR|Achilles|Jan 3
 Jackson Slater|G|IR|Foot|Feb 15
 Wan'Dale Robinson|WR|IR|Ankle|Feb 15
 #WAS
-Deatrich Wise Jr.|DE|IR|Shoulder|Feb 15
+Amik Robertson|CB|Questionable|Ankle|Jan 2
 Treylon Burks|WR|Questionable|Quadriceps|Jan 2
+Tim Settle|DT|Questionable|Knee|Jan 2
+Lucas Patrick|G|Questionable|Elbow|Jan 2
+Austin Keys|LB|Questionable|Neck|Jan 2
+K'Lavon Chaisson|LB|Questionable|Knee|Jan 2
+Brandon Coleman|G|Questionable|Knee|Jan 2
+Sam Cosmi|G|Questionable|Knee|Jan 2
+Stefon Diggs|WR|Questionable|Illness|Jan 2
+Deatrich Wise Jr.|DE|IR|Shoulder|Feb 15
 Quan Martin|S|Questionable|Groin|Jan 2
 Charles Omenihu|DE|Questionable|Calf|Jan 2
-Percy Butler|S|Questionable|Hamstring|Jan 2

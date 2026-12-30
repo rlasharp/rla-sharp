@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 02:34Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 03:00Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -51,7 +51,6 @@ Darius Garland|G|Out|ankle sprain|Dec 31
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Luka Doncic|G|Day-To-Day|quadriceps bruise|Dec 29
 Cameron Carr|G|Out|hip bruise|Dec 31
 #Memphis Grizzlies
 Kris Murray|F|Out|back soreness|Jan 3
@@ -81,6 +80,7 @@ Miles McBride|G|Out|groin|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Dec 29
 Mohamed Diawara|F|Out|calf strain|Jan 2
 #Oklahoma City Thunder
+Alex Caruso|G|Day-To-Day|undisclosed|Dec 29
 Jaylin Williams|F|Out|illness|Jan 6
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
@@ -96,7 +96,6 @@ Noah Penda|F|Out|hamstring strain|Jan 12
 Izaiyah Nelson|F|Out|ankle surgery|Jan 1
 #Philadelphia 76ers
 Jaylen Brown|G|Out|hamstring|Dec 30
-Joel Embiid|C|Day-To-Day|ankle sprain|Dec 29
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Dillon Brooks|F|Out|knee strain|Jan 2
