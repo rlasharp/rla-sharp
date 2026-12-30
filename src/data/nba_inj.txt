@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 06:16Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 12:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -41,7 +41,7 @@ Stephen Curry|G|Out|knee bruise|Jan 2
 Anthony Davis|F|Out|not injury related|Jan 2
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
-Tari Eason|F|Out|thigh|Dec 30
+Tari Eason|F|Day-To-Day|thigh|Dec 30
 #Indiana Pacers
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
@@ -51,7 +51,7 @@ Darius Garland|G|Out|ankle sprain|Dec 31
 Bradley Beal|G|Out|knee inflammation|Dec 31
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
-Cameron Carr|G|Out|hip bruise|Dec 31
+Cameron Carr|G|Day-To-Day|hip bruise|Dec 31
 #Memphis Grizzlies
 Kris Murray|F|Out|back soreness|Jan 3
 Quinten Post|C|Out|ankle sprain|Jan 5
