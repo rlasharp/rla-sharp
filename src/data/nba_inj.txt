@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 01:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 01:19Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -128,7 +128,7 @@ Scottie Barnes|F|Out|knee|Jan 5
 Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
-Jaxson Hayes|C|Day-To-Day|knee tendinitis|Jan 1
+Jaxson Hayes|C|Out|knee tendinitis|Jan 1
 Jusuf Nurkic|C|Out|foot|Jan 1
 Josh Green|G|Out|ankle sprain|Jan 4
 Darryn Peterson|G|Out|groin strain|Jan 4
