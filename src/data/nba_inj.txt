@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-30 23:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 00:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -15,7 +15,7 @@ Coby White|G|Out|groin strain|Jan 7
 #Chicago Bulls
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
-Jaylon Tyson|G|Out|ankle|Jan 2
+Jaylon Tyson|G|Out|ankle|Jan 7
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
 Dereck Lively II|C|Out|foot surgery|Jan 1
@@ -31,12 +31,11 @@ Trevon Brazile|F|Out|thumb sprain|Jan 5
 Spencer Jones|F|Out|thumb sprain|Jan 5
 #Detroit Pistons
 Ugonna Onyenso|C|Day-To-Day|knee|Dec 31
-Tolu Smith|F|Day-To-Day|knee sprain|Dec 30
 John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
-Gary Payton II|G|Day-To-Day|knee|Dec 30
+Gary Payton II|G|Out|knee|Jan 2
 Will Richard|G|Day-To-Day|back|Dec 30
 De'Anthony Melton|G|Out|knee soreness|Jan 2
 Stephen Curry|G|Out|knee bruise|Jan 2
@@ -84,16 +83,15 @@ Anthony Edwards|G|Out|knee surgery|Jan 18
 Michael Porter Jr.|F|Out|illness|Dec 31
 Saddiq Bey|F|Out|illness|Dec 31
 #New York Knicks
+Mohamed Diawara|F|Out|calf strain|Jan 6
 Miles McBride|G|Out|groin|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Jan 1
-Mohamed Diawara|F|Out|calf strain|Jan 2
 #Oklahoma City Thunder
-Jaylin Williams|F|Out|illness|Jan 6
+Chet Holmgren|C|Out|knee|Jan 7
 Ajay Mitchell|G|Out|knee|Oct 1
 Jalen Williams|G|Out|leg fracture|Mar 2
 Thomas Sorber|C|Out|knee|Jan 31
 Cason Wallace|G|Out|shoulder surgery|Mar 2
-Chet Holmgren|C|Out|knee|Jan 2
 #Orlando Magic
 Franz Wagner|F|Out|ankle sprain|Jan 3
 Noah Penda|F|Out|hamstring strain|Jan 12
@@ -106,8 +104,8 @@ Joel Embiid|C|Out|ankle|Jan 1
 LeBron James|F|Out|back|Jan 1
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Dillon Brooks|F|Out|knee strain|Jan 2
-Koa Peat|F|Out|ankle|Jan 2
+Koa Peat|F|Out|ankle|Jan 7
+Dillon Brooks|F|Out|knee strain|Jan 8
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
 Chris Youngblood|G|Day-To-Day|ankle|Dec 31
@@ -119,10 +117,10 @@ Leaky Black|F|Out|foot soreness|Dec 31
 Keegan Murray|F|Out|ankle|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
+Jayden Quaintance|F|Out|knee surgery|Jan 7
+Keldon Johnson|F|Out|hamstring strain|Jan 6
 Maliq Brown|F|Day-To-Day|lower leg|Dec 31
-Jayden Quaintance|F|Out|knee surgery|Jan 3
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
-Keldon Johnson|F|Out|hamstring strain|Jan 3
 #Toronto Raptors
 Immanuel Quickley|G|Out|finger|Jan 1
 Scottie Barnes|F|Out|knee|Jan 5
