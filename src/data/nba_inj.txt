@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 04:13Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 05:14Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -61,7 +61,7 @@ Cameron Carr|G|Day-To-Day|hip bruise|Dec 31
 Kris Murray|F|Day-To-Day|back soreness|Jan 3
 Quinten Post|C|Out|ankle sprain|Jan 5
 Karim Lopez|F|Out|hamstring strain|Jan 5
-Lawson Lovering|C|Day-To-Day|toe sprain|Dec 30
+Lawson Lovering|C|Day-To-Day|toe sprain|Jan 2
 Ty Jerome|G|Out|hamstring strain|Jan 5
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
@@ -98,8 +98,9 @@ Paolo Banchero|F|Out|ankle sprain|Jan 5
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Izaiyah Nelson|F|Out|ankle surgery|Jan 5
 #Philadelphia 76ers
-Joel Embiid|C|Out|ankle|Jan 1
-LeBron James|F|Out|back|Jan 1
+VJ Edgecombe|G|Day-To-Day|head|Jan 1
+LeBron James|F|Day-To-Day|back|Jan 1
+Joel Embiid|C|Day-To-Day|ankle|Jan 1
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Koa Peat|F|Out|ankle|Jan 7
@@ -131,8 +132,8 @@ Jusuf Nurkic|C|Out|foot|Jan 1
 Josh Green|G|Out|ankle sprain|Jan 4
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
+Will Riley|G|Day-To-Day|head|Jan 1
 Draymond Green|PF|Out|not injury related|Jan 5
-Will Riley|G|Out|head|Jan 1
 Kyshawn George|F|Out|groin soreness|Jan 1
 Felix Okpara|F|Day-To-Day|foot|Dec 30
 Kristaps Porzingis|C|Out|illness|Jan 15
