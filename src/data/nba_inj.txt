@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 01:19Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 01:49Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -35,14 +35,13 @@ John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
-Gary Payton II|G|Out|knee|Jan 2
-Will Richard|G|Day-To-Day|back|Dec 30
-De'Anthony Melton|G|Out|knee soreness|Jan 2
 Stephen Curry|G|Out|knee bruise|Jan 2
+Gary Payton II|G|Out|knee|Jan 2
+De'Anthony Melton|G|Out|knee soreness|Jan 2
 Anthony Davis|F|Out|not injury related|Jan 2
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
-Tari Eason|F|Day-To-Day|thigh|Dec 30
+Tari Eason|F|Out|thigh|Jan 1
 Fred VanVleet|G|Out|knee|Jan 1
 Alperen Sengun|C|Day-To-Day|hand|Dec 30
 Kevin Durant|F|Out|rest|Jan 1
@@ -83,8 +82,8 @@ Anthony Edwards|G|Out|knee surgery|Jan 18
 Michael Porter Jr.|F|Out|illness|Dec 31
 Saddiq Bey|F|Out|illness|Dec 31
 #New York Knicks
+Miles McBride|G|Out|groin|Jan 9
 Mohamed Diawara|F|Out|calf strain|Jan 6
-Miles McBride|G|Out|groin|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Jan 1
 #Oklahoma City Thunder
 Chet Holmgren|C|Out|knee|Jan 7
@@ -112,10 +111,10 @@ Chris Youngblood|G|Day-To-Day|ankle|Dec 31
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
+Leaky Black|F|Out|foot soreness|Jan 8
 Gabe Vincent|G|Out|knee|Jan 15
 De'Andre Hunter|F|Day-To-Day|hip soreness|Dec 31
 Keegan Murray|F|Out|ankle|Dec 31
-Leaky Black|F|Out|foot soreness|Dec 31
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Jayden Quaintance|F|Out|knee surgery|Jan 7
