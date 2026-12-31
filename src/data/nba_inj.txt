@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 02:21Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 03:13Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -43,7 +43,6 @@ Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
 Tari Eason|F|Out|thigh|Jan 1
 Fred VanVleet|G|Out|knee|Jan 1
-Alperen Sengun|C|Day-To-Day|hand|Dec 30
 Kevin Durant|F|Out|rest|Jan 1
 Julian Phillips|F|Day-To-Day|hamstring strain|Jan 2
 #Indiana Pacers
