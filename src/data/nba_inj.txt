@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 13:00Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 17:46Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -10,16 +10,18 @@ Devin Carter|G|Day-To-Day|wrist sprain|Jan 1
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
+Grant Williams|F|Out|personal|Jan 2
 Kon Knueppel|G|Out|hamstring strain|Jan 7
 Coby White|G|Out|groin strain|Jan 7
 #Chicago Bulls
+Tobe Awaka|F|Day-To-Day|shoulder sprain|Jan 1
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
 Jaylon Tyson|G|Out|ankle|Jan 7
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
+Cooper Flagg|F|Day-To-Day|arm strain|Jan 1
 Dereck Lively II|C|Out|foot surgery|Jan 1
-Cooper Flagg|F|Day-To-Day|arm not specified|Jan 1
 Tobi Lawal|F|Out|ankle pinched nerve|Jan 1
 P.J. Washington|F|Out|finger sprain|Jan 4
 Kyrie Irving|G|Out|knee not specified|Jan 1
@@ -47,6 +49,7 @@ Tari Eason|F|Day-To-Day|thigh|Jan 1
 Kevin Durant|F|Day-To-Day|rest|Jan 1
 Julian Phillips|F|Day-To-Day|hamstring strain|Jan 2
 #Indiana Pacers
+T.J. McConnell|G|Day-To-Day|hamstring|Dec 31
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Quenton Jackson|G|Out|foot fracture|Mar 2
 Ben Sheppard|G|Out|knee|Jan 4
@@ -57,6 +60,7 @@ Darius Garland|G|Out|ankle sprain|Dec 31
 Bradley Beal|G|Out|knee inflammation|Jan 5
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
+Chris Manon|G|Day-To-Day|knee|Jan 3
 Cameron Carr|G|Day-To-Day|hip bruise|Dec 31
 #Memphis Grizzlies
 Kris Murray|F|Day-To-Day|back soreness|Jan 3
@@ -128,6 +132,8 @@ Scottie Barnes|F|Out|knee|Jan 5
 Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
+Chucky Hepburn|G|Day-To-Day|undisclosed|Jan 2
+Harrison Ingram|F|Day-To-Day|undisclosed|Jan 2
 Jaxson Hayes|C|Day-To-Day|knee tendinitis|Jan 1
 Jusuf Nurkic|C|Out|foot|Jan 1
 Josh Green|G|Out|ankle sprain|Jan 4
@@ -136,7 +142,6 @@ Darryn Peterson|G|Out|groin strain|Jan 4
 Will Riley|G|Day-To-Day|head|Jan 1
 Draymond Green|PF|Out|not injury related|Jan 5
 Kyshawn George|F|Out|groin soreness|Jan 1
-Felix Okpara|F|Day-To-Day|foot|Dec 30
 Kristaps Porzingis|C|Out|illness|Jan 15
 Moses Moody|G|Out|knee surgery|Jan 15
 Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
