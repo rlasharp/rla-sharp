@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-31 01:19Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2026-12-31 06:01Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Andrew Wingard|S|Questionable|Back|Jan 3
@@ -17,9 +17,9 @@ DeMarcco Hellams|S|Questionable|Foot|Jan 3
 Zach Harrison|DE|Questionable|Knee|Jan 3
 Corey Levin|G|Questionable|Ankle|Jan 3
 Gervon Dexter Sr.|DT|Questionable|Knee|Jan 3
-Drake London|WR|Questionable|Concussion|Jan 3
 Kyle Pitts Sr.|TE|Questionable|Foot|Jan 3
 Michael Penix Jr.|QB|IR|Shoulder - AC Joint|Jan 10
+Drake London|WR|Questionable|Concussion|Jan 3
 Billy Bowman Jr.|CB|IR|Hamstring|Feb 15
 #BAL
 Chidobe Awuzie|CB|Out|Neck|Jan 10
@@ -95,8 +95,8 @@ Otito Ogbonnia|DT|Questionable|Ankle|Jan 3
 Luke Schoonmaker|TE|Out|Ankle|Feb 15
 Malik Hooker|S|Questionable|Back|Jan 3
 Camden Brown|WR|IR|Collarbone|Feb 15
-DaRon Bland|CB|IR|Ankle|Feb 15
 #DEN
+Sai'vion Jones|DE|IR|Hamstring|Jan 3
 Nick Gargiulo|G|Out|Knee - ACL|Jan 3
 Frank Crum|OT|IR|Knee|Jan 3
 Jonathon Cooper|LB|Questionable|Ankle|Jan 3
@@ -146,7 +146,6 @@ Wyatt Milum|G|Questionable|Ankle|Jan 2
 Antonio Johnson|S|Questionable|Shoulder|Jan 2
 Dennis Gardeck|LB|IR|Biceps|Jan 31
 Daniel Faalele|G|Questionable|Ankle|Jan 2
-Zach Durfee|DE|IR|Oblique|Jan 2
 #KC
 Xavier Worthy|WR|Questionable|Shoulder|Jan 2
 Tyquan Thornton|WR|IR|Ankle|Jan 16
@@ -222,6 +221,7 @@ Tyler Shough|QB|IR|Shoulder - AC Joint|Feb 15
 Anfernee Jennings|LB|Questionable|Hamstring|Jan 3
 Martin Emerson Jr.|CB|IR|Shin|Feb 15
 #NYG
+Greg Newsome II|CB|IR|Ankle|Jan 3
 Deonte Banks|CB|Questionable|Concussion|Jan 3
 Dawuane Smoot|LB|Questionable|Hip|Jan 3
 Francis Mauigoa|OT|Questionable|Knee|Jan 3
@@ -233,7 +233,6 @@ Josh Myers|C|Questionable|Knee|Jan 3
 Geno Smith|QB|Questionable|Knee - MCL|Jan 3
 Dylan Parham|G|Questionable|Knee|Jan 3
 Jordan Meredith|C|IR|Knee|Feb 15
-Tyler Baron|DE|Out|Knee|Jan 3
 #PHI
 Jalen Carter|DT|Questionable|Neck|Jan 3
 Jihaad Campbell|LB|Questionable|Neck|Jan 3
@@ -259,11 +258,7 @@ Nick Herbig|LB|Questionable|Ribs|Jan 3
 Mason Rudolph|QB|Out|Hamstring|Jan 16
 Jamel Dean|CB|Questionable|Quadriceps|Jan 3
 Sean Murphy-Bunting|CB|IR|Quadriceps|Jan 23
-Donte Kent|CB|Out|Knee - ACL|Jan 3
-Mason McCormick|G|IR|Ankle|Jan 3
-Keeanu Benton|DT|IR|Lower Leg|Jan 23
 #SF
-De'Zhaun Stribling|WR|IR|Ankle|Jan 3
 Upton Stout|CB|Questionable|Shoulder|Jan 3
 Dominick Puni|G|Questionable|Knee|Jan 3
 Ji'Ayir Brown|S|Questionable|Groin|Jan 3
@@ -273,6 +268,7 @@ Romello Height|DE|IR|Knee - MCL|Jan 31
 Sam Okuayinonu|DT|IR|Foot|Jan 16
 Mike Evans|WR|Questionable|Achilles|Jan 3
 Deebo Samuel Sr.|WR|Questionable|Shoulder|Jan 3
+De'Zhaun Stribling|WR|IR|Ankle|Jan 3
 Mykel Williams|DE|Questionable|Concussion|Jan 3
 Deommodore Lenoir|CB|Questionable|Knee - MCL|Jan 3
 #SEA
@@ -286,7 +282,6 @@ Zach Charbonnet|RB|Questionable|Concussion|Jan 3
 Chris Stoll|LS|IR|Neck|Jan 3
 Josh Jobe|CB|Questionable|Knee - MCL|Jan 3
 Irv Charles|WR|Questionable|Ribs|Jan 3
-Julian Neal|CB|IR|Hamstring|Jan 3
 #TB
 Jacob Parrish|CB|Questionable|Concussion|Jan 3
 Al-Quadin Muhammad|LB|Questionable|Illness|Jan 3
@@ -294,8 +289,8 @@ Bucky Irving|RB|Out|Personal|Feb 15
 Antoine Winfield Jr.|S|IR|Ankle|Feb 15
 Josiah Trotter|LB|IR|Knee - ACL|Feb 15
 Kenny Gainwell|RB|IR|Shoulder|Feb 15
-Tristan Wirfs|OT|IR|Knee|Feb 15
 #TEN
+Kevin Winston Jr.|S|Questionable|Hamstring|Jan 3
 Alontae Taylor|CB|IR|Knee|Feb 15
 Solomon Thomas|DT|Questionable|Knee|Jan 3
 David Martin-Robinson|TE|IR|Thumb|Feb 15
@@ -303,10 +298,6 @@ Carnell Tate|WR|Questionable|Ankle|Jan 3
 Truman Jones|DE|Questionable|Hamstring|Jan 3
 John Franklin-Myers|DE|Questionable|Concussion|Jan 3
 Cor'Dale Flott|CB|Questionable|Concussion|Jan 3
-James Williams Sr.|LB|IR|Hamstring|Jan 3
-Tommy Townsend|P|IR|Achilles|Jan 3
-Jackson Slater|G|IR|Foot|Feb 15
-Wan'Dale Robinson|WR|IR|Ankle|Feb 15
 #WAS
 Quan Martin|S|Questionable|Groin|Jan 2
 Amik Robertson|CB|Questionable|Ankle|Jan 2

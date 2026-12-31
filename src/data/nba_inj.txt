@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 05:14Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2026-12-31 06:01Z
 #Atlanta Hawks
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
 Aaron Wiggins|G|Out|achilles tendinitis|Jan 7
@@ -35,15 +35,16 @@ John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
-Stephen Curry|G|Out|knee bruise|Jan 2
-Gary Payton II|G|Out|knee|Jan 2
+Gary Payton II|G|Day-To-Day|knee|Jan 2
+Anthony Davis|F|Day-To-Day|not injury related|Jan 2
+Stephen Curry|G|Day-To-Day|knee bruise|Jan 2
+Brandin Podziemski|G|Day-To-Day|hip|Jan 2
 De'Anthony Melton|G|Out|knee soreness|Jan 2
-Anthony Davis|F|Out|not injury related|Jan 2
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
-Tari Eason|F|Out|thigh|Jan 1
-Fred VanVleet|G|Out|knee|Jan 1
-Kevin Durant|F|Out|rest|Jan 1
+Fred VanVleet|G|Day-To-Day|knee|Jan 1
+Tari Eason|F|Day-To-Day|thigh|Jan 1
+Kevin Durant|F|Day-To-Day|rest|Jan 1
 Julian Phillips|F|Day-To-Day|hamstring strain|Jan 2
 #Indiana Pacers
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
@@ -98,7 +99,7 @@ Paolo Banchero|F|Out|ankle sprain|Jan 5
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Izaiyah Nelson|F|Out|ankle surgery|Jan 5
 #Philadelphia 76ers
-VJ Edgecombe|G|Day-To-Day|head|Jan 1
+VJ Edgecombe|G|Day-To-Day|back|Jan 1
 LeBron James|F|Day-To-Day|back|Jan 1
 Joel Embiid|C|Day-To-Day|ankle|Jan 1
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
@@ -127,7 +128,7 @@ Scottie Barnes|F|Out|knee|Jan 5
 Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
-Jaxson Hayes|C|Out|knee tendinitis|Jan 1
+Jaxson Hayes|C|Day-To-Day|knee tendinitis|Jan 1
 Jusuf Nurkic|C|Out|foot|Jan 1
 Josh Green|G|Out|ankle sprain|Jan 4
 Darryn Peterson|G|Out|groin strain|Jan 4
