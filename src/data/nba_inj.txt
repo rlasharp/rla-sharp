@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 18:00Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 21:42Z
 #Atlanta Hawks
 Jock Landale|C|Day-To-Day|knee inflammation|Jan 2
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -7,9 +7,9 @@ Jalen Johnson|F|Out|ankle sprain|Jan 7
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Mitchell Robinson|C|Day-To-Day|rest|Jan 1
-Devin Carter|G|Day-To-Day|wrist sprain|Jan 1
-Jayson Tatum|F|Day-To-Day|rest|Jan 1
+Devin Carter|G|Out|wrist sprain|Jan 2
+Mitchell Robinson|C|Out|rest|Jan 2
+Jayson Tatum|F|Out|rest|Jan 2
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -17,6 +17,7 @@ Grant Williams|F|Day-To-Day|personal|Jan 2
 Kon Knueppel|G|Out|hamstring strain|Jan 7
 Coby White|G|Out|groin strain|Jan 7
 #Chicago Bulls
+Josh Giddey|G|Day-To-Day|back|Jan 2
 Tobe Awaka|F|Day-To-Day|shoulder sprain|Jan 1
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
@@ -57,25 +58,26 @@ Quenton Jackson|G|Out|foot fracture|Mar 22
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Ben Sheppard|G|Out|knee|Jan 4
 #LA Clippers
-Baba Miller|F|Day-To-Day|foot|Jan 1
+Baba Miller|F|Out|foot|Jan 3
+Darius Garland|G|Out|ankle|Jan 3
 Bradley Beal|G|Out|knee inflammation|Jan 5
 Jordan Miller|G|Out|shoulder surgery|Mar 2
 #Los Angeles Lakers
 Walker Kessler|C|Out|illness|Jan 2
 Chris Manon|G|Day-To-Day|knee|Jan 3
 #Memphis Grizzlies
+Karim Lopez|F|Out|hamstring strain|Jul 1
 Kris Murray|F|Day-To-Day|back soreness|Jan 3
 Quinten Post|C|Out|ankle sprain|Jan 5
-Karim Lopez|F|Out|hamstring strain|Jan 5
 Lawson Lovering|C|Day-To-Day|toe sprain|Jan 2
 Ty Jerome|G|Out|hamstring strain|Jan 5
 GG Jackson|F|Out|foot surgery|Jan 18
-Richie Saunders|G|Out|knee surgery|Jan 18
+Richie Saunders|G|Out|knee surgery|Jan 2
 #Miami Heat
 Tim Hardaway Jr.|G|Day-To-Day|illness|Jan 2
 #Milwaukee Bucks
 Ryan Rollins|G|Day-To-Day|back|Jan 1
-Kyle Kuzma|F|Out|abdomen soreness|Jan 1
+Kyle Kuzma|F|Out|abdomen soreness|Jan 3
 Jaime Jaquez Jr.|F|Out|ankle inflammation|Jan 5
 Myles Turner|C|Out|knee sprain|Jan 12
 #Minnesota Timberwolves
@@ -149,11 +151,10 @@ Chucky Hepburn|G|Day-To-Day|undisclosed|Jan 2
 Harrison Ingram|F|Day-To-Day|undisclosed|Jan 2
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
+Will Riley|G|Out|head|Jan 3
 Draymond Green|PF|Out|not injury related|Jan 5
 Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
 Kristaps Porzingis|C|Out|illness|Jan 15
-Will Riley|G|Day-To-Day|head|Jan 1
-Alex Sarr|C|Day-To-Day|thumb sprain|Jan 1
 Kyshawn George|F|Out|groin soreness|Jan 3
 Moses Moody|G|Out|knee surgery|Jan 15
 Justin Champagnie|F|Out|foot not specified|Feb 25
