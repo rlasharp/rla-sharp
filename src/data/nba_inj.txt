@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 07:36Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 13:33Z
 #Atlanta Hawks
 Jock Landale|C|Day-To-Day|knee inflammation|Jan 2
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
