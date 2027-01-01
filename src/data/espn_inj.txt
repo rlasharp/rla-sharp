@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2027-01-01 06:32Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2027-01-01 07:36Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Kedon Slovis|QB|Questionable|Chest|Jan 3

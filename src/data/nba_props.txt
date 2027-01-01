@@ -1,194 +1,481 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2027-01-01
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2027-01-01T02:14:35+00:00 + covers.com/FanDuel pulls.
-Alperen Sengun|3pm|0.5|-110|-120|Fanatics
-Alperen Sengun|ast|6.5|-122|-108|FanDuel
-Alperen Sengun|pa|29.5|-114|-114|FanDuel
-Alperen Sengun|pra|38.5|-118|-112|FanDuel
-Alperen Sengun|pr|31.5|-118|-112|FanDuel
-Alperen Sengun|pts|22.5|-114|-114|FanDuel
-Alperen Sengun|ra|15.5|-125|-106|FanDuel
-Alperen Sengun|reb|8.5|-140|106|FanDuel
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2027-01-01T06:39:53+00:00 + covers.com/FanDuel pulls.
+AJ Dybantsa|3pm|1.5|168|-225|DraftKings|175|Fanatics||
+AJ Dybantsa|ast|2.5|-194|144|FanDuel
+AJ Dybantsa|pa|21.5|-112|-118|FanDuel
+AJ Dybantsa|pra|28.5|-112|-118|FanDuel
+AJ Dybantsa|pr|24.5|-128|-104|FanDuel
+AJ Dybantsa|pts|18.5|-111|-114|DraftKings|-104|FanDuel||
+AJ Dybantsa|ra|9.5|-136|102|FanDuel
+AJ Dybantsa|reb|6.5|-122|-108|FanDuel|-110|Fanatics||
+Aaron Gordon|pts|12.5|-105|-125|Fanatics
+Aaron Gordon|reb|5.5|105|-140|Fanatics
+Alex Sarr|3pm|1.5|116|-154|FanDuel|120|Fanatics||
+Alex Sarr|ast|1.5|100|-132|FanDuel
+Alex Sarr|pa|14.5|-122|-108|FanDuel
+Alex Sarr|pra|22.5|-102|-130|FanDuel
+Alex Sarr|pr|20.5|-114|-114|FanDuel
+Alex Sarr|pts|13.5|-102|-130|FanDuel|||-125|Fanatics
+Alex Sarr|ra|8.5|-132|100|FanDuel
+Alex Sarr|reb|7.5|108|-144|FanDuel|110|Fanatics||
+Alperen Sengun|3pm|0.5|-105|-125|Fanatics
+Alperen Sengun|ast|6.5|-120|-110|Fanatics
+Alperen Sengun|pa|29.5|-107|-123|DraftKings|||-118|FanDuel
+Alperen Sengun|pra|38.5|-119|-111|DraftKings|-114|FanDuel||
+Alperen Sengun|pr|31.5|-119|-111|DraftKings|||-108|FanDuel
+Alperen Sengun|pts|22.5|-110|-120|Fanatics
+Alperen Sengun|ra|16.5|100|-132|DraftKings
+Alperen Sengun|reb|8.5|-140|105|Fanatics
 Amen Thompson|3pm|0.5|155|-220|Fanatics
-Amen Thompson|ast|3.5|-128|-104|FanDuel|||100|Fanatics
-Amen Thompson|pa|19.5|-112|-118|FanDuel
-Amen Thompson|pra|26.5|-118|-112|FanDuel
-Amen Thompson|pr|22.5|-120|-110|FanDuel
-Amen Thompson|pts|15.5|-114|-114|FanDuel
-Amen Thompson|ra|10.5|-130|-102|FanDuel
-Amen Thompson|reb|6.5|-154|116|FanDuel|-140|Fanatics||
-Brice Sensabaugh|3pm|2.5|134|-180|FanDuel|||-165|Fanatics
-Brice Sensabaugh|ast|2.5|122|-162|FanDuel
-Brice Sensabaugh|pa|15.5|-112|-118|FanDuel
-Brice Sensabaugh|pra|19.5|-118|-112|FanDuel
-Brice Sensabaugh|pr|17.5|-104|-128|FanDuel
-Brice Sensabaugh|pts|12.5|-130|-102|FanDuel|-125|Fanatics||
-Brice Sensabaugh|ra|6.5|-102|-130|FanDuel
-Brice Sensabaugh|reb|3.5|-166|124|FanDuel
+Amen Thompson|ast|3.5|-118|-111|DraftKings|||-105|Fanatics
+Amen Thompson|pa|19.5|-110|-120|DraftKings|||-114|FanDuel
+Amen Thompson|pra|26.5|-120|-109|DraftKings|-118|FanDuel||
+Amen Thompson|pr|22.5|-128|-103|DraftKings|-122|FanDuel||
+Amen Thompson|pts|15.5|-116|-110|DraftKings|-110|Fanatics||
+Amen Thompson|ra|10.5|-133|101|DraftKings|-130|FanDuel||
+Amen Thompson|reb|7.5|106|-139|DraftKings
+Anfernee Simons|3pm|1.5|-140|106|FanDuel|-135|Fanatics||
+Anfernee Simons|pts|7.5|-114|-114|FanDuel|100|Fanatics||
+Anthony Black|3pm|1.5|130|-174|FanDuel|140|Fanatics|-157|BetRivers
+Anthony Black|ast|4.5|114|-152|FanDuel|||-140|Fanatics
+Anthony Black|pa|16.5|-132|100|FanDuel|-121|Unibet||
+Anthony Black|pra|21.5|-106|-125|FanDuel
+Anthony Black|pr|16.5|-122|-108|FanDuel|-121|Unibet||
+Anthony Black|pts|12.5|-114|-114|FanDuel|-109|BetRivers||
+Anthony Black|ra|8.5|-102|-130|FanDuel|||-121|Unibet
+Anthony Black|reb|4.5|136|-182|FanDuel|||-152|BetRivers
+Ausar Thompson|ast|5.5|130|-174|FanDuel
+Ausar Thompson|pa|16.5|100|-132|FanDuel
+Ausar Thompson|pra|23.5|-130|-102|FanDuel
+Ausar Thompson|pr|18.5|-122|-108|FanDuel
+Ausar Thompson|pts|10.5|-130|-102|FanDuel|-125|BetRivers|100|Fanatics
+Ausar Thompson|ra|12.5|-118|-112|FanDuel|||-105|Unibet
+Ausar Thompson|reb|7.5|-114|-114|FanDuel|-105|Fanatics|-108|BetRivers
+Bilal Coulibaly|3pm|0.5|-201|151|DraftKings|-185|Fanatics|162|FanDuel
+Bilal Coulibaly|pr|11.5|-130|-102|FanDuel
+Bilal Coulibaly|pts|7.5|-125|-102|DraftKings|-115|Fanatics||
+Bilal Coulibaly|reb|3.5|-158|118|FanDuel|-140|Fanatics||
+Brandon Ingram|3pm|1.5|160|-230|Fanatics
+Brandon Ingram|pts|16.5|-105|-125|Fanatics
+Brandon Ingram|reb|4.5|-150|110|Fanatics
+Brice Sensabaugh|3pm|2.5|139|-185|DraftKings|||-170|Fanatics
+Brice Sensabaugh|ast|2.5|115|-152|DraftKings|126|FanDuel||
+Brice Sensabaugh|pa|15.5|-109|-121|DraftKings|||-120|FanDuel
+Brice Sensabaugh|pra|19.5|-126|-104|DraftKings|-125|FanDuel||
+Brice Sensabaugh|pr|17.5|-114|-115|DraftKings|-112|FanDuel||
+Brice Sensabaugh|pts|12.5|-122|-104|DraftKings|||-102|FanDuel
+Brice Sensabaugh|ra|6.5|-133|101|DraftKings|-118|FanDuel||
+Brice Sensabaugh|reb|4.5|-108|-122|DraftKings|112|FanDuel||
+Brook Lopez|3pm|1.5|120|-165|Fanatics
+Brook Lopez|pts|10.5|-105|-125|Fanatics
+Brook Lopez|reb|4.5|-125|-105|Fanatics
+Bub Carrington|3pm|1.5|134|-180|FanDuel|140|Fanatics||
+Bub Carrington|ast|2.5|108|-144|FanDuel
+Bub Carrington|pa|8.5|-130|-102|FanDuel
+Bub Carrington|pra|11.5|-112|-118|FanDuel
+Bub Carrington|pr|8.5|-125|-106|FanDuel
+Bub Carrington|pts|6.5|102|-136|FanDuel
+Bub Carrington|ra|4.5|-136|102|FanDuel
+Bub Carrington|reb|2.5|114|-152|FanDuel
 Cam Thomas|3pm|1.5|102|-136|FanDuel
-Cam Thomas|ast|2.5|-166|124|FanDuel
-Cam Thomas|pa|16.5|-130|-102|FanDuel
-Cam Thomas|pra|19.5|-114|-114|FanDuel
-Cam Thomas|pr|16.5|-112|-118|FanDuel
+Cam Thomas|ast|2.5|-174|130|FanDuel
+Cam Thomas|pa|17.5|-102|-130|FanDuel
+Cam Thomas|pra|19.5|-120|-110|FanDuel
+Cam Thomas|pr|16.5|-114|-114|FanDuel
 Cam Thomas|pts|13.5|-125|-106|FanDuel
-Cam Thomas|ra|5.5|-114|-114|FanDuel
-Cam Thomas|reb|2.5|-102|-130|FanDuel
-Derrick White|3pm|2.5|-130|-102|FanDuel|-115|Fanatics||
-Derrick White|ast|6.5|118|-158|FanDuel
-Derrick White|pa|23.5|-130|-102|FanDuel
-Derrick White|pra|28.5|-108|-122|FanDuel
-Derrick White|pr|21.5|-125|-106|FanDuel
-Derrick White|pts|17.5|-120|-110|FanDuel|-110|Fanatics||
-Derrick White|ra|10.5|102|-136|FanDuel
-Derrick White|reb|4.5|134|-180|FanDuel
-Fred VanVleet|3pm|2.5|136|-182|FanDuel
-Fred VanVleet|ast|4.5|-112|-118|FanDuel|||-115|Fanatics
-Fred VanVleet|pa|15.5|-104|-128|FanDuel
-Fred VanVleet|pra|17.5|-118|-112|FanDuel
-Fred VanVleet|pr|12.5|-130|-102|FanDuel
-Fred VanVleet|pts|10.5|-114|-114|FanDuel
-Fred VanVleet|ra|6.5|-140|106|FanDuel
-Fred VanVleet|reb|2.5|118|-158|FanDuel
+Cam Thomas|ra|5.5|-112|-118|FanDuel
+Cam Thomas|reb|2.5|100|-132|FanDuel
+Collin Murray-Boyles|ast|2.5|-172|128|FanDuel
+Collin Murray-Boyles|pa|19.5|-104|-128|FanDuel
+Collin Murray-Boyles|pra|26.5|-118|-112|FanDuel
+Collin Murray-Boyles|pr|23.5|-112|-118|FanDuel
+Collin Murray-Boyles|pts|16.5|100|-132|FanDuel|||-125|Fanatics
+Collin Murray-Boyles|ra|10.5|-102|-130|FanDuel
+Collin Murray-Boyles|reb|7.5|106|-140|FanDuel|||-120|Fanatics
+Daniss Jenkins|3pm|1.5|-194|144|FanDuel|-180|BetRivers||
+Daniss Jenkins|ast|4.5|-102|-130|FanDuel|||-121|BetRivers
+Daniss Jenkins|pa|18.5|-112|-118|FanDuel
+Daniss Jenkins|pra|21.5|-114|-118|FanDuel|||-112|BetRivers
+Daniss Jenkins|pr|16.5|-132|100|FanDuel
+Daniss Jenkins|pts|13.5|-128|-104|FanDuel|-122|BetRivers||
+Daniss Jenkins|ra|7.5|-114|-114|FanDuel|||-108|Unibet
+Daniss Jenkins|reb|3.5|142|-192|FanDuel|||-175|BetRivers
+Darius Garland|3pm|1.5|-165|120|Fanatics
+Darius Garland|ast|5.5|-120|-110|Fanatics
+Darius Garland|pts|16.5|-125|-105|Fanatics
+Derrick White|3pm|2.5|-110|-120|DraftKings|||-102|FanDuel
+Derrick White|ast|5.5|-141|107|DraftKings|||115|Fanatics
+Derrick White|pa|22.5|-125|-106|DraftKings
+Derrick White|pra|27.5|-105|-125|DraftKings
+Derrick White|pr|21.5|-105|-126|DraftKings|||-102|FanDuel
+Derrick White|pts|16.5|-118|-108|DraftKings
+Derrick White|ra|10.5|106|-139|DraftKings|||-136|FanDuel
+Derrick White|reb|4.5|117|-154|DraftKings|132|FanDuel||
+Desmond Bane|3pm|3.5|146|-198|FanDuel|||-182|BetRivers
+Desmond Bane|ast|3.5|142|-192|FanDuel
+Desmond Bane|pa|21.5|-122|-108|FanDuel|-113|Unibet||
+Desmond Bane|pra|25.5|-112|-118|FanDuel|-103|BetRivers||
+Desmond Bane|pr|22.5|-106|-125|FanDuel|100|Unibet||
+Desmond Bane|pts|18.5|-118|-112|FanDuel|-109|BetRivers||
+Desmond Bane|ra|6.5|-110|-120|FanDuel|-108|Unibet||
+Desmond Bane|reb|3.5|104|-138|FanDuel|115|Fanatics||
+Devin Vassell|3pm|1.5|-144|110|DraftKings|-140|Fanatics|116|FanDuel
+Devin Vassell|ast|2.5|-130|-102|FanDuel
+Devin Vassell|pa|14.5|100|-132|FanDuel
+Devin Vassell|pra|18.5|-106|-125|FanDuel
+Devin Vassell|pr|15.5|-112|-118|FanDuel
+Devin Vassell|pts|11.5|-110|-116|DraftKings|-106|FanDuel|-110|Fanatics
+Devin Vassell|ra|6.5|-130|-102|FanDuel
+Devin Vassell|reb|3.5|-154|116|FanDuel
+Duncan Robinson|3pm|2.5|-158|118|FanDuel|-150|Fanatics||
+Duncan Robinson|ast|2.5|152|-205|FanDuel
+Duncan Robinson|pa|15.5|-102|-130|FanDuel|||-127|Unibet
+Duncan Robinson|pra|17.5|-114|-114|FanDuel
+Duncan Robinson|pr|15.5|-108|-122|FanDuel|||-120|Unibet
+Duncan Robinson|pts|13.5|102|-136|FanDuel|||-132|BetRivers
+Duncan Robinson|ra|4.5|-110|-120|FanDuel|-108|Unibet||
+Duncan Robinson|reb|2.5|116|-154|FanDuel|||-152|BetRivers
+Dylan Harper|3pm|1.5|130|-172|DraftKings|140|Fanatics|-166|FanDuel
+Dylan Harper|ast|6.5|124|-166|FanDuel
+Dylan Harper|pa|25.5|-118|-112|FanDuel
+Dylan Harper|pra|30.5|-125|-106|FanDuel
+Dylan Harper|pr|24.5|-120|-110|FanDuel
+Dylan Harper|pts|19.5|-123|-104|DraftKings|-114|FanDuel||
+Dylan Harper|ra|11.5|100|-132|FanDuel
+Dylan Harper|reb|5.5|120|-160|FanDuel
+Fred VanVleet|3pm|2.5|111|-146|DraftKings|136|FanDuel||
+Fred VanVleet|ast|4.5|-126|-105|DraftKings|-112|FanDuel||
+Fred VanVleet|pa|15.5|-117|-113|DraftKings|-102|FanDuel||
+Fred VanVleet|pra|18.5|-103|-127|DraftKings
+Fred VanVleet|pr|13.5|-105|-126|DraftKings
+Fred VanVleet|pts|10.5|-116|-110|DraftKings|-114|FanDuel||
+Fred VanVleet|ra|7.5|102|-134|DraftKings
+Fred VanVleet|reb|2.5|100|-131|DraftKings|124|FanDuel||
+Immanuel Quickley|3pm|2.5|-130|-102|FanDuel|-115|Fanatics||
+Immanuel Quickley|ast|7.5|116|-154|FanDuel
+Immanuel Quickley|pa|25.5|-110|-120|FanDuel
+Immanuel Quickley|pra|29.5|-106|-125|FanDuel
+Immanuel Quickley|pr|21.5|-120|-110|FanDuel
+Immanuel Quickley|pts|17.5|-130|-102|FanDuel
+Immanuel Quickley|ra|10.5|-132|100|FanDuel
+Immanuel Quickley|reb|3.5|-118|-114|FanDuel
+Isaiah Joe|3pm|2.5|-166|124|FanDuel|-155|Fanatics||
+Isaiah Joe|ast|2.5|-152|114|FanDuel
+Isaiah Joe|pa|18.5|-110|-120|FanDuel
+Isaiah Joe|pra|21.5|-106|-125|FanDuel|||-117|BetRivers
+Isaiah Joe|pr|18.5|-108|-122|FanDuel|||-118|Unibet
+Isaiah Joe|pts|15.5|-106|-125|FanDuel|-105|Fanatics|-122|BetRivers
+Isaiah Joe|ra|5.5|-128|-104|FanDuel|||110|Unibet
+Isaiah Joe|reb|2.5|-146|110|FanDuel|||123|BetRivers
+Ja'Kobe Walter|3pm|2.5|-102|-130|FanDuel|125|Fanatics||
+Ja'Kobe Walter|ast|1.5|-166|124|FanDuel
+Ja'Kobe Walter|pa|14.5|-114|-114|FanDuel
+Ja'Kobe Walter|pra|18.5|-118|-112|FanDuel
+Ja'Kobe Walter|pr|16.5|-118|-114|FanDuel
+Ja'Kobe Walter|pts|12.5|-114|-114|FanDuel
+Ja'Kobe Walter|ra|5.5|-152|114|FanDuel
+Ja'Kobe Walter|reb|3.5|-154|116|FanDuel
 Jabari Smith Jr.|3pm|1.5|-168|126|FanDuel
-Jabari Smith Jr.|pra|21.5|-110|-120|FanDuel
-Jabari Smith Jr.|pr|19.5|-118|-112|FanDuel
-Jabari Smith Jr.|pts|13.5|-118|-112|FanDuel
-Jabari Smith Jr.|reb|5.5|-140|106|FanDuel
-Jaren Jackson Jr.|3pm|0.5|-200|148|FanDuel|-185|Fanatics||
-Jaren Jackson Jr.|ast|1.5|-108|-122|FanDuel
-Jaren Jackson Jr.|pa|13.5|-132|100|FanDuel
-Jaren Jackson Jr.|pra|18.5|-112|-118|FanDuel
-Jaren Jackson Jr.|pr|16.5|-120|-110|FanDuel
-Jaren Jackson Jr.|pts|12.5|-108|-122|FanDuel
-Jaren Jackson Jr.|ra|5.5|-132|100|FanDuel
-Jaren Jackson Jr.|reb|4.5|114|-152|FanDuel|||105|Fanatics
-Jaylen Brown|3pm|1.5|-110|-120|Fanatics
-Jaylen Brown|pts|18.5|-110|-120|Fanatics
-Jaylen Brown|reb|4.5|-150|110|Fanatics
-Jayson Tatum|3pm|3.5|122|-162|FanDuel|130|Fanatics||
-Jayson Tatum|ast|6.5|-158|118|FanDuel|-150|Fanatics||
-Jayson Tatum|pa|34.5|-120|-110|FanDuel
-Jayson Tatum|pra|42.5|-118|-112|FanDuel
-Jayson Tatum|pr|35.5|-114|-114|FanDuel
-Jayson Tatum|pts|27.5|-112|-118|FanDuel
-Jayson Tatum|ra|14.5|-136|102|FanDuel
-Jayson Tatum|reb|7.5|-120|-110|FanDuel|100|Fanatics||
-Joel Embiid|pts|20.5|-105|-125|Fanatics
-Joel Embiid|reb|8.5|-105|-125|Fanatics
-Josh Okogie|3pm|1.5|152|-205|FanDuel
-Josh Okogie|pra|12.5|-106|-125|FanDuel
-Josh Okogie|pr|10.5|-114|-114|FanDuel
-Josh Okogie|pts|6.5|102|-136|FanDuel
-Josh Okogie|reb|4.5|114|-152|FanDuel
-Kel'el Ware|3pm|1.5|110|-150|Fanatics
+Jabari Smith Jr.|pra|21.5|-114|-114|FanDuel
+Jabari Smith Jr.|pr|19.5|-122|-108|FanDuel
+Jabari Smith Jr.|pts|13.5|-122|-108|FanDuel
+Jabari Smith Jr.|reb|5.5|-138|104|FanDuel
+Jakob Poeltl|ast|1.5|-144|108|FanDuel
+Jakob Poeltl|pa|14.5|100|-132|FanDuel
+Jakob Poeltl|pra|22.5|-112|-118|FanDuel
+Jakob Poeltl|pr|20.5|-118|-112|FanDuel
+Jakob Poeltl|pts|12.5|-102|-130|FanDuel|||-125|Fanatics
+Jakob Poeltl|ra|9.5|-138|104|FanDuel
+Jakob Poeltl|reb|7.5|-152|114|FanDuel|-140|Fanatics||
+Jalen Duren|ast|1.5|-118|-112|FanDuel|-114|BetRivers||
+Jalen Duren|pa|12.5|-130|-102|FanDuel
+Jalen Duren|pra|19.5|-128|-104|FanDuel
+Jalen Duren|pr|18.5|-108|-122|FanDuel
+Jalen Duren|pts|11.5|-102|-130|FanDuel|100|Fanatics|-117|BetRivers
+Jalen Duren|ra|8.5|-114|-114|FanDuel|||-108|Unibet
+Jalen Duren|reb|7.5|124|-166|FanDuel|||-148|Unibet
+Jalen Suggs|3pm|1.5|-198|146|FanDuel|-170|Fanatics||
+Jalen Suggs|ast|5.5|120|-160|FanDuel|||-155|Fanatics
+Jalen Suggs|pa|19.5|-106|-125|FanDuel|-105|Unibet||
+Jalen Suggs|pra|23.5|-130|-102|FanDuel
+Jalen Suggs|pr|18.5|-118|-112|FanDuel
+Jalen Suggs|pts|13.5|-125|-106|FanDuel|-120|Fanatics||
+Jalen Suggs|ra|9.5|-130|-102|FanDuel
+Jalen Suggs|reb|4.5|-114|-114|FanDuel|-110|Fanatics|102|BetRivers
+Jaren Jackson Jr.|3pm|0.5|-221|165|DraftKings|-205|Fanatics||
+Jaren Jackson Jr.|ast|1.5|-104|-127|DraftKings|||-122|FanDuel
+Jaren Jackson Jr.|pa|13.5|-113|-116|DraftKings|||-102|FanDuel
+Jaren Jackson Jr.|pra|18.5|-105|-125|DraftKings|||-118|FanDuel
+Jaren Jackson Jr.|pr|16.5|-111|-119|DraftKings|||-112|FanDuel
+Jaren Jackson Jr.|pts|11.5|-124|-102|DraftKings
+Jaren Jackson Jr.|ra|5.5|-148|112|DraftKings|-136|FanDuel||
+Jaren Jackson Jr.|reb|4.5|-105|-125|DraftKings|112|FanDuel||
+Jaylen Brown|3pm|1.5|118|-158|FanDuel|||-155|Fanatics
+Jaylen Brown|ast|3.5|-114|-114|FanDuel|||-105|Fanatics
+Jaylen Brown|pa|24.5|-112|-118|FanDuel
+Jaylen Brown|pra|30.5|-108|-122|FanDuel
+Jaylen Brown|pr|26.5|-114|-114|FanDuel
+Jaylen Brown|pts|20.5|-114|-114|FanDuel|-110|Fanatics||
+Jaylen Brown|ra|9.5|-102|-130|FanDuel
+Jaylen Brown|reb|5.5|-125|-106|FanDuel|-115|Fanatics||
+Jayson Tatum|3pm|3.5|109|-143|DraftKings|125|Fanatics||
+Jayson Tatum|ast|6.5|-152|115|DraftKings|-150|Fanatics|116|FanDuel
+Jayson Tatum|pa|34.5|-106|-125|DraftKings|||-114|FanDuel
+Jayson Tatum|pra|41.5|-116|-113|DraftKings
+Jayson Tatum|pr|34.5|-113|-117|DraftKings
+Jayson Tatum|pts|26.5|-120|-107|DraftKings|||-105|Fanatics
+Jayson Tatum|ra|14.5|-109|-120|DraftKings|||-104|FanDuel
+Jayson Tatum|reb|7.5|-102|-129|DraftKings|||-112|FanDuel
+Joel Embiid|ast|3.5|102|-136|FanDuel|||-135|Fanatics
+Joel Embiid|pa|25.5|-102|-130|FanDuel
+Joel Embiid|pra|33.5|-122|-108|FanDuel
+Joel Embiid|pr|30.5|-110|-120|FanDuel
+Joel Embiid|pts|21.5|-114|-114|FanDuel|-105|Fanatics||
+Joel Embiid|ra|12.5|102|-136|FanDuel
+Joel Embiid|reb|8.5|-114|-114|FanDuel|-110|Fanatics||
+Jordan Walsh|3pm|1.5|173|-232|DraftKings
+Jordan Walsh|pa|5.5|-119|-110|DraftKings
+Jordan Walsh|pra|9.5|-101|-130|DraftKings
+Jordan Walsh|pr|8.5|-103|-128|DraftKings
+Jordan Walsh|pts|4.5|-128|100|DraftKings|-120|Fanatics||
+Jordan Walsh|ra|4.5|108|-143|DraftKings
+Jordan Walsh|reb|3.5|104|-137|DraftKings|115|Fanatics||
+Josh Okogie|3pm|1.5|165|-221|DraftKings|||-205|FanDuel
+Josh Okogie|ast|1.5|-110|-119|DraftKings
+Josh Okogie|pa|7.5|-125|-105|DraftKings
+Josh Okogie|pra|12.5|-102|-128|DraftKings|100|FanDuel||
+Josh Okogie|pr|10.5|-115|-115|DraftKings|-108|FanDuel||
+Josh Okogie|pts|6.5|105|-134|DraftKings
+Josh Okogie|ra|5.5|-125|-105|DraftKings
+Josh Okogie|reb|4.5|115|-152|DraftKings|128|FanDuel||
+Julian Champagnie|3pm|2.5|110|-145|DraftKings|||-140|FanDuel
+Julian Champagnie|pr|15.5|-102|-130|FanDuel
+Julian Champagnie|pts|9.5|-114|-112|DraftKings|||-105|Fanatics
+Julian Champagnie|reb|5.5|102|-136|FanDuel
+Kel'el Ware|3pm|1.5|105|-140|Fanatics
 Kel'el Ware|pts|15.5|-120|-110|Fanatics
 Kel'el Ware|reb|9.5|-125|-105|Fanatics
-Kevin Durant|3pm|1.5|-118|-112|FanDuel|-110|Fanatics||
-Kevin Durant|ast|3.5|-112|-118|FanDuel|||-115|Fanatics
-Kevin Durant|pa|24.5|-128|-104|FanDuel
-Kevin Durant|pra|29.5|-114|-114|FanDuel
-Kevin Durant|pr|25.5|-122|-108|FanDuel
-Kevin Durant|pts|21.5|-104|-128|FanDuel
-Kevin Durant|ra|8.5|108|-144|FanDuel
-Kevin Durant|reb|4.5|-106|-125|FanDuel|100|Fanatics||
-Keyonte George|3pm|2.5|124|-166|FanDuel|130|Fanatics||
-Keyonte George|ast|8.5|116|-154|FanDuel
-Keyonte George|pa|26.5|-114|-114|FanDuel
-Keyonte George|pra|30.5|-112|-118|FanDuel
-Keyonte George|pr|21.5|-130|-102|FanDuel
-Keyonte George|pts|17.5|-132|100|FanDuel
-Keyonte George|ra|11.5|-136|102|FanDuel
-Keyonte George|reb|3.5|-125|-106|FanDuel
-Lauri Markkanen|3pm|3.5|110|-146|FanDuel|||-140|Fanatics
-Lauri Markkanen|ast|1.5|-114|-114|FanDuel
-Lauri Markkanen|pa|21.5|-110|-120|FanDuel
-Lauri Markkanen|pra|28.5|-112|-118|FanDuel
-Lauri Markkanen|pr|26.5|-118|-112|FanDuel
-Lauri Markkanen|pts|19.5|-118|-112|FanDuel|||-110|Fanatics
-Lauri Markkanen|ra|8.5|-104|-128|FanDuel
-Lauri Markkanen|reb|6.5|-128|-104|FanDuel|-125|Fanatics||
-LeBron James|3pm|1.5|-155|115|Fanatics
-LeBron James|ast|6.5|-135|100|Fanatics
-LeBron James|pts|16.5|-105|-125|Fanatics
-LeBron James|reb|6.5|110|-150|Fanatics
-Max Christie|3pm|2.5|-112|-118|FanDuel|-105|Fanatics||
+Kentavious Caldwell-Pope|pts|4.5|-102|-130|FanDuel
+Kevin Durant|3pm|1.5|-141|107|DraftKings|-118|FanDuel||
+Kevin Durant|ast|3.5|-125|-105|DraftKings|100|FanDuel||
+Kevin Durant|pa|24.5|-117|-112|DraftKings|-102|FanDuel||
+Kevin Durant|pra|29.5|-113|-116|DraftKings
+Kevin Durant|pr|25.5|-117|-112|DraftKings
+Kevin Durant|pts|20.5|-120|-106|DraftKings|-114|FanDuel|-105|Fanatics
+Kevin Durant|ra|8.5|-108|-122|DraftKings
+Kevin Durant|reb|4.5|-124|-106|DraftKings|106|FanDuel||
+Kevin Huerter|3pm|1.5|110|-146|FanDuel|120|Fanatics|-137|BetRivers
+Kevin Huerter|ast|3.5|140|-188|FanDuel
+Kevin Huerter|pa|12.5|100|-132|FanDuel
+Kevin Huerter|pra|15.5|-106|-125|FanDuel
+Kevin Huerter|pr|11.5|-132|100|FanDuel
+Kevin Huerter|pts|8.5|-130|-102|FanDuel|-125|Fanatics||
+Kevin Huerter|ra|5.5|-154|116|FanDuel
+Kevin Huerter|reb|2.5|-160|120|FanDuel
+Kevin Porter Jr.|3pm|0.5|-182|136|FanDuel
+Kevin Porter Jr.|ast|2.5|-178|132|FanDuel
+Kevin Porter Jr.|pa|14.5|-114|-114|FanDuel
+Kevin Porter Jr.|pra|17.5|-120|-110|FanDuel
+Kevin Porter Jr.|pr|14.5|-112|-118|FanDuel
+Kevin Porter Jr.|pts|11.5|-110|-120|FanDuel|||-115|Fanatics
+Kevin Porter Jr.|ra|5.5|-152|114|FanDuel
+Kevin Porter Jr.|reb|2.5|-154|116|FanDuel
+Keyonte George|3pm|2.5|125|-165|DraftKings|154|FanDuel||
+Keyonte George|ast|7.5|-137|104|DraftKings|-135|Fanatics||
+Keyonte George|pa|26.5|-109|-120|DraftKings
+Keyonte George|pra|30.5|-108|-122|DraftKings|-106|FanDuel||
+Keyonte George|pr|21.5|-124|-106|DraftKings|-120|FanDuel||
+Keyonte George|pts|17.5|-125|-102|DraftKings
+Keyonte George|ra|11.5|-126|-104|DraftKings|||-102|FanDuel
+Keyonte George|reb|3.5|-129|-102|DraftKings|-120|Fanatics||
+Lauri Markkanen|3pm|3.5|102|-134|DraftKings|||-120|FanDuel
+Lauri Markkanen|ast|1.5|-137|104|DraftKings|-114|FanDuel||
+Lauri Markkanen|pa|21.5|-110|-119|DraftKings|||-118|FanDuel
+Lauri Markkanen|pra|28.5|-118|-111|DraftKings|-110|FanDuel||
+Lauri Markkanen|pr|26.5|-121|-109|DraftKings|-118|FanDuel||
+Lauri Markkanen|pts|19.5|-111|-114|DraftKings|||-110|FanDuel
+Lauri Markkanen|ra|8.5|-129|-102|DraftKings|-102|FanDuel||
+Lauri Markkanen|reb|6.5|-146|111|DraftKings|-120|Fanatics||
+LeBron James|3pm|1.5|-112|-118|FanDuel|-110|Fanatics||
+LeBron James|ast|6.5|-102|-130|FanDuel|||-125|Fanatics
+LeBron James|pa|22.5|-120|-110|FanDuel
+LeBron James|pra|29.5|-108|-122|FanDuel
+LeBron James|pr|22.5|-114|-114|FanDuel
+LeBron James|pts|16.5|100|-132|FanDuel|||-125|Fanatics
+LeBron James|ra|12.5|-130|-102|FanDuel
+LeBron James|reb|6.5|100|-132|FanDuel|105|Fanatics||
+Max Christie|3pm|2.5|-105|-125|DraftKings|105|Fanatics|-114|FanDuel
 Max Christie|pra|17.5|-112|-118|FanDuel
-Max Christie|pr|15.5|-114|-114|FanDuel
-Max Christie|pts|12.5|104|-138|FanDuel
-Max Christie|reb|3.5|-104|-128|FanDuel|105|Fanatics||
-Morez Johnson Jr.|3pm|0.5|125|-170|Fanatics
-Morez Johnson Jr.|ast|2.5|-106|-125|FanDuel
-Morez Johnson Jr.|pa|15.5|-122|-108|FanDuel
-Morez Johnson Jr.|pra|23.5|-120|-110|FanDuel
-Morez Johnson Jr.|pr|20.5|-130|-102|FanDuel
-Morez Johnson Jr.|pts|12.5|-130|-102|FanDuel
-Morez Johnson Jr.|ra|10.5|-108|-122|FanDuel
-Morez Johnson Jr.|reb|7.5|-122|-108|FanDuel|-120|Fanatics||
-Naji Marshall|3pm|1.5|130|-174|FanDuel|140|Fanatics||
-Naji Marshall|ast|4.5|108|-144|FanDuel|||-135|Fanatics
-Naji Marshall|pa|20.5|-114|-114|FanDuel
-Naji Marshall|pra|24.5|-108|-122|FanDuel
-Naji Marshall|pr|19.5|-120|-110|FanDuel
-Naji Marshall|pts|15.5|-128|-104|FanDuel|-125|Fanatics||
-Naji Marshall|ra|7.5|-146|110|FanDuel
-Naji Marshall|reb|3.5|-122|-108|FanDuel|-115|Fanatics||
-Neemias Queta|ast|2.5|120|-160|FanDuel
-Neemias Queta|pa|14.5|-102|-130|FanDuel
-Neemias Queta|pra|23.5|-112|-118|FanDuel
-Neemias Queta|pr|21.5|-102|-130|FanDuel
-Neemias Queta|pts|11.5|-125|-106|FanDuel|||-105|Fanatics
-Neemias Queta|ra|11.5|-110|-120|FanDuel
-Neemias Queta|reb|8.5|-136|102|FanDuel|105|Fanatics||
-Paul George|3pm|3.5|100|-132|FanDuel|105|Fanatics||
-Paul George|ast|4.5|-118|-112|FanDuel|-115|Fanatics||
-Paul George|pa|27.5|-106|-125|FanDuel
-Paul George|pra|32.5|-114|-114|FanDuel
-Paul George|pr|27.5|-120|-110|FanDuel
-Paul George|pts|22.5|-110|-120|FanDuel
-Paul George|ra|9.5|-136|102|FanDuel
-Paul George|reb|5.5|114|-152|FanDuel|120|Fanatics||
-Payton Pritchard|3pm|2.5|-172|128|FanDuel|-170|Fanatics||
-Payton Pritchard|ast|5.5|-104|-128|FanDuel|100|Fanatics||
-Payton Pritchard|pa|24.5|-110|-120|FanDuel
-Payton Pritchard|pra|27.5|-122|-108|FanDuel
-Payton Pritchard|pr|22.5|-104|-128|FanDuel
-Payton Pritchard|pts|18.5|-114|-114|FanDuel
-Payton Pritchard|ra|8.5|-138|104|FanDuel
-Payton Pritchard|reb|3.5|102|-136|FanDuel|110|Fanatics||
-Santi Aldama|3pm|1.5|-160|120|FanDuel|-155|Fanatics||
-Santi Aldama|ast|3.5|118|-158|FanDuel|120|Fanatics||
-Santi Aldama|pa|18.5|-112|-118|FanDuel
-Santi Aldama|pra|25.5|-104|-128|FanDuel
-Santi Aldama|pr|21.5|-118|-112|FanDuel
-Santi Aldama|pts|15.5|100|-132|FanDuel
-Santi Aldama|ra|9.5|-125|-106|FanDuel
-Santi Aldama|reb|6.5|-102|-130|FanDuel|105|Fanatics||
-Svi Mykhailiuk|3pm|2.5|152|-205|FanDuel
-Svi Mykhailiuk|ast|2.5|114|-152|FanDuel
-Svi Mykhailiuk|pa|11.5|-112|-118|FanDuel
-Svi Mykhailiuk|pra|14.5|-112|-118|FanDuel
-Svi Mykhailiuk|pr|11.5|-130|-102|FanDuel
-Svi Mykhailiuk|pts|8.5|-130|-102|FanDuel
-Svi Mykhailiuk|ra|5.5|108|-144|FanDuel
-Svi Mykhailiuk|reb|2.5|-154|116|FanDuel
-Tari Eason|3pm|1.5|182|-250|FanDuel
-Tari Eason|pra|15.5|-118|-112|FanDuel
-Tari Eason|pr|13.5|-130|-102|FanDuel
-Tari Eason|pts|8.5|-120|-110|FanDuel|-110|Fanatics||
-Tari Eason|reb|5.5|116|-158|FanDuel
-Tyler Herro|3pm|2.5|-120|-110|Fanatics
-Tyler Herro|ast|4.5|-140|105|Fanatics
-Tyler Herro|pts|20.5|-110|-120|Fanatics
-Tyrese Maxey|3pm|2.5|-115|-115|Fanatics
-Tyrese Maxey|ast|4.5|-140|105|Fanatics
-Tyrese Maxey|pts|23.5|-105|-125|Fanatics
-VJ Edgecombe|3pm|1.5|-115|-115|Fanatics
-VJ Edgecombe|ast|4.5|105|-140|Fanatics
-VJ Edgecombe|pts|12.5|100|-135|Fanatics
-VJ Edgecombe|reb|5.5|115|-155|Fanatics
-Zaccharie Risacher|3pm|1.5|-118|-112|FanDuel|-110|Fanatics||
-Zaccharie Risacher|pra|20.5|-122|-108|FanDuel
-Zaccharie Risacher|pr|19.5|-102|-130|FanDuel
-Zaccharie Risacher|pts|13.5|-122|-108|FanDuel|-120|Fanatics||
-Zaccharie Risacher|reb|5.5|124|-166|FanDuel
+Max Christie|pr|15.5|-118|-112|DraftKings|-114|FanDuel||
+Max Christie|pts|11.5|-125|-102|DraftKings|-120|Fanatics||
+Max Christie|reb|3.5|-115|-114|DraftKings|-105|Fanatics||
+Mitchell Robinson|ast|1.5|175|-234|DraftKings
+Mitchell Robinson|pa|6.5|104|-136|DraftKings
+Mitchell Robinson|pra|12.5|-118|-112|DraftKings
+Mitchell Robinson|pr|11.5|-110|-120|DraftKings
+Mitchell Robinson|pts|4.5|-120|-107|DraftKings|-115|Fanatics||
+Mitchell Robinson|ra|7.5|-112|-117|DraftKings
+Mitchell Robinson|reb|6.5|-101|-130|DraftKings|100|Fanatics||
+Mo Bamba|3pm|0.5|172|-230|DraftKings|185|Fanatics||
+Mo Bamba|pa|6.5|-120|-109|DraftKings
+Mo Bamba|pra|12.5|-129|-102|DraftKings
+Mo Bamba|pr|11.5|-128|-103|DraftKings
+Mo Bamba|pts|5.5|-120|-106|DraftKings|-115|Fanatics||
+Mo Bamba|ra|7.5|107|-141|DraftKings
+Mo Bamba|reb|6.5|110|-145|DraftKings|||-120|Fanatics
+Morez Johnson Jr.|3pm|0.5|120|-165|Fanatics
+Morez Johnson Jr.|ast|2.5|102|-134|DraftKings|||-125|FanDuel
+Morez Johnson Jr.|pa|15.5|-117|-113|DraftKings|||-110|FanDuel
+Morez Johnson Jr.|pra|23.5|-113|-116|DraftKings|-108|FanDuel||
+Morez Johnson Jr.|pr|20.5|-119|-110|DraftKings|-114|FanDuel||
+Morez Johnson Jr.|pts|12.5|-124|-103|DraftKings|||100|FanDuel
+Morez Johnson Jr.|ra|10.5|103|-136|DraftKings
+Morez Johnson Jr.|reb|7.5|-115|-114|DraftKings|105|Fanatics||
+Naji Marshall|3pm|1.5|131|-174|DraftKings|140|Fanatics|-172|FanDuel
+Naji Marshall|ast|4.5|-119|-110|DraftKings|106|FanDuel||
+Naji Marshall|pa|20.5|-118|-111|DraftKings|-114|FanDuel||
+Naji Marshall|pra|24.5|-114|-116|DraftKings|-112|FanDuel||
+Naji Marshall|pr|19.5|-119|-111|DraftKings|||-110|FanDuel
+Naji Marshall|pts|15.5|-123|-104|DraftKings
+Naji Marshall|ra|8.5|-106|-124|DraftKings
+Naji Marshall|reb|3.5|-120|-110|DraftKings|-115|Fanatics|-108|FanDuel
+Neemias Queta|3pm|0.5|251|-345|DraftKings
+Neemias Queta|ast|2.5|113|-149|DraftKings|122|FanDuel||
+Neemias Queta|pa|14.5|-107|-123|DraftKings|||-118|FanDuel
+Neemias Queta|pra|22.5|-123|-107|DraftKings
+Neemias Queta|pr|20.5|-114|-116|DraftKings
+Neemias Queta|pts|11.5|-123|-104|DraftKings
+Neemias Queta|ra|10.5|-135|103|DraftKings
+Neemias Queta|reb|8.5|-115|-114|DraftKings|||102|FanDuel
+Nikola Vucevic|3pm|1.5|155|-220|Fanatics
+Nikola Vucevic|ast|2.5|116|-154|FanDuel|||-152|BetRivers
+Nikola Vucevic|pa|11.5|-102|-130|FanDuel|102|Unibet||
+Nikola Vucevic|pra|18.5|-112|-118|FanDuel|-106|BetRivers||
+Nikola Vucevic|pr|15.5|-128|-104|FanDuel|-120|Unibet||
+Nikola Vucevic|pts|8.5|-115|-115|Fanatics
+Nikola Vucevic|ra|9.5|-108|-122|FanDuel|-106|Unibet||
+Nikola Vucevic|reb|6.5|-135|100|Fanatics
+Paul George|3pm|3.5|100|-132|DraftKings|105|Fanatics||
+Paul George|ast|4.5|-114|-115|DraftKings|||-110|Fanatics
+Paul George|pa|26.5|-106|-124|DraftKings|||-102|FanDuel
+Paul George|pra|31.5|-111|-118|DraftKings
+Paul George|pr|26.5|-116|-113|DraftKings
+Paul George|pts|21.5|-109|-117|DraftKings|||-110|Fanatics
+Paul George|ra|9.5|-125|-105|DraftKings|||104|FanDuel
+Paul George|reb|5.5|116|-153|DraftKings|||-148|FanDuel
+Paul Reed|pr|15.5|-118|-112|FanDuel|-112|Unibet||
+Paul Reed|pts|9.5|-112|-118|FanDuel|||-115|BetRivers
+Paul Reed|reb|5.5|-128|-104|FanDuel|-120|BetRivers|100|Fanatics
+Payton Pritchard|3pm|3.5|117|-154|DraftKings
+Payton Pritchard|ast|5.5|111|-146|DraftKings|||-125|FanDuel
+Payton Pritchard|pa|23.5|-114|-115|DraftKings
+Payton Pritchard|pra|26.5|-121|-108|DraftKings
+Payton Pritchard|pr|21.5|-113|-116|DraftKings
+Payton Pritchard|pts|18.5|-104|-123|DraftKings|||-114|FanDuel
+Payton Pritchard|ra|8.5|-106|-124|DraftKings|||104|FanDuel
+Payton Pritchard|reb|3.5|121|-160|DraftKings|||-138|FanDuel
+RJ Barrett|3pm|1.5|-160|120|FanDuel
+RJ Barrett|ast|4.5|-160|120|FanDuel|-135|Fanatics||
+RJ Barrett|pa|28.5|-108|-122|FanDuel
+RJ Barrett|pra|34.5|-112|-118|FanDuel
+RJ Barrett|pr|29.5|-108|-122|FanDuel
+RJ Barrett|pts|23.5|-102|-130|FanDuel
+RJ Barrett|ra|11.5|108|-144|FanDuel
+RJ Barrett|reb|5.5|-152|114|FanDuel
+Santi Aldama|3pm|1.5|-139|106|DraftKings|-138|FanDuel||
+Santi Aldama|ast|3.5|114|-151|DraftKings|116|FanDuel||
+Santi Aldama|pa|18.5|-122|-107|DraftKings|-114|FanDuel||
+Santi Aldama|pra|25.5|-104|-127|DraftKings|||-122|FanDuel
+Santi Aldama|pr|21.5|-115|-114|DraftKings|||-112|FanDuel
+Santi Aldama|pts|15.5|-110|-116|DraftKings|-102|FanDuel||
+Santi Aldama|ra|9.5|-110|-119|DraftKings|||-108|FanDuel
+Santi Aldama|reb|6.5|108|-143|DraftKings|110|Fanatics|-132|FanDuel
+Stephon Castle|3pm|1.5|-160|121|DraftKings|-155|Fanatics|126|FanDuel
+Stephon Castle|ast|7.5|-114|-114|FanDuel
+Stephon Castle|pa|25.5|-108|-122|FanDuel
+Stephon Castle|pra|30.5|-112|-118|FanDuel
+Stephon Castle|pr|22.5|-114|-114|FanDuel
+Stephon Castle|pts|17.5|-115|-111|DraftKings|-112|FanDuel||
+Stephon Castle|ra|12.5|-118|-112|FanDuel
+Stephon Castle|reb|4.5|-148|112|FanDuel
+Svi Mykhailiuk|3pm|2.5|135|-179|DraftKings|154|FanDuel||
+Svi Mykhailiuk|ast|2.5|127|-167|DraftKings|142|FanDuel||
+Svi Mykhailiuk|pa|11.5|-113|-116|DraftKings|-108|FanDuel||
+Svi Mykhailiuk|pra|14.5|-113|-117|DraftKings|-108|FanDuel||
+Svi Mykhailiuk|pr|12.5|-104|-127|DraftKings
+Svi Mykhailiuk|pts|9.5|102|-130|DraftKings
+Svi Mykhailiuk|ra|5.5|107|-141|DraftKings
+Svi Mykhailiuk|reb|2.5|-155|117|DraftKings|-152|FanDuel||
+Tari Eason|3pm|1.5|174|-233|DraftKings|182|FanDuel||
+Tari Eason|pra|15.5|-120|-110|FanDuel
+Tari Eason|pr|14.5|-106|-124|DraftKings|-102|FanDuel||
+Tari Eason|pts|8.5|-124|-103|DraftKings
+Tari Eason|reb|5.5|112|-148|DraftKings|120|Fanatics||
+Trae Young|3pm|1.5|-184|139|DraftKings|||148|FanDuel
+Trae Young|ast|7.5|-122|-108|FanDuel|||105|Fanatics
+Trae Young|pa|26.5|-106|-125|FanDuel
+Trae Young|pra|28.5|-122|-108|FanDuel
+Trae Young|pr|20.5|-125|-106|FanDuel
+Trae Young|pts|18.5|-106|-121|DraftKings|-104|FanDuel||
+Trae Young|ra|10.5|-112|-118|FanDuel
+Trae Young|reb|2.5|-130|-102|FanDuel
+Tre Johnson|3pm|1.5|-182|137|DraftKings|-180|Fanatics|142|FanDuel
+Tre Johnson|pr|14.5|-104|-128|FanDuel
+Tre Johnson|pts|11.5|-104|-122|DraftKings|||-115|Fanatics
+Tre Johnson|reb|2.5|102|-136|FanDuel
+Tristan da Silva|3pm|2.5|-122|-108|FanDuel|-120|Fanatics|-107|Unibet
+Tristan da Silva|pr|16.5|-118|-112|FanDuel
+Tristan da Silva|pts|12.5|-112|-118|FanDuel|-110|Fanatics|-113|BetRivers
+Tristan da Silva|reb|3.5|-158|118|FanDuel|-150|Fanatics||
+Tyler Herro|3pm|2.5|-158|118|FanDuel|-135|Fanatics||
+Tyler Herro|ast|4.5|-140|106|FanDuel
+Tyler Herro|pa|25.5|-114|-114|FanDuel
+Tyler Herro|pra|29.5|-118|-112|FanDuel
+Tyler Herro|pr|24.5|-114|-114|FanDuel
+Tyler Herro|pts|20.5|-112|-118|FanDuel|-105|Fanatics||
+Tyler Herro|ra|8.5|-138|104|FanDuel
+Tyler Herro|reb|3.5|-158|118|FanDuel|-150|Fanatics||
+Tyrese Maxey|3pm|2.5|100|-132|FanDuel
+Tyrese Maxey|ast|4.5|-132|100|FanDuel
+Tyrese Maxey|pa|28.5|-106|-125|FanDuel
+Tyrese Maxey|pra|31.5|-114|-114|FanDuel
+Tyrese Maxey|pr|26.5|-114|-114|FanDuel
+Tyrese Maxey|pts|23.5|-108|-122|FanDuel|-105|Fanatics||
+Tyrese Maxey|ra|8.5|116|-154|FanDuel
+Tyrese Maxey|reb|3.5|120|-160|FanDuel|125|Fanatics||
+VJ Edgecombe|3pm|1.5|104|-138|FanDuel|110|Fanatics||
+VJ Edgecombe|ast|3.5|-112|-118|FanDuel|||100|Fanatics
+VJ Edgecombe|pa|16.5|-102|-130|FanDuel
+VJ Edgecombe|pra|21.5|-120|-110|FanDuel
+VJ Edgecombe|pr|17.5|-132|100|FanDuel
+VJ Edgecombe|pts|12.5|-112|-118|FanDuel|100|Fanatics||
+VJ Edgecombe|ra|8.5|-146|110|FanDuel
+VJ Edgecombe|reb|5.5|100|-132|FanDuel|105|Fanatics||
+Victor Wembanyama|3pm|1.5|-167|126|DraftKings|-155|Fanatics||
+Victor Wembanyama|ast|2.5|-114|-114|FanDuel
+Victor Wembanyama|blk|2.5|-180|134|FanDuel
+Victor Wembanyama|pa|32.5|-106|-125|FanDuel
+Victor Wembanyama|pra|44.5|-108|-122|FanDuel
+Victor Wembanyama|pr|41.5|-112|-118|FanDuel
+Victor Wembanyama|pts|29.5|-120|-106|DraftKings|-105|Fanatics||
+Victor Wembanyama|ra|14.5|-114|-114|FanDuel
+Victor Wembanyama|reb|11.5|-136|102|FanDuel|-120|Fanatics||
+Wendell Carter Jr.|3pm|0.5|-205|152|FanDuel|-180|Fanatics||
+Wendell Carter Jr.|ast|1.5|100|-132|FanDuel
+Wendell Carter Jr.|pa|11.5|-118|-112|FanDuel
+Wendell Carter Jr.|pra|19.5|-104|-128|FanDuel
+Wendell Carter Jr.|pr|17.5|-114|-114|FanDuel
+Wendell Carter Jr.|pts|10.5|104|-138|FanDuel
+Wendell Carter Jr.|ra|8.5|-138|104|FanDuel|-127|Unibet||
+Wendell Carter Jr.|reb|7.5|100|-132|FanDuel|105|BetRivers||
+Will Riley|3pm|1.5|160|-213|DraftKings|175|Fanatics||
+Will Riley|pr|13.5|-102|-130|FanDuel
+Will Riley|pts|9.5|-124|-103|DraftKings|||-102|FanDuel
+Will Riley|reb|2.5|-154|116|FanDuel
+Zaccharie Risacher|3pm|1.5|-111|-118|DraftKings|-110|Fanatics|-108|FanDuel
+Zaccharie Risacher|pra|20.5|-118|-112|FanDuel
+Zaccharie Risacher|pr|18.5|-120|-110|DraftKings|||-104|FanDuel
+Zaccharie Risacher|pts|13.5|-113|-113|DraftKings|-110|Fanatics|-108|FanDuel
+Zaccharie Risacher|reb|4.5|-152|116|DraftKings|-150|Fanatics||
