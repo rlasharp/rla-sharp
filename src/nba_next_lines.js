@@ -1,2 +1,2 @@
 /* NBA lines for upcoming games — ESPN odds feed (tools/auto_espn.py lines-next) */
-var NBA_LINES_NEXT={"2027-01-01|DAL@HOU":{"open":{"sp":-16.5,"tot":222.5},"sp":-16.5,"spx":-110.0,"tot":220.5,"ox":-106.0,"ux":-114.0,"mla":740.0,"mlh":-1180.0,"at":"2027-01-01T01:59Z"},"2027-01-01|BOS@UTAH":{"open":{"sp":7.5,"tot":223.5},"sp":7.5,"spx":-114.0,"tot":223.5,"ox":-106.0,"ux":-114.0,"mla":-285.0,"mlh":233.0,"at":"2027-01-01T01:59Z"}};
+var NBA_LINES_NEXT={};

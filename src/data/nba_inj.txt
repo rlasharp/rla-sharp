@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 01:59Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 06:32Z
 #Atlanta Hawks
 Jock Landale|C|Day-To-Day|knee inflammation|Jan 2
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -32,8 +32,8 @@ Dereck Lively II|C|Out|foot surgery|Jan 4
 P.J. Washington|F|Out|finger sprain|Jan 4
 Jett Howard|G|Out|knee sprain|Jan 4
 #Denver Nuggets
+Derrick Jones Jr.|F|Day-To-Day|groin strain|Jan 2
 Rui Hachimura|F|Out|illness|Jan 2
-Derrick Jones Jr.|F|Out|groin strain|Jan 2
 Trevon Brazile|F|Out|thumb sprain|Jan 5
 Spencer Jones|F|Out|thumb sprain|Jan 5
 #Detroit Pistons
@@ -71,7 +71,7 @@ Ty Jerome|G|Out|hamstring strain|Jan 5
 GG Jackson|F|Out|foot surgery|Jan 18
 Richie Saunders|G|Out|knee surgery|Jan 18
 #Miami Heat
-Tim Hardaway Jr.|G|Out|illness|Jan 2
+Tim Hardaway Jr.|G|Day-To-Day|illness|Jan 2
 #Milwaukee Bucks
 Ryan Rollins|G|Day-To-Day|back|Jan 1
 Kyle Kuzma|F|Out|abdomen soreness|Jan 1
@@ -85,12 +85,13 @@ Joan Beringer|F|Out|knee sprain|Jan 5
 Terrence Shannon Jr.|G|Out|wrist bruise|Jan 5
 Anthony Edwards|G|Out|knee surgery|Jan 18
 #New Orleans Pelicans
-Herbert Jones|F|Out|ankle soreness|Jan 2
-Michael Porter Jr.|F|Out|illness|Jan 2
-Zion Williamson|F|Out|back|Jan 2
+Zion Williamson|F|Day-To-Day|back|Jan 2
+Michael Porter Jr.|F|Day-To-Day|illness|Jan 2
+Herbert Jones|F|Day-To-Day|ankle soreness|Jan 2
 #New York Knicks
-Landry Shamet|G|Out|calf|Jan 2
-OG Anunoby|F|Out|toe|Jan 2
+OG Anunoby|F|Day-To-Day|toe|Jan 2
+Landry Shamet|G|Day-To-Day|calf|Jan 2
+Jordan Clarkson|G|Day-To-Day|foot|Jan 2
 Miles McBride|G|Out|groin|Jan 9
 Mohamed Diawara|F|Out|calf strain|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Jan 1
@@ -112,7 +113,7 @@ Kentavious Caldwell-Pope|G|Day-To-Day|toe sprain|Jan 1
 VJ Edgecombe|G|Day-To-Day|back|Jan 1
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Dejounte Murray|G|Out|illness|Jan 2
+Dejounte Murray|G|Day-To-Day|illness|Jan 2
 Koa Peat|F|Out|ankle|Jan 7
 Dillon Brooks|F|Out|knee strain|Jan 8
 Mark Williams|C|Out|shoulder surgery|Feb 3
@@ -121,7 +122,7 @@ Chris Youngblood|G|Day-To-Day|ankle|Dec 31
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
-De'Andre Hunter|F|Out|hip soreness|Jan 2
+De'Andre Hunter|F|Day-To-Day|hip soreness|Jan 2
 Leaky Black|F|Out|foot soreness|Jan 8
 Gabe Vincent|G|Out|knee|Jan 15
 Ben Simmons|G|Out|achilles surgery|Oct 1
