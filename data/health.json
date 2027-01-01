@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2027-01-01T00:00:38+00:00",
+  "at": "2027-01-01T02:01:49+00:00",
   "ok": true,
-  "summary": "unmatched names: []\nFirst game of 2026-12-31 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 502 (through 2026-12-31), players 506, slate 9, lines 9, props 1148, inj teams 31, prev-season players 258, play log 57, adv 470, qtr games 497, h2h 2/3/2/3/10/2/4/2/2\nnfl-update: 16 lines refreshed, 0 new finals (weeks [16, 17])\nnfl-lines-next: 0 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 17 \u00b7 3 indoors, 13 with a forecast\nnflrefs: 240 games (0 new), 21 referees, 1 of this week's crews posted\n267 players, 32 teams\nnfl-inj: 267 players\nnfl-qtr: 240 games with quarter scores\nnflbox: 0 new ESPN box scores, 0 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 753 players, 0 ESPN requests this run\nNHL data: 8 games today, 5 tomorrow, 32 teams, 716 skaters, 70 goalies, 667 props, 638 finals, 65 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 180 upcoming matches (52 with odds, 180 with estimates, 136 with weather, 37 with referee), 26788 player props, 6130 players\nUFC: 116 fighters, 1105 past fights, 73 requests\ncfb: 47 players with logs, 8 focus games, 532 requests\ncbb: 3246 players with logs, 163 focus games, 622 requests\nFutures: nba: 10 futures markets, 107 prices nhl: 9 futures markets, 203 prices nfl: 18 futures markets, 115 prices \ntrack: no new snapshots \u00b7 graded: NHL plays 26-33, best props NBA 133-148 NFL 77-152 NHL 123-101\nSite check OK \u2014 published (2026-12-31T23:58:25Z)\n"
+  "summary": "NBA finals from ESPN: 78 games kept (1 new), 1730 player lines\nnbaespn: 6 game(s) filled from ESPN box scores (hoopR doesn't have them yet): BKN@SAC, DEN@MIN, MIL@ATL, LAC@CLE, ORL@IND, SA@CHA\nNBA injuries refreshed\nnbalineups: 9 games, 90 confirmed / 0 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 2 upcoming games with lines\nNBA refs: 4 summaries checked, 502 games cached\nNBA refs: 9 crews posted today\nliveprops: 467 feed lines merged (0 skipped from other days), 1148 total, unmatched names: []\nFirst game of 2026-12-31 has started \u2014 keeping 0 locked plays (use --force to override).\nNBA data: teams 30, results 503 (through 2026-12-31), players 507, slate 9, lines 9, props 1148, inj teams 31, prev-season players 259, play log 57, adv 470, qtr games 497, h2h 2/3/2/3/10/2/4/2/2\nnhllines: 32/32 teams\nNHL PP time: 753 players, 0 ESPN requests this run\nNHL data: 8 games today, 5 tomorrow, 32 teams, 716 skaters, 70 goalies, 667 props, 638 finals, 50 requests\ntrack: no new snapshots \u00b7 graded: NHL plays 26-33, best props NBA 133-148 NFL 77-152 NHL 123-101\nSite check OK \u2014 published (2027-01-01T02:01:15Z)\n"
  },
  "site": {
   "at": "2027-01-01T00:00:38+00:00",
@@ -10,37 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2027-01-01T00:00:38+00:00",
+  "at": "2027-01-01T02:01:49+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Thu Dec 31 6:57 PM ET",
+  "gen": "Thu Dec 31 9:01 PM ET",
   "odds_at": "2026-12-31T21:50:00+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-30T03:57:36+00:00",
-   "what": "all",
-   "ok": false,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "TP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: PIT not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SEA not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: SJS not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: STL not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TBL not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: TOR not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: UTA not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VAN not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: VGK not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WPG not read (HTTP Error 403: Forbidden) \u2014 kept old",
-    "nhllines: WSH not read (HTTP Error 403: Forbidden) \u2014 kept old"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-30T04:58:52+00:00",
    "what": "all",
@@ -6117,6 +6094,16 @@
   {
    "at": "2027-01-01T00:00:38+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2027-01-01T02:01:49+00:00",
+   "what": "nba,nhl",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
