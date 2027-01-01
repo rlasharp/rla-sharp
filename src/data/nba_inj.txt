@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 16:56Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 18:00Z
 #Atlanta Hawks
 Jock Landale|C|Day-To-Day|knee inflammation|Jan 2
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -45,11 +45,11 @@ Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
 Brandin Podziemski|G|Out|oblique strain|Jan 15
 Gary Payton II|G|Day-To-Day|knee|Jan 2
-Anthony Davis|F|Day-To-Day|not injury related|Jan 2
 Stephen Curry|G|Day-To-Day|knee bruise|Jan 2
 De'Anthony Melton|G|Out|knee soreness|Jan 2
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
+Marcus Smart|G|Day-To-Day|illness|Jan 1
 Tari Eason|F|Day-To-Day|thigh|Jan 1
 Julian Phillips|F|Day-To-Day|hamstring strain|Jan 2
 #Indiana Pacers
@@ -128,8 +128,10 @@ Leaky Black|F|Out|foot soreness|Jan 8
 Gabe Vincent|G|Out|knee|Jan 15
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Jayden Quaintance|F|Out|knee surgery|Jan 7
+Julian Champagnie|F|Out|rest|Jan 3
 Keldon Johnson|F|Out|hamstring strain|Jan 6
+Stephon Castle|G|Out|rest|Jan 3
+Jayden Quaintance|F|Out|knee surgery|Jan 7
 Maliq Brown|F|Day-To-Day|lower leg|Jan 3
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 #Toronto Raptors
