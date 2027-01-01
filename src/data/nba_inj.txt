@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 13:33Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-01 16:25Z
 #Atlanta Hawks
 Jock Landale|C|Day-To-Day|knee inflammation|Jan 2
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -20,6 +20,7 @@ Coby White|G|Out|groin strain|Jan 7
 Tobe Awaka|F|Day-To-Day|shoulder sprain|Jan 1
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
+Ernest Udeh Jr.|C|Day-To-Day|personal|Jan 2
 Jaylon Tyson|G|Out|ankle|Jan 7
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
@@ -37,7 +38,7 @@ Rui Hachimura|F|Out|illness|Jan 2
 Trevon Brazile|F|Out|thumb sprain|Jan 5
 Spencer Jones|F|Out|thumb sprain|Jan 5
 #Detroit Pistons
-Ugonna Onyenso|C|Day-To-Day|knee|Dec 31
+Ugonna Onyenso|C|Day-To-Day|knee|Jan 2
 John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
 Cade Cunningham|G|Out|knee|Jan 10
@@ -118,7 +119,7 @@ Koa Peat|F|Out|ankle|Jan 7
 Dillon Brooks|F|Out|knee strain|Jan 8
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
-Chris Youngblood|G|Day-To-Day|ankle|Dec 31
+Chris Youngblood|G|Day-To-Day|ankle|Jan 6
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2
 #Sacramento Kings
@@ -129,7 +130,7 @@ Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
 Jayden Quaintance|F|Out|knee surgery|Jan 7
 Keldon Johnson|F|Out|hamstring strain|Jan 6
-Maliq Brown|F|Day-To-Day|lower leg|Dec 31
+Maliq Brown|F|Day-To-Day|lower leg|Jan 3
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 #Toronto Raptors
 Jakob Poeltl|C|Day-To-Day|ribs bruise|Jan 1
