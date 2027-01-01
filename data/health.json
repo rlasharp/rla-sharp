@@ -1,8 +1,8 @@
 {
  "auto": {
-  "at": "2027-01-01T17:01:53+00:00",
+  "at": "2027-01-01T18:01:57+00:00",
   "ok": true,
-  "summary": "matched names: ['Carlton Carrington']\nNo plays qualify yet for 2027-01-01 \u2014 not locking.\nNBA data: teams 30, results 506 (through 2026-12-31), players 507, slate 6, lines 6, props 550, inj teams 31, prev-season players 168, play log 57, adv 470, qtr games 506, h2h 2/11/2/4/4/2\nnfl-update: 15 lines refreshed, 0 new finals (weeks [16, 17])\nnfl-lines-next: 0 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 17 \u00b7 3 indoors, 12 with a forecast\nnflrefs: 241 games (0 new), 21 referees, 0 of this week's crews posted\n274 players, 32 teams\nnfl-inj: 274 players\nnfl-qtr: 241 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 14 tomorrow, 32 teams, 715 skaters, 69 goalies, 541 props, 641 finals, 47 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 186 upcoming matches (42 with odds, 186 with estimates, 152 with weather, 37 with referee), 26908 player props, 5252 players\nUFC: 116 fighters, 1105 past fights, 73 requests\ncfb: 20 players with logs, 7 focus games, 525 requests\ncbb: 3347 players with logs, 182 focus games, 563 requests\nFutures: nba: 14 futures markets, 257 prices nhl: 11 futures markets, 289 prices nfl: 15 futures markets, 104 prices \ntrack: nba 2027-01-01: snapshot 1 props, 6 games \u00b7 graded: NHL plays 26-33, best props NBA 133-148 NFL 78-158 NHL 123-101\nSite check OK \u2014 published (2027-01-01T16:59:43Z)\n"
+  "summary": "NBA finals from ESPN: 71 games kept (0 new), 1576 player lines\nnbaespn: 0 game(s) filled from ESPN box scores (hoopR doesn't have them yet)\nNBA injuries refreshed\nnbalineups: 6 games, 0 confirmed / 60 expected starters\nNBA starting lineups refreshed\nNBA lines checked\nnba-lines-next: 0 upcoming games with lines\nNBA refs: 0 summaries checked, 506 games cached\nNBA refs: 6 crews posted today\nliveprops: 572 feed lines merged (0 skipped from other days), 550 total, unmatched names: ['Carlton Carrington']\nNo plays qualify yet for 2027-01-01 \u2014 not locking.\nNBA data: teams 30, results 506 (through 2026-12-31), players 507, slate 6, lines 6, props 550, inj teams 31, prev-season players 168, play log 57, adv 470, qtr games 506, h2h 2/11/2/4/4/2\nnhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 5 games today, 14 tomorrow, 32 teams, 714 skaters, 69 goalies, 541 props, 641 finals, 47 requests\nsocmgr: 7 new headlines, 25 clubs with manager news\nsoccer: 188 upcoming matches (41 with odds, 188 with estimates, 157 with weather, 37 with referee), 26274 player props, 5252 players\ntrack: nba 2027-01-01: snapshot 1 props, 6 games \u00b7 graded: NHL plays 26-33, best props NBA 133-148 NFL 78-158 NHL 123-101\nSite check OK \u2014 published (2027-01-01T18:01:24Z)\n"
  },
  "site": {
   "at": "2027-01-01T17:01:53+00:00",
@@ -10,26 +10,14 @@
   "issue": ""
  },
  "nhl": {
-  "at": "2027-01-01T17:01:53+00:00",
+  "at": "2027-01-01T18:01:57+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Fri Jan 1 11:57 AM ET",
+  "gen": "Fri Jan 1 1:00 PM ET",
   "odds_at": "2027-01-01T12:40:18+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-30T11:01:11+00:00",
-   "what": "all",
-   "ok": false,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [
-    "SITE CHECK FAILED \u2014 live site left unchanged"
-   ],
-   "check_failed": true,
-   "published": false
-  },
   {
    "at": "2026-11-30T11:14:47+00:00",
    "what": "all",
@@ -6092,6 +6080,16 @@
   {
    "at": "2027-01-01T17:01:53+00:00",
    "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2027-01-01T18:01:57+00:00",
+   "what": "nba,nhl,soc",
    "ok": true,
    "site_ok": true,
    "site_issue": "",
