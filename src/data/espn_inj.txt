@@ -1,4 +1,4 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2027-01-01 07:36Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2027-01-01 16:56Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
 Kedon Slovis|QB|Questionable|Chest|Jan 3
@@ -70,7 +70,7 @@ Kyler Gordon|CB|Doubtful|Hamstring|Jan 3
 Kyle Monangai|RB|Out|Knee - MCL|Jan 10
 Buddy Johnson|LB|Questionable|Hamstring|Jan 3
 #CIN
-Bryan Cook|S|Out|Concussion|Jan 10
+Bryan Cook|S|Questionable|Concussion|Jan 10
 Brian Parker II|OT|Out|Coach's Decision|Jan 10
 Landon Robinson|DT|Out|Coach's Decision|Jan 10
 Dax Hill|CB|Out|Concussion|Jan 10
@@ -138,7 +138,6 @@ Ed Ingram|G|Questionable|Ankle|Jan 4
 Dylan Horton|DE|IR|Achilles|Feb 15
 #IND
 Bernhard Raimann|OT|IR|Hip - Labrum|Feb 15
-Tanor Bortolini|C|Questionable|Ankle|Jan 3
 Justin Walley|CB|Questionable|Concussion|Jan 3
 CJ Allen|LB|IR|Hamstring|Feb 15
 #JAX
@@ -159,6 +158,7 @@ R Mason Thomas|DE|Questionable|Ankle|Jan 2
 Tyquan Thornton|WR|IR|Ankle|Jan 16
 L'Jarius Sneed|CB|Questionable|Knee|Jan 2
 #LV
+Adam Butler|DT|Questionable|Back|Jan 3
 Ian Thomas|TE|Questionable|Concussion|Jan 3
 Mike Washington Jr.|RB|Questionable|Concussion|Jan 3
 Folorunso Fatukasi|DT|Questionable|Toe|Jan 3
@@ -185,7 +185,8 @@ Davante Adams|WR|IR|Hamstring|Jan 10
 Omar Speights|LB|Doubtful|Knee - MCL|Jan 3
 Emmanuel Forbes Jr.|CB|Questionable|Elbow|Jan 3
 #MIA
-Michael Taaffe|S|Questionable|Elbow|Jan 3
+Jarrett Kingston|OT|Out|Knee|Jan 10
+Michael Taaffe|S|Doubtful|Elbow|Jan 3
 Malik Willis|QB|IR|Abdomen|Feb 15
 Jaylin Simpson|S|IR|Knee|Feb 15
 #MIN
