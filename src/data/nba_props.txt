@@ -1,7 +1,7 @@
 # player|market|line|over price|under price|book[|bestOver|bestOverBook|bestUnder|bestUnderBook]
 # markets: pts reb ast 3pm 3pa pa(pts+ast) pra pr(pts+reb) ra(reb+ast) blk stl
 # day: 2026-12-31
-# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-31T20:29:14+00:00 + covers.com/FanDuel pulls.
+# Only real posted sportsbook lines (main lines, same book for over and under). Source: PropLine live feed as of 2026-12-31T21:50:00+00:00 + covers.com/FanDuel pulls.
 AJ Green|3pm|3.5|125|-175|BetRivers
 AJ Green|ast|1.5|-159|118|BetRivers
 AJ Green|pa|13.5|102|-139|Unibet
@@ -35,25 +35,25 @@ Aaron Nesmith|sb|1.5|123|-167|Unibet
 Aaron Nesmith|stl|0.5|-195|140|Unibet
 Aday Mara|ast|2.5|114|-150|DraftKings|140|BetRivers||
 Aday Mara|blk|1.5|-118|-112|DraftKings|-109|Unibet||
-Aday Mara|pa|14.5|-124|-106|DraftKings|-115|BetMGM||
-Aday Mara|pra|23.5|-114|-116|DraftKings|-105|Fanatics|-110|FanDuel
-Aday Mara|pr|21.5|-102|-128|DraftKings|||-125|FanDuel
-Aday Mara|pts|12.5|-104|-123|DraftKings|||-112|FanDuel
-Aday Mara|ra|10.5|-132|100|DraftKings|-114|Unibet||
-Aday Mara|reb|8.5|-111|-119|DraftKings|105|Fanatics||
-Aday Mara|sb|2.5|138|-190|Unibet
-Aday Mara|stl|0.5|115|-157|Unibet
-Alex Caruso|3pm|1.5|-106|-124|DraftKings|102|BetRivers|-115|BetMGM
+Aday Mara|pa|14.5|-124|-106|DraftKings|-112|Unibet|-102|FanDuel
+Aday Mara|pra|23.5|-114|-116|DraftKings|-105|BetRivers|-113|FanDuel
+Aday Mara|pr|20.5|-128|-103|DraftKings|-115|BetMGM|-102|FanDuel
+Aday Mara|pts|12.5|-104|-123|DraftKings|100|BetMGM|-118|FanDuel
+Aday Mara|ra|10.5|-132|100|DraftKings|-112|Unibet||
+Aday Mara|reb|8.5|-111|-119|DraftKings|105|BetMGM||
+Aday Mara|sb|2.5|140|-195|Unibet
+Aday Mara|stl|0.5|116|-157|Unibet
+Alex Caruso|3pm|1.5|-106|-124|DraftKings|107|BetRivers|-110|BetMGM
 Alex Caruso|ast|3.5|120|-158|DraftKings|142|FanDuel||
 Alex Caruso|blk|0.5|112|-152|Unibet
-Alex Caruso|pa|13.5|-112|-117|DraftKings|-109|Unibet|-114|FanDuel
-Alex Caruso|pra|17.5|-109|-120|DraftKings|||-118|FanDuel
-Alex Caruso|pr|14.5|-102|-130|DraftKings|||-124|Unibet
-Alex Caruso|pts|10.5|-102|-125|DraftKings|||-122|FanDuel
-Alex Caruso|ra|6.5|-143|109|DraftKings|-135|Fanatics|110|BetMGM
-Alex Caruso|reb|3.5|-126|-105|DraftKings|-120|Fanatics|112|BetRivers
-Alex Caruso|sb|1.5|-175|125|Unibet
-Alex Caruso|stl|1.5|113|-150|DraftKings|120|FanDuel||
+Alex Caruso|pa|13.5|-117|-113|DraftKings|-105|Unibet||
+Alex Caruso|pra|17.5|-109|-120|DraftKings|||-115|FanDuel
+Alex Caruso|pr|14.5|-102|-130|DraftKings|||-122|FanDuel
+Alex Caruso|pts|10.5|-102|-125|DraftKings|100|BetRivers|-122|FanDuel
+Alex Caruso|ra|6.5|-143|109|DraftKings|-135|Fanatics|110|FanDuel
+Alex Caruso|reb|3.5|-122|-108|DraftKings|||110|BetRivers
+Alex Caruso|sb|1.5|-167|123|Unibet
+Alex Caruso|stl|1.5|113|-150|DraftKings|118|FanDuel||
 Andrew Nembhard|3pm|1.5|-102|-130|DraftKings|||-115|BetMGM
 Andrew Nembhard|ast|7.5|-101|-130|DraftKings|||-113|FanDuel
 Andrew Nembhard|pa|20.5|-104|-127|DraftKings|||-105|BetMGM
@@ -64,8 +64,8 @@ Andrew Nembhard|ra|10.5|-103|-128|DraftKings|105|BetMGM|-118|FanDuel
 Andrew Nembhard|reb|2.5|-145|110|DraftKings|-138|FanDuel||
 Andrew Nembhard|stl|0.5|-215|155|Unibet
 Andrew Wiggins|3pm|0.5|-180|130|Fanatics
-Andrew Wiggins|pr|8.5|110|-150|Fanatics
-Andrew Wiggins|pts|5.5|-116|-110|DraftKings|-115|BetMGM||
+Andrew Wiggins|pr|8.5|100|-135|Fanatics
+Andrew Wiggins|pts|5.5|-117|-109|DraftKings|||-105|Fanatics
 Andrew Wiggins|reb|2.5|138|-186|FanDuel
 Anthony Black|3pm|1.5|123|-163|DraftKings|||-142|FanDuel
 Anthony Black|ast|4.5|-137|104|DraftKings|||124|FanDuel
@@ -78,15 +78,15 @@ Anthony Black|ra|9.5|-109|-120|DraftKings|-105|Fanatics|-113|Unibet
 Anthony Black|reb|4.5|-111|-118|DraftKings|106|FanDuel||
 Anthony Black|sb|2.5|140|-195|Unibet
 Anthony Black|stl|1.5|139|-186|DraftKings|140|FanDuel|-162|Unibet
-Austin Reaves|3pm|2.5|128|-169|DraftKings|140|BetMGM|-166|FanDuel
+Austin Reaves|3pm|2.5|112|-148|DraftKings|135|BetMGM||
 Austin Reaves|ast|5.5|-109|-121|DraftKings|-105|BetMGM|-110|Fanatics
 Austin Reaves|blk|0.5|160|-225|Unibet
-Austin Reaves|pa|29.5|-122|-108|DraftKings|-105|BetMGM||
-Austin Reaves|pra|34.5|-106|-124|DraftKings
-Austin Reaves|pr|28.5|-113|-116|DraftKings|100|Unibet||
-Austin Reaves|pts|24.5|-105|-122|DraftKings
-Austin Reaves|ra|9.5|-121|-109|DraftKings|-120|BetMGM|-103|Unibet
-Austin Reaves|reb|4.5|122|-161|DraftKings|134|FanDuel|-159|BetRivers
+Austin Reaves|pa|29.5|-113|-117|DraftKings|-105|BetMGM||
+Austin Reaves|pra|33.5|-114|-115|DraftKings|-110|Fanatics|-111|FanDuel
+Austin Reaves|pr|27.5|-121|-108|DraftKings|-120|BetMGM|-106|FanDuel
+Austin Reaves|pts|23.5|-116|-110|DraftKings|-113|FanDuel||
+Austin Reaves|ra|9.5|-117|-112|DraftKings|||-102|FanDuel
+Austin Reaves|reb|3.5|-154|117|DraftKings
 Austin Reaves|sb|1.5|130|-180|Unibet
 Austin Reaves|stl|0.5|-177|128|Unibet
 Ayo Dosunmu|3pm|2.5|143|-190|DraftKings
@@ -109,24 +109,24 @@ Baba Miller|ra|6.5|-129|-102|DraftKings|-125|Fanatics||
 Baba Miller|reb|4.5|-124|-106|DraftKings|-102|FanDuel||
 Bam Adebayo|3pm|1.5|122|-162|DraftKings|142|FanDuel||
 Bam Adebayo|ast|3.5|100|-131|DraftKings|102|BetRivers|-115|BetMGM
-Bam Adebayo|blk|0.5|100|-137|Unibet
-Bam Adebayo|pa|21.5|-125|-105|DraftKings|-120|BetMGM||
-Bam Adebayo|pra|30.5|-114|-115|DraftKings
-Bam Adebayo|pr|26.5|-122|-108|DraftKings|-120|BetMGM||
-Bam Adebayo|pts|18.5|-110|-116|DraftKings|-105|BetMGM|-108|FanDuel
+Bam Adebayo|blk|0.5|102|-137|Unibet
+Bam Adebayo|pa|21.5|-125|-105|DraftKings
+Bam Adebayo|pra|30.5|-114|-115|DraftKings|||-110|BetMGM
+Bam Adebayo|pr|26.5|-122|-108|DraftKings
+Bam Adebayo|pts|18.5|-110|-116|DraftKings|-105|BetMGM||
 Bam Adebayo|ra|11.5|-129|-102|DraftKings|||106|FanDuel
 Bam Adebayo|reb|8.5|-102|-129|DraftKings|||-108|BetRivers
 Bam Adebayo|sb|1.5|-165|120|Unibet
-Bam Adebayo|stl|1.5|130|-173|DraftKings|140|FanDuel||
-Bennett Stirtz|3pm|1.5|-152|116|DraftKings|-140|BetMGM||
-Bennett Stirtz|ast|1.5|-139|102|BetRivers
-Bennett Stirtz|pa|10.5|-105|-125|Fanatics|-103|Unibet||
-Bennett Stirtz|pra|13.5|100|-132|FanDuel
-Bennett Stirtz|pr|11.5|105|-140|Fanatics
-Bennett Stirtz|pts|8.5|-116|-110|DraftKings|100|BetRivers|-108|FanDuel
-Bennett Stirtz|ra|3.5|-140|105|Fanatics|-137|Unibet||
-Bennett Stirtz|reb|1.5|-175|125|BetRivers|-167|Unibet||
-Bennett Stirtz|stl|0.5|-113|-120|Unibet
+Bam Adebayo|stl|1.5|130|-173|DraftKings|136|FanDuel||
+Bennett Stirtz|3pm|1.5|-152|116|DraftKings|-135|BetMGM||
+Bennett Stirtz|ast|1.5|-152|112|BetRivers
+Bennett Stirtz|pa|10.5|-105|-125|Fanatics|||-122|Unibet
+Bennett Stirtz|pra|12.5|-120|-106|FanDuel|-115|Fanatics||
+Bennett Stirtz|pr|11.5|110|-150|Fanatics
+Bennett Stirtz|pts|8.5|-112|-114|DraftKings|-105|BetMGM||
+Bennett Stirtz|ra|3.5|-150|110|Fanatics|||114|Unibet
+Bennett Stirtz|reb|1.5|-190|138|BetRivers
+Bennett Stirtz|stl|0.5|-121|-113|Unibet
 Brandon Ingram|3pm|1.5|-115|-114|DraftKings|-107|Unibet|-110|BetMGM
 Brandon Ingram|ast|3.5|-161|122|DraftKings|-155|Unibet||
 Brandon Ingram|blk|0.5|163|-230|Unibet
@@ -224,14 +224,14 @@ Cody Williams|ra|3.5|-158|119|DraftKings
 Cody Williams|reb|2.5|-128|-103|DraftKings|-102|FanDuel|108|BetRivers
 Cody Williams|sb|0.5|-195|140|Unibet
 Cody Williams|stl|0.5|107|-148|Unibet
-Collin Gillespie|3pm|2.5|111|-146|DraftKings|120|BetMGM|-139|BetRivers
-Collin Gillespie|ast|3.5|-110|-120|DraftKings|||100|BetMGM
-Collin Gillespie|pa|14.5|-109|-120|DraftKings|-102|FanDuel||
-Collin Gillespie|pra|17.5|-115|-114|DraftKings|-110|BetRivers||
-Collin Gillespie|pr|13.5|-122|-108|DraftKings|-115|BetMGM||
-Collin Gillespie|pts|10.5|-115|-111|DraftKings|-110|Fanatics||
-Collin Gillespie|ra|6.5|-122|-108|DraftKings|||-105|Fanatics
-Collin Gillespie|reb|3.5|129|-171|DraftKings|135|BetMGM|-170|Fanatics
+Collin Gillespie|3pm|2.5|111|-146|DraftKings|120|BetMGM|-141|BetRivers
+Collin Gillespie|ast|3.5|-107|-123|DraftKings|||100|BetMGM
+Collin Gillespie|pa|14.5|-110|-120|DraftKings|-105|BetMGM||
+Collin Gillespie|pra|17.5|-116|-113|DraftKings|-110|BetMGM||
+Collin Gillespie|pr|13.5|-123|-107|DraftKings|-115|BetMGM||
+Collin Gillespie|pts|10.5|-116|-110|DraftKings|-110|BetRivers||
+Collin Gillespie|ra|6.5|-123|-107|DraftKings|-122|FanDuel|-105|Fanatics
+Collin Gillespie|reb|3.5|131|-174|DraftKings
 Collin Gillespie|stl|1.5|148|-205|Unibet
 Craig Porter Jr.|ast|2.5|-131|100|DraftKings|-122|FanDuel||
 Craig Porter Jr.|blk|0.5|140|-195|Unibet
@@ -243,28 +243,28 @@ Craig Porter Jr.|ra|6.5|108|-142|DraftKings|110|FanDuel|-140|FanDuel
 Craig Porter Jr.|reb|3.5|107|-140|DraftKings|123|BetRivers|-138|FanDuel
 Craig Porter Jr.|sb|1.5|150|-210|Unibet
 Craig Porter Jr.|stl|0.5|-130|-104|Unibet
-Danny Wolf|3pm|1.5|102|-134|DraftKings|||-115|BetMGM
-Danny Wolf|ast|1.5|-186|135|BetRivers
-Danny Wolf|blk|0.5|148|-205|Unibet
+Danny Wolf|3pm|1.5|-102|-129|DraftKings|||-115|BetMGM
+Danny Wolf|ast|1.5|-188|146|FanDuel|-180|BetRivers||
+Danny Wolf|blk|0.5|143|-200|Unibet
 Danny Wolf|pa|10.5|-120|-110|Fanatics
-Danny Wolf|pra|16.5|-112|-117|DraftKings|-102|FanDuel||
-Danny Wolf|pr|13.5|-130|-101|DraftKings
+Danny Wolf|pra|16.5|-116|-113|DraftKings|100|FanDuel||
+Danny Wolf|pr|14.5|-102|-129|DraftKings|100|Fanatics|-114|Unibet
 Danny Wolf|pts|8.5|-107|-119|DraftKings|||-105|BetMGM
-Danny Wolf|ra|7.5|-115|-115|Fanatics|||-108|Unibet
-Danny Wolf|reb|5.5|-108|-121|DraftKings|104|FanDuel|-113|BetRivers
-Danny Wolf|sb|1.5|175|-250|Unibet
-Danny Wolf|stl|0.5|-114|-118|Unibet
-Darius Acuff Jr.|3pm|2.5|-108|-121|DraftKings|||-104|FanDuel
-Darius Acuff Jr.|ast|7.5|112|-148|DraftKings|||-137|BetRivers
-Darius Acuff Jr.|blk|0.5|195|-278|Unibet
-Darius Acuff Jr.|pa|30.5|-119|-110|DraftKings
-Darius Acuff Jr.|pra|34.5|-109|-121|DraftKings|-105|Fanatics|-106|FanDuel
-Darius Acuff Jr.|pr|26.5|-125|-105|DraftKings|-120|Fanatics||
-Darius Acuff Jr.|pts|23.5|-115|-111|DraftKings
-Darius Acuff Jr.|ra|10.5|-114|-116|DraftKings|||-104|FanDuel
-Darius Acuff Jr.|reb|3.5|106|-140|DraftKings|118|BetRivers|-138|FanDuel
+Danny Wolf|ra|7.5|-115|-115|Fanatics|||-109|Unibet
+Danny Wolf|reb|5.5|-108|-121|DraftKings|102|FanDuel|-114|BetRivers
+Danny Wolf|sb|1.5|170|-240|Unibet
+Danny Wolf|stl|0.5|-115|-118|Unibet
+Darius Acuff Jr.|3pm|2.5|-112|-117|DraftKings|||-105|BetRivers
+Darius Acuff Jr.|ast|7.5|109|-143|DraftKings|112|FanDuel|-137|BetRivers
+Darius Acuff Jr.|blk|0.5|200|-286|Unibet
+Darius Acuff Jr.|pa|30.5|-123|-107|DraftKings|-120|Fanatics||
+Darius Acuff Jr.|pra|34.5|-113|-117|DraftKings|-110|BetRivers|-113|FanDuel
+Darius Acuff Jr.|pr|26.5|-124|-107|DraftKings|-120|Fanatics|-102|FanDuel
+Darius Acuff Jr.|pts|23.5|-109|-116|DraftKings|||-111|FanDuel
+Darius Acuff Jr.|ra|10.5|-117|-113|DraftKings|-110|Fanatics||
+Darius Acuff Jr.|reb|3.5|102|-134|DraftKings|122|FanDuel||
 Darius Acuff Jr.|sb|1.5|128|-175|Unibet
-Darius Acuff Jr.|stl|0.5|-210|150|Unibet
+Darius Acuff Jr.|stl|0.5|-215|155|Unibet
 Darius Garland|3pm|2.5|137|-182|DraftKings|140|Fanatics|-174|FanDuel
 Darius Garland|ast|6.5|-101|-130|DraftKings|||-106|BetRivers
 Darius Garland|pa|23.5|-122|-108|DraftKings|-114|FanDuel||
@@ -275,7 +275,7 @@ Darius Garland|ra|8.5|-107|-123|DraftKings|||-105|Fanatics
 Darius Garland|reb|2.5|136|-174|FanDuel
 Darius Garland|stl|0.5|-180|130|Unibet
 Davion Mitchell|3pm|1.5|-109|-120|DraftKings|||110|BetMGM
-Davion Mitchell|ast|7.5|-129|-102|DraftKings|-113|BetRivers|105|Fanatics
+Davion Mitchell|ast|7.5|-129|-102|DraftKings|-113|BetRivers|105|BetMGM
 Davion Mitchell|blk|0.5|128|-175|Unibet
 Davion Mitchell|pa|19.5|-128|-103|DraftKings
 Davion Mitchell|pra|22.5|-125|-105|DraftKings
@@ -285,16 +285,16 @@ Davion Mitchell|ra|10.5|-120|-110|DraftKings|-105|Unibet||
 Davion Mitchell|reb|2.5|-135|102|DraftKings|-125|BetMGM||
 Davion Mitchell|sb|1.5|-115|-117|Unibet
 Davion Mitchell|stl|1.5|168|-227|DraftKings|194|FanDuel||
-Day'Ron Sharpe|ast|3.5|-136|103|DraftKings|-122|FanDuel||
-Day'Ron Sharpe|blk|1.5|175|-245|Unibet
-Day'Ron Sharpe|pa|13.5|-105|-125|DraftKings|-102|FanDuel|-120|Fanatics
-Day'Ron Sharpe|pra|22.5|-109|-121|DraftKings|-108|FanDuel|-117|BetRivers
-Day'Ron Sharpe|pr|18.5|-109|-121|DraftKings|100|BetMGM|-110|Unibet
-Day'Ron Sharpe|pts|9.5|-107|-119|DraftKings|-106|FanDuel|-114|BetRivers
-Day'Ron Sharpe|ra|12.5|-118|-111|DraftKings|-115|Fanatics|-108|FanDuel
-Day'Ron Sharpe|reb|8.5|-122|-107|DraftKings|-110|BetMGM|-102|FanDuel
-Day'Ron Sharpe|sb|2.5|120|-165|Unibet
-Day'Ron Sharpe|stl|1.5|171|-231|DraftKings|178|FanDuel||
+Day'Ron Sharpe|ast|3.5|-136|103|DraftKings|-125|BetMGM||
+Day'Ron Sharpe|blk|0.5|-245|175|Unibet
+Day'Ron Sharpe|pa|13.5|-105|-125|DraftKings|||-120|FanDuel
+Day'Ron Sharpe|pra|22.5|-109|-121|DraftKings|||-113|FanDuel
+Day'Ron Sharpe|pr|18.5|-109|-121|DraftKings|100|BetMGM|-113|FanDuel
+Day'Ron Sharpe|pts|9.5|-107|-119|DraftKings|||-114|BetRivers
+Day'Ron Sharpe|ra|12.5|-118|-111|DraftKings|-115|Fanatics|-104|FanDuel
+Day'Ron Sharpe|reb|8.5|-129|-102|DraftKings|-105|BetMGM||
+Day'Ron Sharpe|sb|2.5|120|-162|Unibet
+Day'Ron Sharpe|stl|1.5|171|-231|DraftKings|174|FanDuel||
 De'Andre Hunter|3pm|1.5|-123|-107|DraftKings|-110|Fanatics||
 De'Andre Hunter|ast|1.5|-108|-125|BetRivers
 De'Andre Hunter|pa|13.5|-132|100|FanDuel
@@ -304,14 +304,17 @@ De'Andre Hunter|pts|12.5|-110|-116|DraftKings|-105|Fanatics||
 De'Andre Hunter|ra|5.5|-125|-105|Fanatics|||-103|Unibet
 De'Andre Hunter|reb|4.5|120|-159|DraftKings|124|FanDuel|-150|BetMGM
 De'Andre Hunter|stl|0.5|-136|100|Unibet
-Dejounte Murray|3pm|1.5|169|-226|DraftKings|178|FanDuel||
-Dejounte Murray|ast|3.5|-112|-118|DraftKings|-106|FanDuel|100|BetRivers
-Dejounte Murray|pa|15.5|-109|-121|DraftKings|100|Fanatics||
-Dejounte Murray|pra|19.5|-104|-127|DraftKings|||-114|BetRivers
-Dejounte Murray|pr|15.5|-109|-120|DraftKings|105|Fanatics|-113|Unibet
+DeAndre Jordan|pr|8.5|-105|-125|Fanatics
+DeAndre Jordan|pts|3.5|-115|-115|Fanatics
+DeAndre Jordan|reb|4.5|-125|-105|Fanatics
+Dejounte Murray|3pm|1.5|169|-226|DraftKings|182|FanDuel||
+Dejounte Murray|ast|3.5|-112|-118|DraftKings|-108|FanDuel|-110|BetMGM
+Dejounte Murray|pa|15.5|-109|-121|DraftKings|-105|BetMGM|-120|FanDuel
+Dejounte Murray|pra|19.5|-104|-127|DraftKings|||-118|BetRivers
+Dejounte Murray|pr|15.5|-109|-120|DraftKings|100|Fanatics|-114|Unibet
 Dejounte Murray|pts|11.5|-116|-110|DraftKings|-110|BetMGM||
-Dejounte Murray|ra|7.5|108|-142|DraftKings|115|Fanatics|-136|Unibet
-Dejounte Murray|reb|3.5|-109|-121|DraftKings|105|BetMGM||
+Dejounte Murray|ra|7.5|108|-142|DraftKings|110|Fanatics||
+Dejounte Murray|reb|3.5|-112|-117|DraftKings|105|BetMGM||
 Dejounte Murray|stl|0.5|-230|163|Unibet
 Dennis Schroder|3pm|1.5|165|-235|Fanatics
 Dennis Schroder|ast|4.5|-135|100|Fanatics
@@ -333,15 +336,15 @@ Desmond Bane|ra|6.5|-137|104|DraftKings|||116|FanDuel
 Desmond Bane|reb|3.5|-108|-122|DraftKings|100|Fanatics|-115|BetRivers
 Desmond Bane|sb|1.5|123|-167|Unibet
 Desmond Bane|stl|0.5|-165|120|Unibet
-Devin Booker|3pm|2.5|112|-148|DraftKings|115|BetRivers|-138|FanDuel
-Devin Booker|ast|4.5|-138|105|DraftKings|-127|BetRivers|120|BetMGM
-Devin Booker|pa|32.5|-125|-105|DraftKings
-Devin Booker|pra|36.5|-112|-118|DraftKings|-108|FanDuel|-114|BetRivers
-Devin Booker|pr|31.5|-109|-120|DraftKings|-105|BetMGM|-112|Unibet
-Devin Booker|pts|27.5|-123|-104|DraftKings|-120|BetMGM||
+Devin Booker|3pm|2.5|112|-148|DraftKings|||-125|FanDuel
+Devin Booker|ast|4.5|-133|101|DraftKings|-124|Unibet|120|BetMGM
+Devin Booker|pa|33.5|-106|-125|DraftKings|-105|Fanatics|-110|Unibet
+Devin Booker|pra|36.5|-112|-118|DraftKings|-108|FanDuel|-108|BetRivers
+Devin Booker|pr|31.5|-109|-120|DraftKings|-105|Fanatics|-105|Unibet
+Devin Booker|pts|28.5|-104|-123|DraftKings|100|BetMGM|-107|Unibet
 Devin Booker|ra|7.5|-143|109|DraftKings|-136|Unibet|114|FanDuel
-Devin Booker|reb|2.5|-176|133|DraftKings|-165|BetMGM||
-Devin Booker|stl|0.5|-148|108|Unibet
+Devin Booker|reb|3.5|133|-177|DraftKings
+Devin Booker|stl|0.5|-150|110|Unibet
 Devin Vassell|3pm|1.5|-126|-104|DraftKings|-115|Fanatics|100|BetRivers
 Devin Vassell|ast|2.5|-119|-110|DraftKings|||-102|FanDuel
 Devin Vassell|blk|0.5|148|-205|Unibet
@@ -353,14 +356,14 @@ Devin Vassell|ra|6.5|116|-153|DraftKings|||-121|Unibet
 Devin Vassell|reb|3.5|100|-131|DraftKings|105|BetMGM|-106|BetRivers
 Devin Vassell|sb|1.5|-114|-118|Unibet
 Devin Vassell|stl|1.5|146|-195|DraftKings|163|Unibet||
-Domantas Sabonis|ast|3.5|-138|105|DraftKings|-132|FanDuel||
-Domantas Sabonis|pa|18.5|-104|-127|DraftKings|||-125|Fanatics
-Domantas Sabonis|pra|30.5|-113|-116|DraftKings|-104|FanDuel||
-Domantas Sabonis|pr|26.5|-114|-115|DraftKings|-104|FanDuel||
-Domantas Sabonis|pts|14.5|-103|-124|DraftKings|100|Fanatics|-122|FanDuel
-Domantas Sabonis|ra|15.5|-128|-103|DraftKings|-115|FanDuel||
-Domantas Sabonis|reb|11.5|-134|102|DraftKings|-120|Fanatics||
-Domantas Sabonis|stl|0.5|-127|-108|Unibet
+Domantas Sabonis|ast|3.5|-145|110|DraftKings|-132|FanDuel||
+Domantas Sabonis|pa|18.5|-107|-124|DraftKings|100|Fanatics||
+Domantas Sabonis|pra|30.5|-115|-114|DraftKings|-104|BetRivers||
+Domantas Sabonis|pr|26.5|-115|-115|DraftKings|-104|Unibet||
+Domantas Sabonis|pts|14.5|103|-131|DraftKings|||-130|FanDuel
+Domantas Sabonis|ra|16.5|102|-134|DraftKings
+Domantas Sabonis|reb|11.5|-134|102|DraftKings|-113|FanDuel||
+Domantas Sabonis|stl|0.5|-124|-109|Unibet
 Donovan Mitchell|3pm|2.5|-120|-109|DraftKings|||105|BetMGM
 Donovan Mitchell|ast|4.5|-161|122|DraftKings|-150|Fanatics||
 Donovan Mitchell|pa|30.5|-124|-106|DraftKings
@@ -401,14 +404,14 @@ Dyson Daniels|reb|8.5|-126|-104|DraftKings|-120|BetMGM|102|FanDuel
 Dyson Daniels|sb|2.5|-148|108|Unibet
 Dyson Daniels|stl|2.5|-113|-118|DraftKings|102|FanDuel||
 Egor Demin|3pm|1.5|-120|-110|Fanatics
-Egor Demin|ast|2.5|118|-159|BetRivers
-Egor Demin|pa|10.5|-128|-104|FanDuel
+Egor Demin|ast|2.5|120|-162|BetRivers
+Egor Demin|pa|10.5|-120|-110|FanDuel
 Egor Demin|pra|12.5|-120|-110|Fanatics
-Egor Demin|pr|11.5|110|-150|Unibet
+Egor Demin|pr|11.5|108|-148|Unibet
 Egor Demin|pts|8.5|-110|-120|Fanatics
-Egor Demin|ra|4.5|105|-141|Unibet
-Egor Demin|reb|1.5|-162|120|BetRivers
-Egor Demin|stl|0.5|-118|-114|Unibet
+Egor Demin|ra|4.5|104|-141|Unibet
+Egor Demin|reb|1.5|-156|122|FanDuel
+Egor Demin|stl|0.5|-117|-115|Unibet
 Evan Mobley|3pm|1.5|125|-166|DraftKings|||-150|FanDuel
 Evan Mobley|ast|3.5|112|-147|DraftKings|118|BetRivers|-140|BetMGM
 Evan Mobley|blk|0.5|-205|148|Unibet
@@ -422,13 +425,13 @@ Evan Mobley|sb|1.5|-130|-104|Unibet
 Evan Mobley|stl|0.5|-132|-103|Unibet
 Giannis Antetokounmpo|3pm|0.5|-120|-110|DraftKings|-107|Unibet||
 Giannis Antetokounmpo|ast|4.5|-158|120|DraftKings|-150|BetMGM||
-Giannis Antetokounmpo|blk|1.5|138|-184|DraftKings|148|FanDuel||
-Giannis Antetokounmpo|pa|30.5|-117|-112|DraftKings|||-110|BetMGM
-Giannis Antetokounmpo|pra|43.5|-113|-117|DraftKings|-110|Fanatics|-113|BetRivers
+Giannis Antetokounmpo|blk|1.5|142|-190|DraftKings|152|FanDuel||
+Giannis Antetokounmpo|pa|30.5|-117|-112|DraftKings|||-105|BetMGM
+Giannis Antetokounmpo|pra|43.5|-113|-117|DraftKings|-108|FanDuel|-113|BetRivers
 Giannis Antetokounmpo|pr|38.5|-106|-124|DraftKings|||-117|Unibet
-Giannis Antetokounmpo|pts|25.5|-112|-113|DraftKings|||-108|FanDuel
+Giannis Antetokounmpo|pts|25.5|-112|-113|DraftKings|||-104|FanDuel
 Giannis Antetokounmpo|ra|17.5|-113|-117|DraftKings|100|BetMGM||
-Giannis Antetokounmpo|reb|12.5|-110|-120|DraftKings|105|BetMGM||
+Giannis Antetokounmpo|reb|12.5|-106|-125|DraftKings|105|BetMGM||
 Giannis Antetokounmpo|sb|2.5|120|-162|Unibet
 Giannis Antetokounmpo|stl|0.5|-205|148|Unibet
 Grant Williams|3pm|1.5|136|-181|DraftKings|145|Fanatics|-175|BetRivers
@@ -447,17 +450,17 @@ Grayson Allen|pts|13.5|-105|-121|DraftKings|||-114|BetRivers
 Grayson Allen|ra|6.5|112|-147|DraftKings|118|FanDuel||
 Grayson Allen|reb|3.5|107|-141|DraftKings|115|Fanatics||
 Grayson Allen|stl|1.5|180|-244|DraftKings|||-240|FanDuel
-Isaiah Hartenstein|3pm|0.5|164|-219|DraftKings|170|Fanatics||
-Isaiah Hartenstein|ast|3.5|-101|-130|DraftKings|110|BetRivers|-125|BetMGM
+Isaiah Hartenstein|3pm|0.5|164|-219|DraftKings|165|Fanatics||
+Isaiah Hartenstein|ast|3.5|-101|-130|DraftKings|112|BetRivers|-125|BetMGM
 Isaiah Hartenstein|blk|0.5|-113|-120|Unibet
 Isaiah Hartenstein|pa|14.5|-106|-124|DraftKings
-Isaiah Hartenstein|pra|26.5|-105|-126|DraftKings
+Isaiah Hartenstein|pra|26.5|-104|-126|DraftKings
 Isaiah Hartenstein|pr|22.5|-113|-117|DraftKings
 Isaiah Hartenstein|pts|10.5|-114|-112|DraftKings|100|BetMGM||
 Isaiah Hartenstein|ra|15.5|101|-133|DraftKings
-Isaiah Hartenstein|reb|11.5|-116|-113|DraftKings|100|BetMGM||
-Isaiah Hartenstein|sb|1.5|-114|-118|Unibet
-Isaiah Hartenstein|stl|0.5|-190|138|Unibet
+Isaiah Hartenstein|reb|11.5|-116|-113|DraftKings|100|FanDuel||
+Isaiah Hartenstein|sb|1.5|-113|-120|Unibet
+Isaiah Hartenstein|stl|0.5|-186|135|Unibet
 Ivica Zubac|ast|1.5|-167|123|BetRivers|-165|Unibet||
 Ivica Zubac|blk|0.5|135|-186|Unibet
 Ivica Zubac|pa|14.5|100|-135|Fanatics|||-117|Unibet
@@ -481,29 +484,29 @@ Jaden McDaniels|sb|1.5|-175|125|Unibet
 Jaden McDaniels|stl|1.5|156|-209|DraftKings|162|FanDuel||
 Jake LaRavia|3pm|0.5|-155|115|Fanatics|||123|BetRivers
 Jake LaRavia|blk|0.5|104|-141|Unibet
-Jake LaRavia|pr|11.5|-104|-127|DraftKings|105|Unibet||
-Jake LaRavia|pts|6.5|-116|-110|DraftKings|-105|Fanatics||
-Jake LaRavia|reb|4.5|-104|-126|DraftKings|102|BetRivers||
-Jake LaRavia|sb|1.5|-129|-106|Unibet
-Jake LaRavia|stl|1.5|174|-240|FanDuel
-Jalen Brunson|3pm|2.5|127|-168|DraftKings|140|Fanatics||
-Jalen Brunson|ast|5.5|-137|104|DraftKings|||112|BetRivers
-Jalen Brunson|pa|31.5|-107|-123|DraftKings|-105|Unibet|-118|FanDuel
-Jalen Brunson|pra|34.5|-105|-126|DraftKings|||-122|FanDuel
-Jalen Brunson|pr|27.5|-125|-106|DraftKings|-115|Unibet||
-Jalen Brunson|pts|25.5|-104|-122|DraftKings
-Jalen Brunson|ra|8.5|-118|-111|DraftKings|||-102|FanDuel
-Jalen Brunson|reb|2.5|-118|-111|DraftKings|||-108|FanDuel
-Jalen Brunson|stl|0.5|-200|145|Unibet
-Jalen Green|3pm|1.5|-157|119|DraftKings|-135|BetMGM|124|FanDuel
-Jalen Green|ast|3.5|118|-155|DraftKings
+Jake LaRavia|pr|10.5|-129|-102|DraftKings|-115|Fanatics||
+Jake LaRavia|pts|6.5|-108|-118|DraftKings|-105|Fanatics||
+Jake LaRavia|reb|4.5|108|-143|DraftKings|||-137|BetRivers
+Jake LaRavia|sb|1.5|-129|-105|Unibet
+Jake LaRavia|stl|1.5|174|-245|FanDuel
+Jalen Brunson|3pm|2.5|125|-165|DraftKings|140|Fanatics||
+Jalen Brunson|ast|5.5|-142|108|DraftKings|-140|BetMGM|110|Fanatics
+Jalen Brunson|pa|31.5|-108|-122|DraftKings|||100|Unibet
+Jalen Brunson|pra|34.5|-106|-124|DraftKings|||-110|Fanatics
+Jalen Brunson|pr|27.5|-123|-107|DraftKings|-122|FanDuel|114|Unibet
+Jalen Brunson|pts|24.5|-123|-103|DraftKings|||120|BetRivers
+Jalen Brunson|ra|8.5|-122|-107|DraftKings|-120|BetMGM|100|Fanatics
+Jalen Brunson|reb|2.5|-120|-110|DraftKings|||100|BetMGM
+Jalen Brunson|stl|0.5|-205|148|Unibet
+Jalen Green|3pm|1.5|-170|128|DraftKings|-125|BetMGM||
+Jalen Green|ast|3.5|122|-160|DraftKings|125|Fanatics||
 Jalen Green|blk|0.5|195|-278|Unibet
-Jalen Green|pa|20.5|-114|-115|DraftKings|-103|Unibet|-112|FanDuel
-Jalen Green|pra|23.5|-122|-108|DraftKings|-114|BetRivers||
-Jalen Green|pr|20.5|-114|-115|DraftKings|-113|Unibet|-114|FanDuel
+Jalen Green|pa|20.5|-112|-117|DraftKings|-103|Unibet|-114|FanDuel
+Jalen Green|pra|23.5|-122|-107|DraftKings|-114|BetRivers||
+Jalen Green|pr|20.5|-113|-116|DraftKings|-110|Fanatics|-111|FanDuel
 Jalen Green|pts|17.5|-104|-122|DraftKings
-Jalen Green|ra|6.5|-112|-117|DraftKings|102|FanDuel||
-Jalen Green|reb|3.5|117|-155|DraftKings|120|Fanatics|-134|Unibet
+Jalen Green|ra|6.5|-111|-118|DraftKings|110|BetMGM||
+Jalen Green|reb|3.5|118|-156|DraftKings|120|FanDuel|-134|Unibet
 Jalen Green|sb|1.5|117|-159|Unibet
 Jalen Green|stl|0.5|-225|160|Unibet
 Jalen Suggs|3pm|2.5|127|-168|DraftKings|140|BetMGM||
@@ -539,15 +542,15 @@ James Harden|ra|11.5|-134|102|DraftKings|-118|Unibet||
 James Harden|reb|4.5|-110|-120|DraftKings|100|Fanatics|-118|BetMGM
 James Harden|sb|1.5|120|-162|Unibet
 James Harden|stl|0.5|-200|145|Unibet
-Jared McCain|3pm|2.5|-137|104|DraftKings|-135|Fanatics|108|FanDuel
+Jared McCain|3pm|2.5|-143|109|DraftKings|-140|BetMGM|110|BetRivers
 Jared McCain|ast|2.5|134|-177|DraftKings
-Jared McCain|pa|19.5|-123|-107|DraftKings|-118|Unibet||
-Jared McCain|pra|23.5|-107|-123|DraftKings|-106|Unibet|-112|FanDuel
-Jared McCain|pr|20.5|-123|-107|DraftKings|-120|BetMGM||
-Jared McCain|pts|17.5|-114|-111|DraftKings|||-105|BetMGM
-Jared McCain|ra|5.5|-103|-128|DraftKings|112|Unibet||
-Jared McCain|reb|3.5|124|-163|DraftKings|130|Fanatics|-155|Unibet
-Jared McCain|stl|0.5|-157|114|Unibet
+Jared McCain|pa|19.5|-123|-107|DraftKings|||102|Unibet
+Jared McCain|pra|23.5|-107|-123|DraftKings|||-107|Unibet
+Jared McCain|pr|20.5|-123|-107|DraftKings
+Jared McCain|pts|17.5|-114|-111|DraftKings|||100|BetRivers
+Jared McCain|ra|5.5|-103|-128|DraftKings|100|Fanatics|-127|Unibet
+Jared McCain|reb|3.5|124|-163|DraftKings|130|Fanatics|-137|BetRivers
+Jared McCain|stl|0.5|-165|120|Unibet
 Jarrett Allen|ast|1.5|-139|105|DraftKings|-129|BetRivers||
 Jarrett Allen|blk|0.5|-175|125|Unibet
 Jarrett Allen|pa|15.5|-101|-130|DraftKings|||-122|Unibet
@@ -558,30 +561,30 @@ Jarrett Allen|ra|10.5|103|-136|DraftKings|||-124|Unibet
 Jarrett Allen|reb|8.5|-103|-128|DraftKings|105|BetMGM|-113|BetRivers
 Jarrett Allen|sb|1.5|-136|100|Unibet
 Jarrett Allen|stl|0.5|-165|120|Unibet
-Jeremiah Fears|3pm|1.5|174|-233|DraftKings|||-205|Unibet
-Jeremiah Fears|ast|5.5|-110|-119|DraftKings|||-110|BetMGM
+Jeremiah Fears|3pm|1.5|166|-222|DraftKings|||-190|BetMGM
+Jeremiah Fears|ast|5.5|-106|-124|DraftKings|||-110|BetMGM
 Jeremiah Fears|blk|0.5|138|-190|Unibet
-Jeremiah Fears|pa|23.5|-107|-123|DraftKings|-105|BetMGM|-114|Unibet
-Jeremiah Fears|pra|27.5|-115|-114|DraftKings|-105|Fanatics|-111|BetMGM
-Jeremiah Fears|pr|21.5|-117|-112|DraftKings|-105|Fanatics|-110|BetMGM
-Jeremiah Fears|pts|17.5|-105|-121|DraftKings|102|FanDuel|-109|BetRivers
-Jeremiah Fears|ra|9.5|-128|-103|DraftKings|-125|Fanatics|105|Unibet
-Jeremiah Fears|reb|4.5|113|-148|DraftKings|130|FanDuel|-134|BetRivers
-Jeremiah Fears|sb|1.5|-118|-114|Unibet
-Jeremiah Fears|stl|1.5|149|-200|DraftKings|178|FanDuel||
-Jordan Poole|3pm|1.5|135|-178|DraftKings|136|FanDuel|-140|BetMGM
-Jordan Poole|pts|8.5|-110|-116|DraftKings|||-108|FanDuel
-Josh Hart|3pm|1.5|106|-140|FanDuel|112|BetRivers||
-Josh Hart|ast|5.5|116|-154|FanDuel|118|BetRivers||
+Jeremiah Fears|pa|22.5|-126|-105|DraftKings|-105|BetMGM|-104|FanDuel
+Jeremiah Fears|pra|27.5|-111|-118|DraftKings|100|Fanatics|-115|FanDuel
+Jeremiah Fears|pr|21.5|-117|-112|DraftKings|-106|FanDuel||
+Jeremiah Fears|pts|17.5|-104|-122|DraftKings|102|FanDuel||
+Jeremiah Fears|ra|9.5|-128|-103|DraftKings|-120|Fanatics|100|BetMGM
+Jeremiah Fears|reb|4.5|112|-148|DraftKings|132|FanDuel||
+Jeremiah Fears|sb|1.5|-120|-113|Unibet
+Jeremiah Fears|stl|1.5|144|-193|DraftKings|178|FanDuel||
+Jordan Poole|3pm|1.5|134|-177|DraftKings|138|FanDuel|-155|BetMGM
+Jordan Poole|pts|8.5|-112|-114|DraftKings|-105|Fanatics||
+Josh Hart|3pm|1.5|-102|-130|FanDuel|110|BetRivers|-115|BetMGM
+Josh Hart|ast|5.5|116|-154|FanDuel|118|BetRivers|-140|BetMGM
 Josh Hart|blk|0.5|188|-265|Unibet
-Josh Hart|pa|15.5|-114|-114|FanDuel
-Josh Hart|pra|22.5|-125|-106|FanDuel|-120|Fanatics||
-Josh Hart|pr|17.5|-114|-114|FanDuel
-Josh Hart|pts|10.5|-102|-130|FanDuel|||-107|Unibet
-Josh Hart|ra|12.5|-106|-125|FanDuel|102|Unibet||
-Josh Hart|reb|6.5|-152|114|FanDuel|-139|BetRivers||
+Josh Hart|pa|15.5|-120|-110|FanDuel|-115|Fanatics|-105|BetMGM
+Josh Hart|pra|23.5|-110|-120|FanDuel|-106|BetRivers||
+Josh Hart|pr|17.5|-128|-104|FanDuel|-115|BetMGM||
+Josh Hart|pts|10.5|-104|-128|FanDuel|||-112|BetRivers
+Josh Hart|ra|12.5|-118|-112|FanDuel|102|Unibet||
+Josh Hart|reb|7.5|102|-136|FanDuel|110|Fanatics||
 Josh Hart|sb|1.5|-115|-117|Unibet
-Josh Hart|stl|1.5|154|-210|FanDuel|||-195|Unibet
+Josh Hart|stl|1.5|152|-205|FanDuel|||-195|Unibet
 Julian Champagnie|3pm|2.5|117|-155|DraftKings|138|FanDuel||
 Julian Champagnie|blk|0.5|160|-225|Unibet
 Julian Champagnie|pa|11.5|-104|-127|DraftKings
@@ -602,23 +605,23 @@ Julian Strawther|ra|4.5|-155|117|DraftKings|-140|Fanatics||
 Julian Strawther|reb|2.5|-151|115|DraftKings|||130|BetMGM
 Julian Strawther|stl|0.5|-137|102|Unibet
 Julius Randle|3pm|1.5|-116|-113|DraftKings|||100|BetMGM
-Julius Randle|ast|4.5|105|-138|DraftKings|110|BetMGM|-128|FanDuel
+Julius Randle|ast|4.5|102|-134|DraftKings|115|BetMGM|-125|FanDuel
 Julius Randle|pa|27.5|-114|-115|DraftKings|||-110|BetMGM
-Julius Randle|pra|34.5|-119|-110|DraftKings|-115|Fanatics|-105|BetMGM
-Julius Randle|pr|30.5|-106|-125|DraftKings|||-115|BetMGM
+Julius Randle|pra|34.5|-115|-114|DraftKings|||-105|BetMGM
+Julius Randle|pr|30.5|-106|-125|DraftKings|-104|FanDuel|-115|BetMGM
 Julius Randle|pts|22.5|-123|-103|DraftKings
-Julius Randle|ra|11.5|-108|-121|DraftKings|-104|FanDuel||
-Julius Randle|reb|6.5|-143|109|DraftKings|-135|Fanatics|115|BetMGM
+Julius Randle|ra|11.5|-108|-121|DraftKings|-105|BetMGM|-115|FanDuel
+Julius Randle|reb|6.5|-143|109|DraftKings|-134|Unibet|115|BetMGM
 Julius Randle|stl|0.5|-235|165|Unibet
-Karl-Anthony Towns|3pm|1.5|-123|-107|DraftKings|100|Fanatics||
-Karl-Anthony Towns|ast|3.5|-123|-107|DraftKings|-114|BetRivers|100|Fanatics
+Karl-Anthony Towns|3pm|1.5|-123|-107|DraftKings|105|BetMGM||
+Karl-Anthony Towns|ast|3.5|-134|102|DraftKings|-113|BetRivers||
 Karl-Anthony Towns|blk|0.5|-143|106|Unibet
-Karl-Anthony Towns|pa|24.5|-114|-116|DraftKings|-106|Unibet|-114|FanDuel
+Karl-Anthony Towns|pa|24.5|-113|-117|DraftKings|-103|Unibet|-114|FanDuel
 Karl-Anthony Towns|pra|38.5|-107|-123|DraftKings
-Karl-Anthony Towns|pr|34.5|-111|-119|DraftKings|-103|Unibet||
-Karl-Anthony Towns|pts|20.5|-112|-114|DraftKings|||-110|Fanatics
-Karl-Anthony Towns|ra|17.5|-102|-129|DraftKings
-Karl-Anthony Towns|reb|13.5|-105|-125|DraftKings|110|FanDuel||
+Karl-Anthony Towns|pr|34.5|-111|-119|DraftKings|100|Unibet||
+Karl-Anthony Towns|pts|20.5|-112|-114|DraftKings|-107|Unibet|-105|BetMGM
+Karl-Anthony Towns|ra|17.5|-107|-123|DraftKings
+Karl-Anthony Towns|reb|13.5|-105|-125|DraftKings|105|Fanatics||
 Karl-Anthony Towns|sb|1.5|-124|-109|Unibet
 Karl-Anthony Towns|stl|0.5|-175|128|Unibet
 Kasparas Jakucionis|3pm|1.5|140|-195|Fanatics
@@ -630,16 +633,17 @@ Kasparas Jakucionis|pts|8.5|-115|-115|Fanatics
 Kasparas Jakucionis|ra|6.5|110|-150|Fanatics
 Kasparas Jakucionis|reb|2.5|-140|107|DraftKings|-115|BetMGM|110|FanDuel
 Kasparas Jakucionis|stl|0.5|-141|105|Unibet
-Keegan Murray|3pm|0.5|-245|170|Fanatics
-Keegan Murray|blk|0.5|-117|-117|Unibet
-Keegan Murray|pa|9.5|-135|100|Fanatics
-Keegan Murray|pra|13.5|-127|-104|DraftKings|-110|Fanatics||
-Keegan Murray|pr|12.5|-111|-119|DraftKings|107|Unibet||
-Keegan Murray|pts|8.5|-128|101|DraftKings|-113|BetRivers||
-Keegan Murray|ra|4.5|-125|-105|Fanatics
-Keegan Murray|reb|3.5|105|-139|DraftKings|120|BetRivers|-132|FanDuel
-Keegan Murray|sb|1.5|105|-141|Unibet
-Keegan Murray|stl|0.5|-143|106|Unibet
+Keegan Murray|3pm|1.5|120|-154|FanDuel
+Keegan Murray|ast|1.5|100|-128|FanDuel
+Keegan Murray|blk|0.5|-150|110|Unibet
+Keegan Murray|pa|12.5|-106|-125|FanDuel
+Keegan Murray|pra|17.5|-105|-126|DraftKings
+Keegan Murray|pr|15.5|-110|-119|DraftKings|100|FanDuel||
+Keegan Murray|pts|11.5|-102|-125|DraftKings
+Keegan Murray|ra|5.5|-140|110|FanDuel
+Keegan Murray|reb|3.5|-160|121|DraftKings
+Keegan Murray|sb|1.5|-132|-103|Unibet
+Keegan Murray|stl|0.5|-186|135|Unibet
 Kel'el Ware|3pm|1.5|160|-213|DraftKings|||-152|BetRivers
 Kel'el Ware|ast|1.5|-130|-101|DraftKings|||120|BetMGM
 Kel'el Ware|blk|1.5|122|-163|DraftKings|138|FanDuel||
@@ -662,15 +666,15 @@ Kelly Oubre Jr.|ra|5.5|-111|-119|DraftKings|105|BetMGM||
 Kelly Oubre Jr.|reb|4.5|117|-154|DraftKings|118|FanDuel|-150|FanDuel
 Kelly Oubre Jr.|sb|2.5|133|-182|Unibet
 Kelly Oubre Jr.|stl|0.5|-220|155|Unibet
-Kenrich Williams|3pm|1.5|116|-153|DraftKings|120|BetRivers|-125|BetMGM
+Kenrich Williams|3pm|1.5|116|-153|DraftKings|123|BetRivers|-140|BetMGM
 Kenrich Williams|ast|2.5|143|-190|DraftKings
 Kenrich Williams|pa|10.5|-124|-106|DraftKings
-Kenrich Williams|pra|15.5|-116|-113|DraftKings|-114|FanDuel||
-Kenrich Williams|pr|13.5|-108|-122|DraftKings|||-111|BetMGM
-Kenrich Williams|pts|8.5|-114|-112|DraftKings|||-105|Fanatics
-Kenrich Williams|ra|6.5|-123|-107|DraftKings|-110|Fanatics||
-Kenrich Williams|reb|4.5|-111|-118|DraftKings|105|Fanatics||
-Kenrich Williams|stl|0.5|-143|107|Unibet
+Kenrich Williams|pra|15.5|-116|-113|DraftKings|-113|FanDuel|-109|BetRivers
+Kenrich Williams|pr|13.5|-108|-122|DraftKings|||-105|BetMGM
+Kenrich Williams|pts|8.5|-114|-112|DraftKings|||-104|BetRivers
+Kenrich Williams|ra|6.5|-123|-107|DraftKings|-115|Fanatics||
+Kenrich Williams|reb|4.5|-111|-118|DraftKings|106|FanDuel|-110|BetRivers
+Kenrich Williams|stl|0.5|-150|110|Unibet
 Kevin Porter Jr.|3pm|0.5|-170|125|Fanatics|||140|BetRivers
 Kevin Porter Jr.|ast|2.5|-176|133|DraftKings
 Kevin Porter Jr.|pa|14.5|-126|-104|DraftKings|-125|Fanatics|-102|FanDuel
@@ -681,9 +685,9 @@ Kevin Porter Jr.|ra|6.5|-118|-111|DraftKings|-115|Fanatics|-106|FanDuel
 Kevin Porter Jr.|reb|3.5|-108|-122|DraftKings|100|Fanatics||
 Kevin Porter Jr.|stl|0.5|-195|140|Unibet
 Khaman Maluach|blk|0.5|-225|160|Unibet
-Khaman Maluach|pr|14.5|-109|-120|DraftKings|-104|FanDuel|-113|Unibet
-Khaman Maluach|pts|7.5|-104|-123|DraftKings|102|FanDuel|-118|BetRivers
-Khaman Maluach|reb|7.5|110|-145|DraftKings|||-141|BetRivers
+Khaman Maluach|pr|14.5|-114|-115|DraftKings|-110|FanDuel|-113|Unibet
+Khaman Maluach|pts|7.5|-104|-123|DraftKings|-102|FanDuel|-118|BetMGM
+Khaman Maluach|reb|7.5|106|-140|DraftKings|110|Fanatics||
 Kingston Flemings|3pm|0.5|-192|145|DraftKings|-185|Fanatics|148|BetRivers
 Kingston Flemings|ast|6.5|112|-148|DraftKings|115|BetMGM|-137|BetRivers
 Kingston Flemings|blk|0.5|200|-286|Unibet
@@ -698,11 +702,11 @@ Kingston Flemings|stl|1.5|133|-182|Unibet
 Klay Thompson|3pm|3.5|106|-140|DraftKings|110|Fanatics|-136|FanDuel
 Klay Thompson|ast|1.5|-110|-122|BetRivers
 Klay Thompson|blk|0.5|-114|-118|Unibet
-Klay Thompson|pa|14.5|-120|-110|Fanatics
-Klay Thompson|pra|16.5|-130|-102|FanDuel|-125|Fanatics||
-Klay Thompson|pr|15.5|-105|-125|Fanatics
-Klay Thompson|pts|12.5|-122|-104|DraftKings|-115|BetMGM||
-Klay Thompson|ra|3.5|-125|-105|Fanatics|||-104|Unibet
+Klay Thompson|pa|14.5|-110|-120|Fanatics
+Klay Thompson|pra|17.5|100|-128|FanDuel|||-118|BetRivers
+Klay Thompson|pr|15.5|100|-135|Fanatics
+Klay Thompson|pts|13.5|-103|-124|DraftKings|||-117|BetRivers
+Klay Thompson|ra|3.5|-120|-110|Fanatics|||-104|Unibet
 Klay Thompson|reb|2.5|135|-186|BetRivers
 Klay Thompson|sb|1.5|138|-190|Unibet
 Klay Thompson|stl|0.5|100|-134|Unibet
@@ -735,72 +739,75 @@ Luguentz Dort|pts|11.5|-112|-114|DraftKings|||-110|BetMGM
 Luguentz Dort|ra|5.5|-112|-117|DraftKings|||-115|Fanatics
 Luguentz Dort|reb|3.5|-128|-103|DraftKings|-125|Fanatics|105|BetMGM
 Luguentz Dort|stl|1.5|170|-230|DraftKings|198|FanDuel||
-Luka Doncic|3pm|4.5|-108|-125|BetRivers
-Luka Doncic|ast|7.5|-104|-130|BetRivers
-Luka Doncic|blk|0.5|100|-136|Unibet
-Luka Doncic|pa|40.5|-114|-118|Unibet
-Luka Doncic|pra|47.5|-108|-125|BetRivers
-Luka Doncic|pr|39.5|-113|-120|Unibet
-Luka Doncic|pts|32.5|-121|-112|BetRivers
-Luka Doncic|ra|13.5|-127|-108|Unibet
-Luka Doncic|reb|6.5|-103|-134|BetRivers
-Luka Doncic|sb|1.5|-195|140|Unibet
-Luka Doncic|stl|1.5|108|-148|Unibet
+Luka Doncic|3pm|4.5|-112|-121|BetRivers
+Luka Doncic|ast|7.5|-108|-127|BetRivers|-107|Unibet|-125|Unibet
+Luka Doncic|blk|0.5|-103|-132|Unibet
+Luka Doncic|pa|40.5|-124|-109|Unibet
+Luka Doncic|pra|47.5|-117|-115|BetRivers
+Luka Doncic|pr|39.5|-122|-110|Unibet
+Luka Doncic|pts|32.5|-130|-104|BetRivers
+Luka Doncic|ra|13.5|-134|100|Unibet
+Luka Doncic|reb|6.5|-106|-129|BetRivers
+Luka Doncic|sb|1.5|-200|143|Unibet
+Luka Doncic|stl|1.5|105|-141|Unibet
 Marvin Bagley III|blk|0.5|120|-165|Unibet
 Marvin Bagley III|pr|10.5|-116|-113|DraftKings
 Marvin Bagley III|pts|6.5|-106|-120|DraftKings
 Marvin Bagley III|reb|3.5|-148|112|DraftKings
 Matisse Thybulle|3pm|1.5|130|-180|Fanatics|155|BetRivers||
 Matisse Thybulle|blk|0.5|-106|-129|Unibet
-Matisse Thybulle|pr|8.5|-102|-129|DraftKings|110|Fanatics||
-Matisse Thybulle|pts|5.5|-114|-112|DraftKings|-106|FanDuel|-110|BetMGM
-Matisse Thybulle|reb|2.5|-101|-130|DraftKings|100|BetMGM|-121|BetRivers
+Matisse Thybulle|pr|8.5|101|-134|DraftKings|105|Fanatics|-128|FanDuel
+Matisse Thybulle|pts|5.5|-117|-109|DraftKings|-110|Fanatics||
+Matisse Thybulle|reb|2.5|107|-140|DraftKings|||-118|FanDuel
 Matisse Thybulle|sb|2.5|-108|-127|Unibet
-Matisse Thybulle|stl|1.5|-153|115|DraftKings|-152|Unibet|120|FanDuel
+Matisse Thybulle|stl|1.5|-154|116|DraftKings|-152|Unibet|128|FanDuel
 Max Strus|3pm|1.5|-180|130|Fanatics
 Max Strus|pr|14.5|-115|-115|Fanatics
 Max Strus|pts|9.5|-115|-115|Fanatics
 Max Strus|reb|4.5|-120|-110|Fanatics
-Michael Porter Jr.|3pm|2.5|-132|100|DraftKings|-109|BetRivers||
+Maxime Raynaud|pr|11.5|-109|-121|DraftKings|-106|FanDuel|-120|Fanatics
+Maxime Raynaud|pts|6.5|-128|100|DraftKings|-125|Fanatics||
+Maxime Raynaud|reb|4.5|114|-150|DraftKings|115|Fanatics|-138|FanDuel
+Michael Porter Jr.|3pm|2.5|-127|-104|DraftKings|-105|BetMGM||
 Michael Porter Jr.|ast|1.5|-157|115|BetRivers|-155|Unibet||
 Michael Porter Jr.|blk|0.5|180|-250|Unibet
-Michael Porter Jr.|pa|19.5|-105|-125|Fanatics
-Michael Porter Jr.|pra|25.5|-121|-109|DraftKings|-107|BetRivers||
-Michael Porter Jr.|pr|23.5|-113|-117|DraftKings|-106|Unibet|-110|BetMGM
-Michael Porter Jr.|pts|17.5|-106|-120|DraftKings|-104|FanDuel|-118|BetMGM
-Michael Porter Jr.|ra|7.5|-140|105|Fanatics|-124|Unibet||
-Michael Porter Jr.|reb|5.5|-142|108|DraftKings|-125|FanDuel||
+Michael Porter Jr.|pa|18.5|-120|-110|Fanatics
+Michael Porter Jr.|pra|25.5|-115|-115|DraftKings|-107|BetRivers||
+Michael Porter Jr.|pr|23.5|-106|-124|DraftKings
+Michael Porter Jr.|pts|17.5|-102|-125|DraftKings|102|FanDuel||
+Michael Porter Jr.|ra|7.5|-120|-110|Fanatics
+Michael Porter Jr.|reb|5.5|-140|106|DraftKings|-115|BetMGM||
 Michael Porter Jr.|sb|1.5|112|-152|Unibet
 Michael Porter Jr.|stl|0.5|-225|160|Unibet
-Mikal Bridges|3pm|2.5|120|-160|FanDuel|125|Fanatics|-157|BetRivers
-Mikal Bridges|ast|3.5|-102|-130|FanDuel|||-117|BetRivers
+Mikal Bridges|3pm|2.5|-104|-126|DraftKings|115|BetRivers||
+Mikal Bridges|ast|3.5|103|-136|DraftKings|110|BetMGM|-115|BetRivers
 Mikal Bridges|blk|0.5|-105|-129|Unibet
-Mikal Bridges|pa|18.5|-122|-108|FanDuel|-115|Fanatics||
-Mikal Bridges|pra|22.5|-108|-122|FanDuel|-105|Fanatics||
-Mikal Bridges|pr|18.5|-120|-110|FanDuel|-115|Fanatics||
-Mikal Bridges|pts|15.5|-102|-130|FanDuel
-Mikal Bridges|ra|6.5|-148|112|FanDuel|-140|Fanatics||
-Mikal Bridges|reb|3.5|100|-132|FanDuel|105|Fanatics|-127|BetRivers
+Mikal Bridges|pa|18.5|-126|-105|DraftKings|-120|BetMGM|-102|FanDuel
+Mikal Bridges|pra|22.5|-117|-113|DraftKings|-105|Fanatics||
+Mikal Bridges|pr|18.5|-127|-104|DraftKings|-117|Unibet||
+Mikal Bridges|pts|15.5|-110|-116|DraftKings|-105|Fanatics||
+Mikal Bridges|ra|6.5|-136|103|DraftKings|-135|Fanatics|110|BetMGM
+Mikal Bridges|reb|3.5|-102|-129|DraftKings|106|FanDuel|-125|BetMGM
 Mikal Bridges|sb|1.5|-152|112|Unibet
 Mikal Bridges|stl|1.5|145|-200|Unibet
-Mikel Brown Jr.|3pm|2.5|-144|109|DraftKings|||122|FanDuel
-Mikel Brown Jr.|ast|4.5|124|-164|DraftKings|||-129|BetRivers
+Mikel Brown Jr.|3pm|2.5|-144|109|DraftKings|||124|FanDuel
+Mikel Brown Jr.|ast|4.5|124|-164|DraftKings|||-148|FanDuel
 Mikel Brown Jr.|pa|21.5|-127|-104|DraftKings|-120|BetMGM||
-Mikel Brown Jr.|pra|24.5|-118|-112|DraftKings|-108|FanDuel||
+Mikel Brown Jr.|pra|24.5|-114|-116|DraftKings|-110|Fanatics|-115|BetMGM
 Mikel Brown Jr.|pr|20.5|-109|-121|DraftKings|-105|BetMGM||
-Mikel Brown Jr.|pts|17.5|-117|-109|DraftKings|-106|FanDuel|-107|BetRivers
-Mikel Brown Jr.|ra|6.5|-121|-109|DraftKings|||104|FanDuel
-Mikel Brown Jr.|reb|2.5|-101|-130|DraftKings|||-117|BetRivers
-Mikel Brown Jr.|stl|0.5|-200|145|Unibet
+Mikel Brown Jr.|pts|17.5|-117|-109|DraftKings|-111|FanDuel|-106|Unibet
+Mikel Brown Jr.|ra|6.5|-121|-109|DraftKings|||-104|FanDuel
+Mikel Brown Jr.|reb|2.5|-101|-130|DraftKings|108|FanDuel|-118|BetRivers
+Mikel Brown Jr.|stl|0.5|-200|143|Unibet
 Miles Bridges|3pm|1.5|-152|115|DraftKings|-140|Fanatics|116|FanDuel
-Miles Bridges|ast|2.5|-106|-124|DraftKings|-105|BetMGM|-114|FanDuel
+Miles Bridges|ast|2.5|-106|-124|DraftKings|||-114|FanDuel
 Miles Bridges|blk|0.5|138|-190|Unibet
-Miles Bridges|pa|19.5|-110|-120|DraftKings|||-114|FanDuel
-Miles Bridges|pra|25.5|-125|-105|DraftKings|-105|BetMGM|-102|FanDuel
-Miles Bridges|pr|23.5|-108|-121|DraftKings|-106|FanDuel||
-Miles Bridges|pts|16.5|-116|-110|DraftKings|-105|BetMGM|-108|FanDuel
-Miles Bridges|ra|8.5|-142|108|DraftKings|-125|BetMGM||
-Miles Bridges|reb|6.5|-101|-130|DraftKings|110|BetMGM|-120|BetRivers
+Miles Bridges|pa|19.5|-113|-116|DraftKings|-105|Fanatics||
+Miles Bridges|pra|26.5|-104|-126|DraftKings|||-115|BetRivers
+Miles Bridges|pr|23.5|-112|-117|DraftKings|-108|FanDuel||
+Miles Bridges|pts|16.5|-116|-110|DraftKings|-110|BetMGM||
+Miles Bridges|ra|8.5|-142|108|DraftKings|-130|BetMGM|110|FanDuel
+Miles Bridges|reb|6.5|-106|-125|DraftKings|105|BetMGM|-120|BetRivers
 Miles Bridges|sb|1.5|128|-175|Unibet
 Miles Bridges|stl|0.5|-167|123|Unibet
 Moussa Diabate|ast|2.5|154|-200|FanDuel
@@ -920,13 +927,13 @@ Pascal Siakam|reb|5.5|120|-158|DraftKings|||-143|BetRivers
 Pascal Siakam|sb|1.5|133|-182|Unibet
 Pascal Siakam|stl|0.5|-165|120|Unibet
 Pelle Larsson|3pm|0.5|-221|165|DraftKings|-210|Fanatics||
-Pelle Larsson|ast|2.5|-103|-128|DraftKings|||-120|BetMGM
-Pelle Larsson|pa|12.5|-106|-124|DraftKings|-105|BetMGM|-112|FanDuel
-Pelle Larsson|pra|15.5|-116|-114|DraftKings|-111|BetMGM|-102|FanDuel
-Pelle Larsson|pr|12.5|-127|-104|DraftKings|-120|BetMGM||
-Pelle Larsson|pts|9.5|-117|-109|DraftKings|-115|BetMGM|102|FanDuel
-Pelle Larsson|ra|5.5|-130|-101|DraftKings|-120|Fanatics||
-Pelle Larsson|reb|3.5|116|-152|DraftKings|130|BetMGM||
+Pelle Larsson|ast|2.5|-103|-128|DraftKings|100|FanDuel|-115|BetMGM
+Pelle Larsson|pa|12.5|-106|-124|DraftKings|||-120|BetMGM
+Pelle Larsson|pra|15.5|-116|-114|DraftKings|-115|BetMGM|-111|FanDuel
+Pelle Larsson|pr|12.5|-127|-104|DraftKings|-125|BetMGM|102|FanDuel
+Pelle Larsson|pts|9.5|-113|-112|DraftKings|||-104|FanDuel
+Pelle Larsson|ra|5.5|-126|-104|DraftKings|-120|Fanatics||
+Pelle Larsson|reb|3.5|120|-158|DraftKings|130|BetMGM|-152|BetRivers
 Pelle Larsson|stl|0.5|-134|-103|Unibet
 Peyton Watson|3pm|1.5|141|-187|DraftKings|145|Fanatics|-175|Unibet
 Peyton Watson|ast|1.5|103|-136|DraftKings|108|FanDuel||
@@ -940,20 +947,20 @@ Peyton Watson|reb|3.5|-162|123|DraftKings|-142|FanDuel||
 Peyton Watson|sb|1.5|-152|112|Unibet
 Peyton Watson|stl|0.5|-148|107|Unibet
 Precious Achiuwa|pa|12.5|-115|-115|Fanatics
-Precious Achiuwa|pra|19.5|-125|-102|FanDuel|-115|Fanatics||
-Precious Achiuwa|pr|18.5|-118|-111|DraftKings|100|Fanatics||
-Precious Achiuwa|pts|11.5|-115|-111|DraftKings|100|Fanatics||
-Precious Achiuwa|ra|8.5|100|-135|Fanatics
-Precious Achiuwa|reb|6.5|-138|105|DraftKings|-125|Fanatics||
-Quentin Grimes|3pm|1.5|101|-133|DraftKings|||-115|BetRivers
-Quentin Grimes|ast|2.5|-105|-126|DraftKings|108|FanDuel|-115|BetMGM
-Quentin Grimes|blk|0.5|175|-250|Unibet
-Quentin Grimes|pa|13.5|-121|-109|DraftKings|-110|FanDuel||
-Quentin Grimes|pra|16.5|-119|-110|DraftKings|-105|Fanatics||
-Quentin Grimes|pr|14.5|-103|-127|DraftKings
-Quentin Grimes|pts|11.5|-102|-125|DraftKings
-Quentin Grimes|ra|5.5|-102|-130|DraftKings|110|FanDuel|-118|BetMGM
-Quentin Grimes|reb|2.5|-132|100|DraftKings|-118|BetRivers||
+Precious Achiuwa|pra|19.5|-102|-125|FanDuel|||-115|Fanatics
+Precious Achiuwa|pr|18.5|-119|-111|DraftKings|100|Fanatics||
+Precious Achiuwa|pts|11.5|-114|-112|DraftKings|-108|BetRivers||
+Precious Achiuwa|ra|8.5|105|-140|Fanatics
+Precious Achiuwa|reb|6.5|-144|110|DraftKings|-113|FanDuel||
+Quentin Grimes|3pm|1.5|-102|-130|DraftKings|||-111|FanDuel
+Quentin Grimes|ast|2.5|103|-135|DraftKings|110|FanDuel|-115|BetMGM
+Quentin Grimes|blk|0.5|180|-250|Unibet
+Quentin Grimes|pa|13.5|-108|-121|DraftKings|||-115|BetMGM
+Quentin Grimes|pra|16.5|-107|-123|DraftKings|-105|Fanatics|-115|BetMGM
+Quentin Grimes|pr|13.5|-119|-111|DraftKings|-115|Unibet|-106|FanDuel
+Quentin Grimes|pts|10.5|-118|-108|DraftKings|||-102|FanDuel
+Quentin Grimes|ra|5.5|104|-137|DraftKings|108|FanDuel|-118|BetMGM
+Quentin Grimes|reb|2.5|-132|100|DraftKings|-125|BetMGM|104|FanDuel
 Quentin Grimes|sb|0.5|-215|155|Unibet
 Quentin Grimes|stl|0.5|-110|-122|Unibet
 Rudy Gobert|ast|2.5|-116|-113|DraftKings|105|BetMGM||
@@ -966,18 +973,26 @@ Rudy Gobert|ra|14.5|-125|-105|DraftKings|-109|Unibet||
 Rudy Gobert|reb|12.5|105|-138|DraftKings|112|FanDuel||
 Rudy Gobert|sb|1.5|-180|130|Unibet
 Rudy Gobert|stl|0.5|-150|110|Unibet
-Ryan Conwell|3pm|1.5|104|-138|FanDuel|110|BetMGM||
-Ryan Conwell|pts|6.5|100|-132|FanDuel
+Ryan Conwell|3pm|1.5|106|-136|FanDuel|110|BetMGM||
+Ryan Conwell|pts|6.5|102|-130|FanDuel
 Ryan Dunn|blk|0.5|133|-182|Unibet
-Ryan Dunn|pr|10.5|-118|-111|DraftKings|-105|Fanatics|-106|FanDuel
+Ryan Dunn|pr|10.5|-118|-111|DraftKings|-105|Fanatics||
 Ryan Dunn|pts|5.5|-106|-120|DraftKings|100|Fanatics|-114|FanDuel
-Ryan Dunn|reb|4.5|-151|115|DraftKings|-120|BetMGM|116|FanDuel
+Ryan Dunn|reb|4.5|-151|115|DraftKings|-125|BetMGM||
 Ryan Dunn|sb|1.5|135|-186|Unibet
-Ryan Dunn|stl|0.5|-148|108|Unibet
+Ryan Dunn|stl|0.5|-148|107|Unibet
 Ryan Kalkbrenner|blk|0.5|-130|-104|Unibet
 Ryan Kalkbrenner|pr|9.5|-118|-112|DraftKings|100|FanDuel||
 Ryan Kalkbrenner|pts|4.5|-103|-123|DraftKings|102|FanDuel|-118|BetMGM
 Ryan Kalkbrenner|reb|4.5|-135|103|DraftKings|-130|FanDuel|115|BetMGM
+Saddiq Bey|3pm|2.5|134|-177|DraftKings|136|FanDuel|-155|BetMGM
+Saddiq Bey|ast|2.5|121|-160|DraftKings|126|FanDuel|-140|BetMGM
+Saddiq Bey|pa|17.5|-105|-125|DraftKings|105|Fanatics||
+Saddiq Bey|pra|21.5|-105|-125|DraftKings|105|Fanatics|-122|FanDuel
+Saddiq Bey|pr|18.5|-118|-111|DraftKings|-105|BetMGM|-108|FanDuel
+Saddiq Bey|pts|14.5|-118|-108|DraftKings|-105|Fanatics||
+Saddiq Bey|ra|6.5|107|-141|DraftKings|||-122|FanDuel
+Saddiq Bey|reb|3.5|-139|105|DraftKings|||115|BetMGM
 Sam Merrill|3pm|2.5|-108|-122|DraftKings|100|BetMGM|-115|FanDuel
 Sam Merrill|ast|2.5|102|-135|DraftKings|125|BetMGM||
 Sam Merrill|pa|12.5|-108|-122|DraftKings|-105|BetMGM|-108|FanDuel
@@ -988,16 +1003,16 @@ Sam Merrill|ra|5.5|-113|-116|DraftKings|105|BetMGM||
 Sam Merrill|reb|2.5|-173|131|DraftKings|-159|BetRivers||
 Sam Merrill|stl|0.5|-210|150|Unibet
 Sandro Mamukelashvili|pts|5.5|-135|100|Fanatics
-Shai Gilgeous-Alexander|3pm|1.5|-165|125|DraftKings|-139|Unibet||
-Shai Gilgeous-Alexander|ast|5.5|-154|117|DraftKings|-137|BetRivers||
+Shai Gilgeous-Alexander|3pm|1.5|-165|125|DraftKings|-134|BetRivers||
+Shai Gilgeous-Alexander|ast|5.5|-154|117|DraftKings|-132|BetRivers||
 Shai Gilgeous-Alexander|blk|0.5|-139|102|Unibet
-Shai Gilgeous-Alexander|pa|37.5|-114|-115|DraftKings|-105|BetMGM|-114|FanDuel
-Shai Gilgeous-Alexander|pra|41.5|-121|-109|DraftKings|-110|BetMGM||
-Shai Gilgeous-Alexander|pr|35.5|-121|-109|DraftKings|-105|BetMGM||
-Shai Gilgeous-Alexander|pts|31.5|-109|-117|DraftKings|-105|BetMGM||
-Shai Gilgeous-Alexander|ra|10.5|-105|-126|DraftKings
+Shai Gilgeous-Alexander|pa|37.5|-118|-111|DraftKings|-109|Unibet||
+Shai Gilgeous-Alexander|pra|42.5|-106|-124|DraftKings
+Shai Gilgeous-Alexander|pr|35.5|-121|-109|DraftKings|-110|BetMGM||
+Shai Gilgeous-Alexander|pts|31.5|-113|-112|DraftKings|-105|BetMGM||
+Shai Gilgeous-Alexander|ra|10.5|-101|-130|DraftKings
 Shai Gilgeous-Alexander|reb|4.5|117|-155|DraftKings
-Shai Gilgeous-Alexander|sb|2.5|148|-205|Unibet
+Shai Gilgeous-Alexander|sb|2.5|150|-210|Unibet
 Shai Gilgeous-Alexander|stl|1.5|141|-188|DraftKings|148|FanDuel|-186|Unibet
 Stephon Castle|3pm|1.5|-150|114|DraftKings|-148|Unibet|124|FanDuel
 Stephon Castle|ast|6.5|-142|108|DraftKings|||116|FanDuel
@@ -1039,16 +1054,16 @@ Trey Lyles|ra|6.5|-137|104|DraftKings|-130|Unibet||
 Trey Lyles|reb|5.5|105|-139|DraftKings|114|BetRivers|-135|BetMGM
 Trey Lyles|sb|0.5|-210|150|Unibet
 Trey Lyles|stl|0.5|112|-152|Unibet
-Trey Murphy III|3pm|2.5|-113|-116|DraftKings|100|Fanatics||
-Trey Murphy III|ast|2.5|114|-151|DraftKings|||-142|FanDuel
-Trey Murphy III|blk|0.5|138|-190|Unibet
-Trey Murphy III|pa|18.5|-113|-117|DraftKings|||-105|Fanatics
-Trey Murphy III|pra|23.5|-112|-118|DraftKings|||-104|FanDuel
-Trey Murphy III|pr|20.5|-122|-108|DraftKings
-Trey Murphy III|pts|16.5|-102|-124|DraftKings|||-108|FanDuel
+Trey Murphy III|3pm|2.5|-117|-112|DraftKings|100|Fanatics||
+Trey Murphy III|ast|2.5|114|-151|DraftKings|||-138|FanDuel
+Trey Murphy III|blk|0.5|135|-186|Unibet
+Trey Murphy III|pa|18.5|-117|-113|DraftKings|||-105|Fanatics
+Trey Murphy III|pra|23.5|-112|-118|DraftKings|||-102|FanDuel
+Trey Murphy III|pr|20.5|-127|-104|DraftKings
+Trey Murphy III|pts|16.5|-102|-126|DraftKings|||-106|FanDuel
 Trey Murphy III|ra|7.5|114|-150|DraftKings
-Trey Murphy III|reb|4.5|-120|-109|DraftKings|-110|Fanatics||
-Trey Murphy III|sb|1.5|-152|112|Unibet
+Trey Murphy III|reb|4.5|-120|-109|DraftKings|-102|FanDuel||
+Trey Murphy III|sb|1.5|-150|110|Unibet
 Trey Murphy III|stl|1.5|121|-161|DraftKings|128|FanDuel||
 Tristan da Silva|3pm|2.5|-147|111|DraftKings|-135|Fanatics|114|FanDuel
 Tristan da Silva|ast|1.5|-118|-115|BetRivers
@@ -1080,13 +1095,13 @@ Victor Wembanyama|reb|10.5|-140|106|DraftKings|-130|BetRivers||
 Victor Wembanyama|sb|4.5|123|-167|Unibet
 Victor Wembanyama|stl|1.5|139|-186|DraftKings|162|FanDuel||
 Walker Kessler|ast|1.5|-132|-103|BetRivers
-Walker Kessler|blk|2.5|116|-154|DraftKings|122|FanDuel||
-Walker Kessler|pa|12.5|-113|-116|DraftKings|||-112|Unibet
-Walker Kessler|pra|23.5|-109|-120|DraftKings|||-108|FanDuel
-Walker Kessler|pr|21.5|-113|-117|DraftKings|||-102|FanDuel
-Walker Kessler|pts|10.5|-113|-112|DraftKings|||-106|FanDuel
-Walker Kessler|ra|12.5|-106|-124|DraftKings|||-110|Fanatics
-Walker Kessler|reb|10.5|-111|-118|DraftKings|||105|BetMGM
+Walker Kessler|blk|2.5|119|-159|DraftKings|122|FanDuel|-157|Unibet
+Walker Kessler|pa|12.5|-119|-110|DraftKings|-115|Fanatics||
+Walker Kessler|pra|23.5|-123|-107|DraftKings|-115|Fanatics||
+Walker Kessler|pr|21.5|-127|-104|DraftKings|-120|Fanatics|-102|FanDuel
+Walker Kessler|pts|10.5|-118|-108|DraftKings|||-104|FanDuel
+Walker Kessler|ra|12.5|-124|-106|DraftKings|-115|Fanatics||
+Walker Kessler|reb|10.5|-135|103|DraftKings|-125|Fanatics||
 Walker Kessler|sb|3.5|123|-167|Unibet
 Walker Kessler|stl|0.5|-155|114|Unibet
 Wendell Carter Jr.|3pm|0.5|-170|125|Fanatics|||135|BetRivers
@@ -1101,18 +1116,18 @@ Wendell Carter Jr.|reb|7.5|-110|-120|DraftKings|||-105|BetMGM
 Wendell Carter Jr.|sb|1.5|115|-157|Unibet
 Wendell Carter Jr.|stl|0.5|-103|-134|Unibet
 Zach LaVine|3pm|2.5|116|-153|DraftKings|||-120|BetMGM
-Zach LaVine|ast|2.5|134|-178|DraftKings|||-160|BetMGM
+Zach LaVine|ast|2.5|134|-178|DraftKings|||-160|FanDuel
 Zach LaVine|blk|0.5|148|-205|Unibet
-Zach LaVine|pa|18.5|-122|-108|DraftKings
-Zach LaVine|pra|22.5|-107|-123|DraftKings
-Zach LaVine|pr|19.5|-126|-105|DraftKings
-Zach LaVine|pts|16.5|-116|-110|DraftKings
-Zach LaVine|ra|5.5|-106|-125|DraftKings|||-104|FanDuel
-Zach LaVine|reb|3.5|122|-161|DraftKings|||-136|FanDuel
-Zach LaVine|sb|1.5|115|-157|Unibet
+Zach LaVine|pa|19.5|-114|-115|DraftKings|||-110|Fanatics
+Zach LaVine|pra|22.5|-124|-106|DraftKings|||-105|BetMGM
+Zach LaVine|pr|20.5|-113|-116|DraftKings|||-110|Fanatics
+Zach LaVine|pts|17.5|-102|-125|DraftKings|||-104|FanDuel
+Zach LaVine|ra|5.5|-110|-120|DraftKings|||-102|FanDuel
+Zach LaVine|reb|3.5|115|-151|DraftKings|||-136|FanDuel
+Zach LaVine|sb|1.5|114|-155|Unibet
 Zach LaVine|stl|0.5|-200|143|Unibet
-Ziaire Williams|3pm|1.5|140|-195|Fanatics
-Ziaire Williams|pts|5.5|-131|103|DraftKings|-118|FanDuel||
+Ziaire Williams|3pm|1.5|135|-185|Fanatics
+Ziaire Williams|pts|5.5|-128|100|DraftKings|-113|FanDuel||
 Ziaire Williams|stl|0.5|-162|120|Unibet
 Zion Williamson|ast|2.5|-171|129|DraftKings|-165|BetMGM||
 Zion Williamson|blk|0.5|-130|-104|Unibet
