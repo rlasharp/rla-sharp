@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 02:17Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 05:53Z
 #Atlanta Hawks
 Jock Landale|C|Out|knee inflammation|Jan 4
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -7,9 +7,10 @@ Jalen Johnson|F|Out|ankle sprain|Jan 7
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
-Devin Carter|G|Out|wrist sprain|Jan 2
-Mitchell Robinson|C|Out|rest|Jan 2
-Jayson Tatum|F|Out|rest|Jan 2
+Jayson Tatum|F|Day-To-Day|rest|Jan 2
+Mitchell Robinson|C|Day-To-Day|rest|Jan 2
+Devin Carter|G|Day-To-Day|wrist sprain|Jan 2
+Paul George|F|Day-To-Day|arm|Jan 2
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
@@ -25,9 +26,9 @@ Jarrett Allen|C|Day-To-Day|knee|Jan 2
 Ernest Udeh Jr.|C|Day-To-Day|personal|Jan 2
 Nae'Qwan Tomlin|F|Out|back|Jan 6
 #Dallas Mavericks
-Caleb Martin|F|Out|ankle bruise|Jan 2
-Daniel Gafford|F|Out|knee|Jan 2
-Cooper Flagg|F|Out|arm strain|Jan 2
+Daniel Gafford|F|Day-To-Day|knee|Jan 2
+Caleb Martin|F|Day-To-Day|ankle bruise|Jan 2
+Cooper Flagg|F|Day-To-Day|arm strain|Jan 2
 Tobi Lawal|F|Out|ankle pinched nerve|Jan 2
 Kyrie Irving|G|Out|knee not specified|Jan 2
 Dereck Lively II|C|Out|foot surgery|Jan 4
@@ -38,7 +39,7 @@ Derrick Jones Jr.|F|Out|groin strain|Jan 3
 Rui Hachimura|F|Out|illness|Jan 3
 Spencer Jones|F|Out|thumb sprain|Jan 5
 #Detroit Pistons
-Paul Reed|F|Day-To-Day|head|Jan 1
+Paul Reed|F|Day-To-Day|head|Jan 3
 Ugonna Onyenso|C|Day-To-Day|knee|Jan 2
 John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
@@ -50,14 +51,15 @@ Stephen Curry|G|Day-To-Day|knee bruise|Jan 2
 Brandin Podziemski|G|Out|oblique strain|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
-Marcus Smart|G|Out|illness|Jan 3
+Marcus Smart|G|Day-To-Day|illness|Jan 3
 Julian Phillips|F|Day-To-Day|hamstring strain|Jan 2
 #Indiana Pacers
 Quenton Jackson|G|Out|foot fracture|Mar 22
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Ben Sheppard|G|Out|knee|Jan 4
 #LA Clippers
-Baba Miller|F|Out|foot|Jan 3
+Baba Miller|F|Day-To-Day|foot|Jan 3
+Jalen Pickett|G|Day-To-Day|calf bruise|Jan 3
 Darius Garland|G|Out|ankle|Jan 3
 Bradley Beal|G|Out|knee inflammation|Jan 5
 Jordan Miller|G|Out|shoulder surgery|Mar 2
@@ -113,8 +115,8 @@ Paolo Banchero|F|Out|ankle sprain|Jan 5
 Goga Bitadze|C|Out|pectoral ruptured|Oct 1
 Izaiyah Nelson|F|Out|ankle surgery|Jan 5
 #Philadelphia 76ers
-Kentavious Caldwell-Pope|G|Out|toe sprain|Jan 4
-VJ Edgecombe|G|Out|back|Jan 4
+VJ Edgecombe|G|Day-To-Day|back|Jan 4
+Kentavious Caldwell-Pope|G|Day-To-Day|toe sprain|Jan 4
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
 Koa Peat|F|Out|ankle|Jan 7
@@ -131,29 +133,28 @@ Leaky Black|F|Out|foot soreness|Jan 8
 Gabe Vincent|G|Out|knee|Jan 15
 Ben Simmons|G|Out|achilles surgery|Oct 1
 #San Antonio Spurs
-Julian Champagnie|F|Out|rest|Jan 3
+Julian Champagnie|F|Day-To-Day|rest|Jan 3
+Stephon Castle|G|Day-To-Day|rest|Jan 3
 Keldon Johnson|F|Out|hamstring strain|Jan 6
-Stephon Castle|G|Out|rest|Jan 3
 Jayden Quaintance|F|Out|knee surgery|Jan 7
 Maliq Brown|F|Day-To-Day|lower leg|Jan 3
 De'Aaron Fox|G|Out|hamstring strain|Jan 6
 #Toronto Raptors
-Jakob Poeltl|C|Out|ribs bruise|Jan 3
+Jakob Poeltl|C|Day-To-Day|ribs bruise|Jan 3
 Scottie Barnes|F|Out|knee|Jan 5
 Trayce Jackson-Davis|F|Out|ankle sprain|Jan 5
 Kawhi Leonard|F|Out|knee surgery|Feb 26
 #Utah Jazz
+Jaxson Hayes|C|Day-To-Day|knee tendinitis|Jan 2
+Ace Bailey|G|Day-To-Day|hip soreness|Jan 2
 Josh Green|G|Out|ankle sprain|Jan 4
-Ace Bailey|G|Out|hip soreness|Jan 2
-Jaxson Hayes|C|Out|knee tendinitis|Jan 2
 Jusuf Nurkic|C|Out|foot|Jan 2
 Chucky Hepburn|G|Day-To-Day|undisclosed|Jan 2
 Harrison Ingram|F|Day-To-Day|undisclosed|Jan 2
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
-Will Riley|G|Out|head|Jan 3
+Will Riley|G|Day-To-Day|head|Jan 3
 Draymond Green|PF|Out|not injury related|Jan 5
-Tristan Vukcevic|F|Out|hip pinched nerve|Jan 5
 Kristaps Porzingis|C|Out|illness|Jan 15
 Kyshawn George|F|Out|groin soreness|Jan 3
 Moses Moody|G|Out|knee surgery|Jan 15
