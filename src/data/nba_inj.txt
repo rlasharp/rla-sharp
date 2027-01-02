@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 07:03Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 15:10Z
 #Atlanta Hawks
 Jock Landale|C|Out|knee inflammation|Jan 4
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -58,8 +58,8 @@ Quenton Jackson|G|Out|foot fracture|Mar 22
 Tyrese Haliburton|G|Out|hamstring strain|Jan 9
 Ben Sheppard|G|Out|knee|Jan 4
 #LA Clippers
-Baba Miller|F|Day-To-Day|foot|Jan 3
 Jalen Pickett|G|Day-To-Day|calf bruise|Jan 3
+Baba Miller|F|Day-To-Day|foot|Jan 3
 Darius Garland|G|Out|ankle|Jan 3
 Bradley Beal|G|Out|knee inflammation|Jan 5
 Jordan Miller|G|Out|shoulder surgery|Mar 2
@@ -100,7 +100,7 @@ Jordan Clarkson|G|Out|foot|Jan 4
 OG Anunoby|F|Day-To-Day|toe|Jan 2
 Miles McBride|G|Out|groin|Jan 9
 Mohamed Diawara|F|Out|calf strain|Jan 6
-Tyler Nickel|F|Day-To-Day|hamstring|Jan 1
+Tyler Nickel|F|Day-To-Day|hamstring|Jan 3
 #Oklahoma City Thunder
 Chet Holmgren|C|Out|knee|Jan 7
 Ajay Mitchell|G|Out|knee|Oct 1
