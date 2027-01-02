@@ -1,33 +1,23 @@
 {
  "auto": {
-  "at": "2027-01-02T06:02:05+00:00",
+  "at": "2027-01-02T07:08:32+00:00",
   "ok": true,
-  "summary": " 727 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 512 (through 2027-01-01), players 509, slate 10, lines 10, props 315, inj teams 31, prev-season players 292, play log 57, adv 470, qtr games 506, h2h 4/2/2/2/2/2/4/2/4/2\nnfl-update: 15 lines refreshed, 0 new finals (weeks [16, 17])\nnfl-lines-next: 0 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 17 \u00b7 3 indoors, 12 with a forecast\nnflrefs: 241 games (0 new), 21 referees, 0 of this week's crews posted\n232 players, 32 teams\nnfl-inj: 232 players\nnfl-qtr: 241 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 752 players, 6 ESPN requests this run\nNHL data: 14 games today, 5 tomorrow, 32 teams, 715 skaters, 68 goalies, 898 props, 646 finals, 56 requests\nsocmgr: 9 new headlines, 23 clubs with manager news\nsoccer: 190 upcoming matches (41 with odds, 190 with estimates, 165 with weather, 40 with referee), 27934 player props, 5252 players\nUFC: 116 fighters, 1105 past fights, 73 requests\ncfb: 0 players with logs, 4 focus games, 521 requests\ncbb: 3366 players with logs, 187 focus games, 569 requests\nFutures: nba: 11 futures markets, 147 prices nhl: 1 futures markets, 85 prices nfl: 15 futures markets, 104 prices \ntrack: nba 2027-01-02: snapshot 2 props, 10 games; soc 2027-01-02: locked 3 plays \u00b7 graded: NHL plays 26-33, best props NBA 133-148 NFL 78-158 NHL 125-102\nSite check OK \u2014 published (2027-01-02T05:59:52Z)\n"
+  "summary": "nmatched names: []\nFirst tip is 657 min away \u2014 waiting to lock (window 360 min).\nNBA data: teams 30, results 512 (through 2027-01-01), players 509, slate 10, lines 10, props 813, inj teams 31, prev-season players 292, play log 57, adv 470, qtr games 506, h2h 4/2/2/2/2/2/4/2/4/2\nnfl-update: 15 lines refreshed, 0 new finals (weeks [16, 17])\nnfl-lines-next: 0 upcoming games with lines\nnfl-roll: this week still has games to play\nnflwx: Week 17 \u00b7 3 indoors, 12 with a forecast\nnflrefs: 241 games (0 new), 21 referees, 0 of this week's crews posted\n232 players, 32 teams\nnfl-inj: 232 players\nnfl-qtr: 241 games with quarter scores\nnflbox: 0 new ESPN box scores, 1 waiting for nflverse\nnhllines: 32/32 teams\nNHL PP time: 752 players, 0 ESPN requests this run\nNHL data: 14 games today, 5 tomorrow, 32 teams, 715 skaters, 68 goalies, 951 props, 646 finals, 56 requests\nsocmgr: 9 new headlines, 23 clubs with manager news\nsoccer: 190 upcoming matches (41 with odds, 190 with estimates, 165 with weather, 40 with referee), 19366 player props, 5252 players\nUFC: 116 fighters, 1105 past fights, 195 requests\ncfb: 0 players with logs, 4 focus games, 521 requests\ncbb: 3366 players with logs, 187 focus games, 567 requests\nFutures: nba: 11 futures markets, 147 prices nhl: 1 futures markets, 85 prices nfl: 15 futures markets, 104 prices \ntrack: nba 2027-01-02: snapshot 2 props, 10 games \u00b7 graded: NHL plays 26-33, best props NBA 133-148 NFL 78-158 NHL 125-102\nSite check OK \u2014 published (2027-01-02T07:06:17Z)\n"
  },
  "site": {
-  "at": "2027-01-02T06:02:05+00:00",
+  "at": "2027-01-02T07:08:32+00:00",
   "ok": true,
   "issue": ""
  },
  "nhl": {
-  "at": "2027-01-02T06:02:05+00:00",
+  "at": "2027-01-02T07:08:32+00:00",
   "ok": true,
   "issue": "",
-  "gen": "Sat Jan 2 12:55 AM ET",
-  "odds_at": "2027-01-02T02:39:59+00:00",
+  "gen": "Sat Jan 2 2:04 AM ET",
+  "odds_at": "2027-01-02T06:02:28+00:00",
   "backfill": "1312/1312"
  },
  "hist": [
-  {
-   "at": "2026-11-30T14:02:09+00:00",
-   "what": "nba",
-   "ok": true,
-   "site_ok": true,
-   "site_issue": "",
-   "fails": [],
-   "check_failed": false,
-   "published": true
-  },
   {
    "at": "2026-11-30T15:49:47+00:00",
    "what": "all",
@@ -6085,6 +6075,16 @@
   },
   {
    "at": "2027-01-02T06:02:05+00:00",
+   "what": "all",
+   "ok": true,
+   "site_ok": true,
+   "site_issue": "",
+   "fails": [],
+   "check_failed": false,
+   "published": true
+  },
+  {
+   "at": "2027-01-02T07:08:32+00:00",
    "what": "all",
    "ok": true,
    "site_ok": true,
