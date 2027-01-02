@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 05:53Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 07:03Z
 #Atlanta Hawks
 Jock Landale|C|Out|knee inflammation|Jan 4
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -7,10 +7,10 @@ Jalen Johnson|F|Out|ankle sprain|Jan 7
 Asa Newell|F|Out|toe|Mar 17
 Henri Veesaar|C|Out|knee|Jul 1
 #Boston Celtics
+Paul George|F|Day-To-Day|arm|Jan 2
 Jayson Tatum|F|Day-To-Day|rest|Jan 2
 Mitchell Robinson|C|Day-To-Day|rest|Jan 2
 Devin Carter|G|Day-To-Day|wrist sprain|Jan 2
-Paul George|F|Day-To-Day|arm|Jan 2
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
