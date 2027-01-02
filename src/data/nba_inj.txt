@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 15:10Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 15:49Z
 #Atlanta Hawks
 Jock Landale|C|Out|knee inflammation|Jan 4
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -21,6 +21,7 @@ Josh Giddey|G|Day-To-Day|back|Jan 2
 Tobe Awaka|F|Day-To-Day|shoulder sprain|Jan 1
 Jalen Smith|F|Out|calf strain|Jan 4
 #Cleveland Cavaliers
+Craig Porter Jr.|G|Day-To-Day|illness|Jan 2
 Jaylon Tyson|G|Out|ankle|Jan 2
 Jarrett Allen|C|Day-To-Day|knee|Jan 2
 Ernest Udeh Jr.|C|Day-To-Day|personal|Jan 2
