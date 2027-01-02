@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 15:49Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 16:49Z
 #Atlanta Hawks
 Jock Landale|C|Out|knee inflammation|Jan 4
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -155,7 +155,7 @@ Harrison Ingram|F|Day-To-Day|undisclosed|Jan 2
 Darryn Peterson|G|Out|groin strain|Jan 4
 #Washington Wizards
 Will Riley|G|Day-To-Day|head|Jan 3
-Draymond Green|PF|Out|not injury related|Jan 5
+Draymond Green|PF|Out|not injury related not specified|Jan 5
 Kristaps Porzingis|C|Out|illness|Jan 15
 Kyshawn George|F|Out|groin soreness|Jan 3
 Moses Moody|G|Out|knee surgery|Jan 15
