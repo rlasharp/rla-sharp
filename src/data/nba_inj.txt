@@ -1,4 +1,4 @@
-# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 00:06Z
+# ESPN NBA injuries (auto, ESPN JSON feed) 2027-01-02 02:17Z
 #Atlanta Hawks
 Jock Landale|C|Out|knee inflammation|Jan 4
 Mouhamed Gueye|F|Out|foot fracture|Jan 11
@@ -13,7 +13,6 @@ Jayson Tatum|F|Out|rest|Jan 2
 #Brooklyn Nets
 Nolan Traore|G|Out|hamstring strain|Jan 27
 #Charlotte Hornets
-Grant Williams|F|Day-To-Day|personal|Jan 2
 Kon Knueppel|G|Out|hamstring strain|Jan 7
 Coby White|G|Out|groin strain|Jan 7
 #Chicago Bulls
@@ -39,18 +38,19 @@ Derrick Jones Jr.|F|Out|groin strain|Jan 3
 Rui Hachimura|F|Out|illness|Jan 3
 Spencer Jones|F|Out|thumb sprain|Jan 5
 #Detroit Pistons
+Paul Reed|F|Day-To-Day|head|Jan 1
 Ugonna Onyenso|C|Day-To-Day|knee|Jan 2
 John Collins|F|Out|ankle sprain|Jan 5
 Taurean Prince|F|Out|knee surgery|Jan 5
 Cade Cunningham|G|Out|knee|Jan 10
 #Golden State Warriors
-Brandin Podziemski|G|Out|oblique strain|Jan 15
-Gary Payton II|G|Day-To-Day|knee|Jan 2
+De'Anthony Melton|G|Out|knee|Jan 6
+Gary Payton II|G|Out|knee|Jan 6
 Stephen Curry|G|Day-To-Day|knee bruise|Jan 2
-De'Anthony Melton|G|Out|knee soreness|Jan 2
+Brandin Podziemski|G|Out|oblique strain|Jan 15
 Jimmy Butler III|F|Out|knee surgery|Jan 15
 #Houston Rockets
-Marcus Smart|G|Day-To-Day|illness|Jan 1
+Marcus Smart|G|Out|illness|Jan 3
 Julian Phillips|F|Day-To-Day|hamstring strain|Jan 2
 #Indiana Pacers
 Quenton Jackson|G|Out|foot fracture|Mar 22
@@ -93,9 +93,9 @@ Saddiq Bey|F|Day-To-Day|illness|Jan 2
 Zion Williamson|F|Day-To-Day|back|Jan 2
 Michael Porter Jr.|F|Day-To-Day|illness|Jan 2
 #New York Knicks
+Landry Shamet|G|Day-To-Day|shoulder soreness|Jan 2
 Jordan Clarkson|G|Out|foot|Jan 4
 OG Anunoby|F|Day-To-Day|toe|Jan 2
-Landry Shamet|G|Day-To-Day|shoulder soreness|Jan 2
 Miles McBride|G|Out|groin|Jan 9
 Mohamed Diawara|F|Out|calf strain|Jan 6
 Tyler Nickel|F|Day-To-Day|hamstring|Jan 1
@@ -117,11 +117,11 @@ Kentavious Caldwell-Pope|G|Out|toe sprain|Jan 4
 VJ Edgecombe|G|Out|back|Jan 4
 Ariel Hukporti|C|Out|achilles surgery|Oct 1
 #Phoenix Suns
-Dejounte Murray|G|Day-To-Day|illness|Jan 2
 Koa Peat|F|Out|ankle|Jan 7
 Dillon Brooks|F|Out|knee strain|Jan 8
 Mark Williams|C|Out|shoulder surgery|Feb 3
 #Portland Trail Blazers
+Ja Morant|G|Day-To-Day|illness|Jan 2
 Chris Youngblood|G|Day-To-Day|ankle|Jan 6
 Vit Krejci|G|Out|ankle|Jan 12
 Shaedon Sharpe|G|Out|knee surgery|Mar 2

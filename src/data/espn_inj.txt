@@ -1,10 +1,10 @@
-# ESPN NFL injuries (auto, ESPN JSON feed) 2027-01-02 00:07Z
+# ESPN NFL injuries (auto, ESPN JSON feed) 2027-01-02 02:18Z
 # name|pos|status|injury|est. return     status: Out, Doubtful, Questionable, IR
 #ARI
-Kedon Slovis|QB|Out|Chest|Jan 10
-Jedrick Wills Jr.|OT|Out|Foot|Jan 10
 Denzel Burke|CB|Out|Concussion|Jan 10
 Andrew Wingard|S|Questionable|Back|Jan 3
+Kedon Slovis|QB|Out|Chest|Jan 10
+Jedrick Wills Jr.|OT|Out|Foot|Jan 10
 Jon Gaines II|G|IR|Ankle|Feb 15
 Jared Harrison-Hunte|DE|IR|Hamstring|Feb 15
 Josh Sweat|LB|Questionable|Foot|Jan 3
@@ -38,17 +38,18 @@ Landon Jackson|DE|Questionable|Concussion|Jan 3
 Zane Durant|DT|IR|Neck|Jan 3
 Greg Gaines|DT|IR|Ankle|Jan 23
 #CAR
+Jaycee Horn|CB|IR|Quadriceps|Jan 3
 Darren Waller|TE|Out|Knee|Jan 10
 Torricelli Simpkins III|G|Out|Ankle|Jan 10
 Damien Lewis|G|Out|Knee - MCL|Jan 10
-Jaycee Horn|CB|IR|Quadriceps|Jan 3
 Feleipe Franks|TE|IR|Wrist|Jan 16
 #CHI
+Zavier Scott|RB|IR|Thumb|Jan 3
+Coby Bryant|S|IR|Knee|Jan 3
 Kyler Gordon|CB|Out|Hamstring|Jan 10
 Sam Roush|TE|Out|Abdomen|Jan 10
 Buddy Johnson|LB|Out|Hamstring|Jan 10
 Darnell Wright|OT|Questionable|Back|Jan 3
-Coby Bryant|S|IR|Knee|Jan 3
 Kyle Monangai|RB|Out|Knee - MCL|Jan 10
 #CIN
 Bryan Cook|S|Questionable|Concussion|Jan 10
@@ -73,20 +74,20 @@ Ameer Speed|CB|Questionable|Knee|Jan 3
 Jonathan Mingo|WR|IR|Ankle|Feb 15
 Tyler Guyton|OT|Questionable|Shoulder|Jan 3
 #DEN
+Jonathon Cooper|LB|Questionable|Ankle|Jan 3
 Sai'vion Jones|DE|IR|Hamstring|Jan 3
 Nick Gargiulo|G|Out|Knee - ACL|Jan 3
 Frank Crum|OT|IR|Knee|Jan 3
-Jonathon Cooper|LB|Questionable|Ankle|Jan 3
 Jonah Elliss|LB|IR|Ankle|Jan 16
 Alex Singleton|LB|Out|Ankle|Jan 10
 #DET
-Sione Vaki|RB|Questionable|Ribs|Jan 3
+Malcolm Rodriguez|LB|IR|Ankle|Jan 3
+DJ Wonnum|LB|Questionable|Back|Jan 3
 Kerby Joseph|S|Out|Personal|Jan 10
 Brian Branch|S|Out|Concussion|Jan 10
+Sione Vaki|RB|Questionable|Ribs|Jan 3
 Kelvin Beachum|OT|Out|Triceps|Jan 10
 Jahmyr Gibbs|RB|Questionable|Ankle|Jan 3
-DJ Wonnum|LB|Questionable|Back|Jan 3
-Malcolm Rodriguez|LB|IR|Ankle|Jan 3
 Larry Borom|OT|Questionable|Ankle|Jan 3
 Chris Hubbard|G|Out|Knee - MCL|Feb 15
 #GB
@@ -98,10 +99,10 @@ Brandon Cisse|CB|Questionable|Ankle|Jan 4
 Kevin Zeitler|G|Questionable|Quadriceps|Jan 4
 #HOU
 Tommy Togiai|DT|IR|Hip|Feb 15
+Nikko Remigio|WR|IR|Concussion|Feb 15
 Tank Dell|WR|Questionable|Abdomen|Jan 4
 Woody Marks|RB|Questionable|Ankle|Jan 4
 Marlin Klein|TE|Questionable|Concussion|Jan 4
-Nikko Remigio|WR|IR|Concussion|Feb 15
 Logan Hall|DE|Questionable|Knee|Jan 4
 Christian Barmore|DT|Questionable|Knee|Jan 4
 Henry To'oTo'o|LB|Questionable|Hand|Jan 4
@@ -130,17 +131,17 @@ R Mason Thomas|DE|Questionable|Ankle|Jan 2
 Tyquan Thornton|WR|IR|Ankle|Jan 16
 L'Jarius Sneed|CB|Questionable|Knee|Jan 2
 #LV
+Taron Johnson|CB|IR|Concussion|Feb 15
+Jeremy Chinn|S|Questionable|Back|Jan 3
+Adam Butler|DT|Questionable|Back|Jan 3
 Dont'e Thornton Jr.|WR|Out|Concussion|Jan 10
 Maxx Crosby|DE|Questionable|Shoulder|Jan 3
-Taron Johnson|CB|IR|Concussion|Feb 15
 Jalen Nailor|WR|Questionable|Illness|Jan 3
 Mike Washington Jr.|RB|Out|Concussion|Jan 10
 Ian Thomas|TE|Out|Concussion|Jan 10
-Adam Butler|DT|Questionable|Back|Jan 3
 Tyler Linderbaum|C|IR|Biceps|Feb 15
 Tim Keenan III|DT|IR|Knee|Jan 3
 Michael Mayer|TE|IR|Knee|Feb 15
-Jeremy Chinn|S|Questionable|Back|Jan 3
 #LAC
 Isaiah World|OT|Out|Knee - ACL|Jan 10
 Daiyan Henley|LB|Out|Knee|Jan 10
@@ -152,9 +153,9 @@ Rashawn Slater|OT|IR|Ankle|Feb 15
 Deane Leonard|CB|IR|Groin|Jan 2
 Teair Tart|DT|IR|Hamstring|Feb 15
 #LAR
+Omar Speights|LB|Out|Knee - MCL|Jan 10
 Myles Garrett|DE|Out|Knee|Jan 10
 Davante Adams|WR|IR|Hamstring|Jan 10
-Omar Speights|LB|Out|Knee - MCL|Jan 10
 #MIA
 Michael Taaffe|S|Doubtful|Elbow|Jan 3
 Jarrett Kingston|OT|Out|Knee|Jan 10
@@ -169,6 +170,7 @@ Bo Richter|LB|IR|Foot|Jan 3
 Ryan Van Demark|OT|Questionable|Knee|Jan 3
 Zemaiah Vaughn|CB|Questionable|Ankle|Jan 3
 #NE
+Christian Elliss|LB|Questionable|Concussion|Jan 3
 Tommy DeVito|QB|Questionable|Chest|Jan 3
 Rhamondre Stevenson|RB|Questionable|Knee|Jan 3
 Charles Woods|CB|Questionable|Ankle|Jan 3
@@ -178,33 +180,32 @@ TreVeyon Henderson|RB|IR|Illness|Jan 10
 Cory Durden|DT|Questionable|Illness|Jan 3
 Erick Hunter|LB|Questionable|Shoulder|Jan 3
 Namdi Obiazor|LB|Questionable|Ankle|Jan 3
-Christian Elliss|LB|Questionable|Concussion|Jan 3
 Drake Maye|QB|Out|Lower Leg|Jan 10
 #NO
 Audric Estime|RB|Questionable|Illness|Jan 3
 Tyler Shough|QB|IR|Shoulder - AC Joint|Feb 15
 Martin Emerson Jr.|CB|IR|Shin|Feb 15
 #NYG
+Greg Newsome II|CB|IR|Ankle|Jan 3
+Deonte Banks|CB|Questionable|Concussion|Jan 3
 Dawuane Smoot|LB|Doubtful|Hip|Jan 3
 Francis Mauigoa|OT|Out|Knee|Jan 10
 Korie Black|CB|Out|Calf|Jan 10
 Elijah Campbell|S|Doubtful|Calf|Jan 3
 J.J. McCarthy|QB|IR|Thumb|Jan 31
-Deonte Banks|CB|Questionable|Concussion|Jan 3
-Greg Newsome II|CB|IR|Ankle|Jan 3
 Jaxson Dart|QB|IR|Knee - Meniscus|Feb 15
 #NYJ
 Geno Smith|QB|Questionable|Knee - MCL|Jan 3
 Dylan Parham|G|Questionable|Knee|Jan 3
 Jordan Meredith|C|IR|Knee|Feb 15
 #PHI
+Quinyon Mitchell|CB|Out|Shoulder|Jan 10
+Jalen Carter|DT|Doubtful|Neck|Jan 3
 Will Shipley|RB|Out|Abdomen|Jan 10
 Darius Cooper|WR|Questionable|Knee|Jan 3
 Jordan Mailata|OT|Out|Knee|Jan 10
-Quinyon Mitchell|CB|Out|Shoulder|Jan 10
 Kenny Moore II|CB|Out|Foot|Jan 10
 DeVonta Smith|WR|Out|Calf|Jan 10
-Jalen Carter|DT|Doubtful|Neck|Jan 3
 Marcus Epps|S|IR|Shoulder|Feb 15
 Jeremiah Trotter Jr.|LB|IR|Knee - ACL|Feb 15
 Jonathan Jones|CB|Questionable|Ankle|Jan 3
@@ -243,11 +244,11 @@ Antoine Winfield Jr.|S|IR|Ankle|Feb 15
 Josiah Trotter|LB|IR|Knee - ACL|Feb 15
 Kenny Gainwell|RB|IR|Shoulder|Feb 15
 #TEN
+Kevin Winston Jr.|S|Questionable|Hamstring|Jan 3
+Solomon Thomas|DT|Questionable|Knee|Jan 3
 Cor'Dale Flott|CB|Out|Concussion|Jan 10
 Carnell Tate|WR|Out|Ankle|Jan 10
-Kevin Winston Jr.|S|Questionable|Hamstring|Jan 3
 Alontae Taylor|CB|IR|Knee|Feb 15
-Solomon Thomas|DT|Questionable|Knee|Jan 3
 David Martin-Robinson|TE|IR|Thumb|Feb 15
 Truman Jones|DE|Questionable|Hamstring|Jan 3
 #WAS
